@@ -1,0 +1,27 @@
+src.photon_platform.orders.__main__
+===================================
+
+.. py:module:: src.photon_platform.orders.__main__
+
+.. autoapi-nested-parse::
+
+   Module execution entrypoint for ``python -m photon_platform.orders``.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.__main__.main
+
+
+Module Contents
+---------------
+
+.. py:function:: main() -> None
+
+   Invoke the ``photon-orders`` command-line interface.
+
+

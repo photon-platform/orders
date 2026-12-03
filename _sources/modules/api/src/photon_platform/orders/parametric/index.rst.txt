@@ -1,0 +1,279 @@
+src.photon_platform.orders.parametric
+=====================================
+
+.. py:module:: src.photon_platform.orders.parametric
+
+.. autoapi-nested-parse::
+
+   Executable library & information order engines (LCC/Mount Angel, Dewey 1876, PMEST, SKOS).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.parametric.LCC_MAIN_CLASSES
+   src.photon_platform.orders.parametric.LCC_SUBCLASSES
+   src.photon_platform.orders.parametric.MOUNT_ANGEL_SHELF_MAP
+   src.photon_platform.orders.parametric.DEWEY_1876_CLASSES
+   src.photon_platform.orders.parametric.KNOWLEDGE_CONCORDANCE
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.parametric.LCCClassSpec
+   src.photon_platform.orders.parametric.LCCCallNumber
+   src.photon_platform.orders.parametric.MountAngelShelfZone
+   src.photon_platform.orders.parametric.PMESTFacetFormula
+   src.photon_platform.orders.parametric.ConcordanceRow
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.parametric.parse_lcc_call_number
+   src.photon_platform.orders.parametric.export_skos_jsonld
+   src.photon_platform.orders.parametric.render_information_orders_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: LCCClassSpec
+
+   Descriptor for a Library of Congress Classification main class or subclass.
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: scope
+      :type:  str
+
+
+.. py:class:: LCCCallNumber
+
+   Parsed Library of Congress call number with canonical shelf-order sort key.
+
+   Note that LCC class numbers sort numerically (``NA2515`` before ``NA2810``), whereas
+   Cutter extensions sort as decimal fractions (``.V5`` = ``0.5`` before ``.V52`` = ``0.52``).
+
+
+   .. py:attribute:: class_letters
+      :type:  str
+
+
+   .. py:attribute:: class_number
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cutter_1
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: cutter_2
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: year
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: canonical
+      :type: str
+
+
+      Format call number in canonical Library of Congress notation.
+
+
+   .. py:property:: shelf_sort_key
+      :type: tuple[str, fractions.Fraction, str, str, str]
+
+
+      Return deterministic shelf-filing sort key matching LCC catalog rules.
+
+
+.. py:class:: MountAngelShelfZone
+
+   Architectural-bibliographic zone linking Alvar Aalto's Mount Angel Abbey Library to LCC.
+
+
+   .. py:attribute:: level_name
+      :type:  str
+
+
+   .. py:attribute:: elevation_ft
+      :type:  str
+
+
+   .. py:attribute:: stack_furniture
+      :type:  str
+
+
+   .. py:attribute:: lcc_classes
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: collection_focus
+      :type:  str
+
+
+   .. py:attribute:: daylight_character
+      :type:  str
+
+
+.. py:class:: PMESTFacetFormula
+
+   S. R. Ranganathan's five fundamental facets synthesized into Colon Classification notation.
+
+   Canonical punctuation sequence: ``BasicClass [P] ; [M] : [E] . [S] ' [T]``.
+
+
+   .. py:attribute:: basic_class
+      :type:  str
+
+
+   .. py:attribute:: personality
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: matter
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: energy
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: space
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: time
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: colon_notation
+      :type: str
+
+
+      Synthesize canonical Ranganathan Colon Classification string.
+
+
+   .. py:method:: to_dict() -> dict[str, str]
+
+      Serialize facet values alongside synthesized colon notation.
+
+      :returns: Dictionary of PMEST facets and synthesized string.
+
+
+
+.. py:class:: ConcordanceRow
+
+   Cross-classification concordance aligning one domain across six historic orders.
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: lcc
+      :type:  str
+
+
+   .. py:attribute:: dewey_1876
+      :type:  str
+
+
+   .. py:attribute:: udc
+      :type:  str
+
+
+   .. py:attribute:: ranganathan_pmest
+      :type:  str
+
+
+   .. py:attribute:: diderot_1751
+      :type:  str
+
+
+   .. py:attribute:: wurman_latch
+      :type:  str
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this concordance row to a dictionary.
+
+      :returns: Dictionary mapping each classification order to its notation.
+
+
+
+.. py:data:: LCC_MAIN_CLASSES
+   :type:  tuple[LCCClassSpec, ...]
+
+.. py:data:: LCC_SUBCLASSES
+   :type:  dict[str, str]
+
+.. py:data:: MOUNT_ANGEL_SHELF_MAP
+   :type:  tuple[MountAngelShelfZone, ...]
+
+.. py:data:: DEWEY_1876_CLASSES
+   :type:  dict[str, str]
+
+.. py:data:: KNOWLEDGE_CONCORDANCE
+   :type:  tuple[ConcordanceRow, ...]
+
+.. py:function:: parse_lcc_call_number(raw: str) -> LCCCallNumber
+
+   Parse a Library of Congress call number string into exact sortable components.
+
+   :param raw: Call number string such as ``"NA2810 .V5 1562"`` or ``"QA451 .H4 1926"``.
+
+   :returns: Parsed :class:`LCCCallNumber` instance.
+
+   :raises ValueError: If ``raw`` does not match valid LCC call-number syntax.
+
+
+.. py:function:: export_skos_jsonld() -> dict[str, Any]
+
+   Export the cross-classification concordance as a W3C SKOS JSON-LD ConceptScheme.
+
+   :returns: JSON-LD dictionary conforming to W3C SKOS ``ConceptScheme`` vocabulary.
+
+
+.. py:function:: render_information_orders_svg() -> str
+
+   Render a standalone theme-safe SVG contrasting Tree, Facet, and Hypergraph orders.
+
+   :returns: XML-valid SVG document string.
+
+

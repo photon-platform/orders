@@ -1,0 +1,279 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "photon-platform",
+    "org_name": "PHOTON",
+    "repo": "orders",
+    "repo_name": "orders",
+    "title": "Information Orders",
+    "base_url": "https://photon-platform.github.io/orders",
+    "github_url": "https://github.com/photon-platform/orders",
+    "emblem": "https://photon-platform.github.io/orders/_static/logo.png"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://photon-platform.github.io/orders/about/",
+      "kicker": "PHOTON • orders",
+      "description": "Every library, specification manual, encyclopedia, and digital archive solves the same architectural challenge: how to place every human artifact in a navigable order without crushing its cross-cutting relationships.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "About"
+    },
+    "canon/index": {
+      "id": "canon/index",
+      "docname": "canon/index",
+      "type": "article",
+      "title": "Seed Canon & Diagram Shelf",
+      "url": "https://photon-platform.github.io/orders/canon/",
+      "kicker": "PHOTON • orders",
+      "description": "The authoritative catalog lives in resources/shelf.json and is queryable via photon-orders shelf --json.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Seed Canon & Diagram Shelf"
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://photon-platform.github.io/orders/changelog.html",
+      "kicker": "PHOTON • orders",
+      "description": "Initialize photon_platform.orders (code archetype): Classic information orders, library classification systems (LCC, DDC, UDC, PMEST), knowledge trees, and parametric taxonomy models..",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://photon-platform.github.io/orders/connect.html",
+      "kicker": "PHOTON • orders",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://photon-platform.github.io/orders/demos/demo.html",
+      "kicker": "PHOTON • orders",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://photon-platform.github.io/orders/demos/",
+      "kicker": "PHOTON • orders",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://photon-platform.github.io/orders/glossary.html",
+      "kicker": "PHOTON • orders",
+      "description": "An alphanumeric decimal author/title code invented by Charles Ammi Cutter and embedded in every Library of Congress call number (sorted as a decimal fraction rather than an integer).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Information Orders",
+      "url": "https://photon-platform.github.io/orders/",
+      "kicker": "PHOTON • orders",
+      "description": "photon-platform/orders gathers the classic treatises, schedules, visual diagrams, and formal standards that organize human knowledge — from Callimachus, Porphyry, Ramon Llull, Conrad Gessner, Gabriel Naudé, John Wilkins, and the 1751…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_static/images/information_orders_morphologies.svg",
+      "image_alt": "Three Structural Morphologies of Information and Library Orders"
+    },
+    "log/26.337-000000/index": {
+      "id": "log/26.337-000000/index",
+      "docname": "log/26.337-000000/index",
+      "type": "log",
+      "title": "Initialize orders (code)",
+      "url": "https://photon-platform.github.io/orders/log/26.337-000000/",
+      "kicker": "PHOTON • orders",
+      "description": "Initialized photon_platform.orders (code archetype) via clerk init: Classic information orders, library classification systems (LCC, DDC, UDC, PMEST), knowledge trees, and parametric taxonomy models..",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Initialize orders (code)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.337-000000",
+        "tags": [
+          "init",
+          "code"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://photon-platform.github.io/orders/log/",
+      "kicker": "PHOTON • orders",
+      "description": "Chronological development and research log for photon_platform.orders.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Log"
+    },
+    "modules/api/src/photon_platform/orders/__main__/index": {
+      "id": "modules/api/src/photon_platform/orders/__main__/index",
+      "docname": "modules/api/src/photon_platform/orders/__main__/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.__main__",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/__main__/",
+      "kicker": "PHOTON • orders",
+      "description": "Module execution entrypoint for python -m photon_platform.orders.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.__main__"
+    },
+    "modules/api/src/photon_platform/orders/app/index": {
+      "id": "modules/api/src/photon_platform/orders/app/index",
+      "docname": "modules/api/src/photon_platform/orders/app/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.app",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/app/",
+      "kicker": "PHOTON • orders",
+      "description": "CLI entrypoint for querying photon-platform/orders library systems and models.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.app"
+    },
+    "modules/api/src/photon_platform/orders/catalog/index": {
+      "id": "modules/api/src/photon_platform/orders/catalog/index",
+      "docname": "modules/api/src/photon_platform/orders/catalog/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.catalog",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/catalog/",
+      "kicker": "PHOTON • orders",
+      "description": "Typed shelf catalog models and JSON loader for information and library orders.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.catalog"
+    },
+    "modules/api/src/photon_platform/orders/harvester/index": {
+      "id": "modules/api/src/photon_platform/orders/harvester/index",
+      "docname": "modules/api/src/photon_platform/orders/harvester/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.harvester",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/harvester/",
+      "kicker": "PHOTON • orders",
+      "description": "Rights-aware archival harvester and SHA-256 provenance ledger for Information Orders.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.harvester"
+    },
+    "modules/api/src/photon_platform/orders/index": {
+      "id": "modules/api/src/photon_platform/orders/index",
+      "docname": "modules/api/src/photon_platform/orders/index",
+      "type": "article",
+      "title": "src.photon_platform.orders",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/",
+      "kicker": "PHOTON • orders",
+      "description": "Classic information orders, library systems (LCC, Dewey, PMEST), and knowledge models.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders"
+    },
+    "modules/api/src/photon_platform/orders/parametric/index": {
+      "id": "modules/api/src/photon_platform/orders/parametric/index",
+      "docname": "modules/api/src/photon_platform/orders/parametric/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.parametric",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/parametric/",
+      "kicker": "PHOTON • orders",
+      "description": "Executable library & information order engines (LCC/Mount Angel, Dewey 1876, PMEST, SKOS).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.parametric"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://photon-platform.github.io/orders/modules/",
+      "kicker": "PHOTON • orders",
+      "description": "API summary for photon_platform.orders:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Modules"
+    },
+    "process/index": {
+      "id": "process/index",
+      "docname": "process/index",
+      "type": "article",
+      "title": "Gathering, Diagram Capture & Parametric Process",
+      "url": "https://photon-platform.github.io/orders/process/",
+      "kicker": "PHOTON • orders",
+      "description": "photon-platform/orders uses the exact same 6-stage Orders Protocol v1.0 shared with phiarchitect/orders and geometor/orders.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Gathering, Diagram Capture & Parametric Process"
+    },
+    "studies/index": {
+      "id": "studies/index",
+      "docname": "studies/index",
+      "type": "article",
+      "title": "Library Systems, Mount Angel LCC & PMEST Concordance",
+      "url": "https://photon-platform.github.io/orders/studies/",
+      "kicker": "PHOTON • orders",
+      "description": "Alvar Aalto’s Mount Angel Abbey Library (1970, digitally reconstructed in phiarchitect/mountangel) organizes its collections under the Library of Congress Classification (LCC) system. photon_platform.orders.MOUNT_ANGEL_SHELF_MAP maps LCC…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_static/images/information_orders_morphologies.svg",
+      "image_alt": "Three Structural Morphologies of Information and Library Orders"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://photon-platform.github.io/orders/todos/",
+      "kicker": "PHOTON • orders",
+      "description_source": "empty",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://photon-platform.github.io/orders/usage/",
+      "kicker": "PHOTON • orders",
+      "description": "Run the orders command-line interface or verify the repository locally with uv on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {}
+}

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="Comparison of Hierarchical, Faceted PMEST, and Orthogonal Information Orders">
+  <style>
+    .svg-bg { fill: #f8f6f1; }
+    .panel { fill: #efeae0; stroke: #2b5b84; stroke-width: 1.3; rx: 8; }
+    .node { fill: #ffffff; stroke: #1d2430; stroke-width: 1.2; rx: 4; }
+    .accent { fill: #b8860b; stroke: #1d2430; stroke-width: 1.2; rx: 4; }
+    .edge { stroke: #4a5568; stroke-width: 1.3; fill: none; }
+    .title { font-family: Georgia, serif; fill: #1d2430; font-size: 18px; font-weight: bold; }
+    .head { font-family: Georgia, serif; fill: #1d2430; font-size: 14px; font-weight: bold; }
+    .txt { font-family: monospace; fill: #1d2430; font-size: 11px; }
+    .sub { font-family: monospace; fill: #4a5568; font-size: 10.5px; }
+    .inv { font-family: monospace; fill: #ffffff; font-size: 11px; font-weight: bold; }
+    @media (prefers-color-scheme: dark) {
+      .svg-bg { fill: #12151c; }
+      .panel { fill: #1a1f2b; stroke: #63a4ff; }
+      .node { fill: #252c3b; stroke: #e5dec9; }
+      .accent { fill: #c9921a; stroke: #f0eadc; }
+      .edge { stroke: #9fb0c8; }
+      .title, .head, .txt { fill: #f0eadc; }
+      .sub { fill: #a7b3c6; }
+      .inv { fill: #12151c; }
+    }
+  </style>
+  <rect class="svg-bg" x="0" y="0" width="960" height="500"/>
+  <text class="title" x="480" y="34" text-anchor="middle">Three Structural Morphologies of Information &amp; Library Orders</text>
+  <text class="sub" x="480" y="54" text-anchor="middle">Enumerative Shelf Trees (LCC / Dewey) · Faceted Lattices (PMEST / SfB) · Orthogonal Hypergraphs (Engelbart / Nelson)</text>
+  <g id="order-tree-lcc">
+    <rect class="panel" x="28" y="76" width="286" height="394"/>
+    <text class="head" x="171" y="104" text-anchor="middle">1. Enumerative Tree (LCC)</text>
+    <text class="sub" x="171" y="122" text-anchor="middle">Mount Angel Abbey Library · A–Z</text>
+    <rect class="accent" x="101" y="142" width="140" height="30"/>
+    <text class="inv" x="171" y="161" text-anchor="middle">LCC Universe (A–Z)</text>
+    <line class="edge" x1="171" y1="172" x2="86" y2="210"/>
+    <line class="edge" x1="171" y1="172" x2="171" y2="210"/>
+    <line class="edge" x1="171" y1="172" x2="256" y2="210"/>
+    <rect class="node" x="46" y="210" width="80" height="30"/>
+    <text class="txt" x="86" y="229" text-anchor="middle">BX Monastic</text>
+    <rect class="node" x="131" y="210" width="80" height="30"/>
+    <text class="txt" x="171" y="229" text-anchor="middle">NA Arch.</text>
+    <rect class="node" x="216" y="210" width="80" height="30"/>
+    <text class="txt" x="256" y="229" text-anchor="middle">QA Geom.</text>
+    <line class="edge" x1="171" y1="240" x2="171" y2="278"/>
+    <rect class="node" x="76" y="278" width="190" height="32"/>
+    <text class="txt" x="171" y="298" text-anchor="middle">NA2810 .V5 1562 (Vignola)</text>
+    <line class="edge" x1="171" y1="310" x2="171" y2="348"/>
+    <rect class="node" x="56" y="348" width="230" height="44"/>
+    <text class="txt" x="171" y="366" text-anchor="middle">Linear Shelf Order (1D)</text>
+    <text class="sub" x="171" y="382" text-anchor="middle">Every physical book sits at 1 locus</text>
+    <text class="sub" x="171" y="424" text-anchor="middle">Dewey 1876 · Cutter · LCC · Linnaeus</text>
+    <text class="sub" x="171" y="442" text-anchor="middle">Porphyry · Bacon · Diderot (1751)</text>
+  </g>
+  <g id="order-facet-pmest">
+    <rect class="panel" x="337" y="76" width="286" height="394"/>
+    <text class="head" x="480" y="104" text-anchor="middle">2. Faceted Synthesis (PMEST)</text>
+    <text class="sub" x="480" y="122" text-anchor="middle">Ranganathan · UDC · SfB · OmniClass</text>
+    <rect class="node" x="358" y="144" width="244" height="34"/>
+    <text class="txt" x="370" y="165">P · Personality: NA,4 (Column Order)</text>
+    <rect class="node" x="358" y="190" width="244" height="34"/>
+    <text class="txt" x="370" y="211">M · Matter: ;stone / timber</text>
+    <rect class="node" x="358" y="236" width="244" height="34"/>
+    <text class="txt" x="370" y="257">E · Energy: :proportion / detail</text>
+    <rect class="node" x="358" y="282" width="244" height="34"/>
+    <text class="txt" x="370" y="303">S · Space: .Italy / Oregon</text>
+    <rect class="node" x="358" y="328" width="244" height="34"/>
+    <text class="txt" x="370" y="349">T · Time: '1562 / 1970</text>
+    <rect class="accent" x="358" y="378" width="244" height="34"/>
+    <text class="inv" x="480" y="399" text-anchor="middle">NA,4;stone:proportion.Italy'J62</text>
+    <text class="sub" x="480" y="434" text-anchor="middle">Orthogonal facets synthesized on demand</text>
+    <text class="sub" x="480" y="450" text-anchor="middle">Direct bridge: Library PMEST ↔ Building SfB</text>
+  </g>
+  <g id="order-hypergraph">
+    <rect class="panel" x="646" y="76" width="286" height="394"/>
+    <text class="head" x="789" y="104" text-anchor="middle">3. Hypergraph &amp; Holarchy</text>
+    <text class="sub" x="789" y="122" text-anchor="middle">Simon · Koestler · Engelbart · Nelson</text>
+    <line class="edge" x1="704" y1="226" x2="874" y2="226"/>
+    <line class="edge" x1="789" y1="150" x2="789" y2="310"/>
+    <line class="edge" x1="712" y1="168" x2="866" y2="292"/>
+    <rect class="accent" x="734" y="206" width="110" height="40"/>
+    <text class="inv" x="789" y="230" text-anchor="middle">Holon / Cell</text>
+    <rect class="node" x="739" y="140" width="100" height="28"/>
+    <text class="txt" x="789" y="158" text-anchor="middle">d.hierarchy</text>
+    <rect class="node" x="739" y="294" width="100" height="28"/>
+    <text class="txt" x="789" y="312" text-anchor="middle">d.parts</text>
+    <rect class="node" x="660" y="212" width="66" height="28"/>
+    <text class="txt" x="693" y="230" text-anchor="middle">d.time</text>
+    <rect class="node" x="852" y="212" width="66" height="28"/>
+    <text class="txt" x="885" y="230" text-anchor="middle">d.cite</text>
+    <rect class="node" x="676" y="348" width="226" height="44"/>
+    <text class="txt" x="789" y="366" text-anchor="middle">Multi-Axis Transclusion</text>
+    <text class="sub" x="789" y="382" text-anchor="middle">No forced single-parent filing</text>
+    <text class="sub" x="789" y="424" text-anchor="middle">Purple Numbers [1a1] · zzstructure</text>
+    <text class="sub" x="789" y="442" text-anchor="middle">W3C SKOS · InterSphinx · Holonica</text>
+  </g>
+</svg>

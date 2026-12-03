@@ -1,0 +1,39 @@
+src.photon_platform.orders.app
+==============================
+
+.. py:module:: src.photon_platform.orders.app
+
+.. autoapi-nested-parse::
+
+   CLI entrypoint for querying photon-platform/orders library systems and models.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.app.build_parser
+   src.photon_platform.orders.app.run
+
+
+Module Contents
+---------------
+
+.. py:function:: build_parser() -> argparse.ArgumentParser
+
+   Create the argument parser for the ``photon-orders`` CLI.
+
+   :returns: Configured :class:`argparse.ArgumentParser`.
+
+
+.. py:function:: run(argv: list[str] | None = None) -> int
+
+   Execute the ``photon-orders`` CLI command.
+
+   :param argv: Optional command-line arguments list.
+
+   :returns: POSIX exit status code (``0`` on success).
+
+

@@ -1,0 +1,111 @@
+src.photon_platform.orders.harvester
+====================================
+
+.. py:module:: src.photon_platform.orders.harvester
+
+.. autoapi-nested-parse::
+
+   Rights-aware archival harvester and SHA-256 provenance ledger for Information Orders.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.harvester.MirrorRecord
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.harvester.mirror_path_for_url
+   src.photon_platform.orders.harvester.plan_harvest
+   src.photon_platform.orders.harvester.load_provenance
+   src.photon_platform.orders.harvester.harvest_work
+
+
+Module Contents
+---------------
+
+.. py:class:: MirrorRecord
+
+   Verified download provenance entry persisted in ``resources/provenance.json``.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: url
+      :type:  str
+
+
+   .. py:attribute:: mirror_rel
+      :type:  str
+
+
+   .. py:attribute:: sha256
+      :type:  str
+
+
+   .. py:attribute:: size_bytes
+      :type:  int
+
+
+   .. py:attribute:: content_type
+      :type:  str
+
+
+   .. py:attribute:: fetched_utc
+      :type:  str
+
+
+.. py:function:: mirror_path_for_url(slug: str, url: str, mirror_dir: pathlib.Path = _DEFAULT_MIRROR_DIR) -> pathlib.Path
+
+   Compute a deterministic git-ignored local path for an archival resource URL.
+
+   :param slug: Canonical work slug from ``shelf.json``.
+   :param url: Source archival URL.
+   :param mirror_dir: Root mirror directory (git-ignored).
+
+   :returns: Target local file path inside ``mirror_dir / slug``.
+
+
+.. py:function:: plan_harvest(shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, slug: str | None = None) -> list[dict[str, object]]
+
+   Build an offline dry-run acquisition manifest respecting copyright policy.
+
+   :param shelf_path: Path to ``resources/shelf.json``.
+   :param slug: Optional single work slug filter.
+
+   :returns: List of harvest plan entries detailing allowed public-domain/open targets.
+
+
+.. py:function:: load_provenance(path: pathlib.Path = _DEFAULT_PROVENANCE_PATH) -> list[MirrorRecord]
+
+   Read verified mirror records from ``resources/provenance.json``.
+
+   :param path: Path to provenance ledger JSON.
+
+   :returns: List of recorded :class:`MirrorRecord` entries.
+
+
+.. py:function:: harvest_work(slug: str, shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, mirror_dir: pathlib.Path = _DEFAULT_MIRROR_DIR, provenance_path: pathlib.Path = _DEFAULT_PROVENANCE_PATH, timeout_s: int = 30) -> list[MirrorRecord]
+
+   Download public-domain or open-standard archival sources for a work with SHA-256 tracking.
+
+   :param slug: Canonical work slug in ``shelf.json``.
+   :param shelf_path: Path to ``shelf.json``.
+   :param mirror_dir: Git-ignored mirror storage root.
+   :param provenance_path: Tracked JSON ledger path.
+   :param timeout_s: HTTP request timeout in seconds.
+
+   :returns: List of newly recorded :class:`MirrorRecord` items.
+
+   :raises ValueError: If the slug is unknown or not cleared for automated harvesting.
+
+

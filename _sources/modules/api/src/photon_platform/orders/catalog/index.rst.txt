@@ -1,0 +1,281 @@
+src.photon_platform.orders.catalog
+==================================
+
+.. py:module:: src.photon_platform.orders.catalog
+
+.. autoapi-nested-parse::
+
+   Typed shelf catalog models and JSON loader for information and library orders.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.catalog.DEFAULT_SHELF_PATH
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.catalog.ImprintMeta
+   src.photon_platform.orders.catalog.PillarSpec
+   src.photon_platform.orders.catalog.DrawingPlateSpec
+   src.photon_platform.orders.catalog.OrderWork
+   src.photon_platform.orders.catalog.ShelfCatalog
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.catalog.load_shelf
+
+
+Module Contents
+---------------
+
+.. py:data:: DEFAULT_SHELF_PATH
+
+.. py:class:: ImprintMeta
+
+   Identity metadata for an organization's Orders shelf.
+
+
+   .. py:attribute:: org
+      :type:  str
+
+
+   .. py:attribute:: repo
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: protocol_version
+      :type:  str
+      :value: '1.0'
+
+
+
+.. py:class:: PillarSpec
+
+   Thematic pillar grouping related library and information order systems.
+
+
+   .. py:attribute:: key
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: accent
+      :type:  str
+
+
+.. py:class:: DrawingPlateSpec
+
+   Primary diagram, visual tree, fold-out plate, or synoptic table targeted for capture.
+
+
+   .. py:attribute:: plate_id
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: capture_mode
+      :type:  str
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+.. py:class:: OrderWork
+
+   Catalog entry for a classic information order, library system, or formal prescription.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: native_title
+      :type:  str
+
+
+   .. py:attribute:: author
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  str
+
+
+   .. py:attribute:: pillar
+      :type:  str
+
+
+   .. py:attribute:: order_kind
+      :type:  str
+
+
+   .. py:attribute:: rights_status
+      :type:  str
+
+
+   .. py:attribute:: stage
+      :type:  str
+
+
+   .. py:attribute:: languages
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: archive_urls
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: drawing_plates
+      :type:  tuple[DrawingPlateSpec, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: parametric_target
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: cross_org_refs
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: harvestable
+      :type: bool
+
+
+      Return whether primary scans or open schedules may be mirrored automatically.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this work entry to a JSON-compatible dictionary.
+
+      :returns: Dictionary representation of the work record.
+
+
+
+.. py:class:: ShelfCatalog
+
+   Complete typed catalog loaded from ``resources/shelf.json``.
+
+
+   .. py:attribute:: imprint
+      :type:  ImprintMeta
+
+
+   .. py:attribute:: pillars
+      :type:  dict[str, PillarSpec]
+
+
+   .. py:attribute:: stages
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: works
+      :type:  tuple[OrderWork, ...]
+      :value: ()
+
+
+
+   .. py:method:: by_pillar(pillar_key: str) -> tuple[OrderWork, ...]
+
+      Filter works belonging to a specific pillar key.
+
+      :param pillar_key: Canonical pillar slug from :attr:`pillars`.
+
+      :returns: Tuple of matching :class:`OrderWork` entries.
+
+
+
+   .. py:method:: get(slug: str) -> OrderWork | None
+
+      Look up a single work by its unique slug.
+
+      :param slug: Kebab-case work identifier.
+
+      :returns: Matching :class:`OrderWork`, or ``None`` if absent.
+
+
+
+   .. py:method:: all_plates() -> tuple[tuple[OrderWork, DrawingPlateSpec], ...]
+
+      Return every registered diagram plate paired with its parent work.
+
+      :returns: Tuple of ``(OrderWork, DrawingPlateSpec)`` pairs across the shelf.
+
+
+
+   .. py:method:: summary() -> dict[str, Any]
+
+      Compute machine-readable readiness and coverage metrics for the shelf.
+
+      :returns: Summary dictionary with work, plate, pillar, rights, and stage counts.
+
+
+
+.. py:function:: load_shelf(path: pathlib.Path = DEFAULT_SHELF_PATH) -> ShelfCatalog
+
+   Load and validate an Orders shelf manifest from JSON.
+
+   :param path: Filesystem path to ``shelf.json``.
+
+   :returns: Validated :class:`ShelfCatalog` instance.
+
+   :raises ValueError: If a work references an unknown pillar or lifecycle stage.
+
+

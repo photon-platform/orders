@@ -1,0 +1,614 @@
+src.photon_platform.orders
+==========================
+
+.. py:module:: src.photon_platform.orders
+
+.. autoapi-nested-parse::
+
+   Classic information orders, library systems (LCC, Dewey, PMEST), and knowledge models.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/photon_platform/orders/__main__/index
+   /modules/api/src/photon_platform/orders/app/index
+   /modules/api/src/photon_platform/orders/catalog/index
+   /modules/api/src/photon_platform/orders/harvester/index
+   /modules/api/src/photon_platform/orders/parametric/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.DEFAULT_SHELF_PATH
+   src.photon_platform.orders.DEWEY_1876_CLASSES
+   src.photon_platform.orders.KNOWLEDGE_CONCORDANCE
+   src.photon_platform.orders.LCC_MAIN_CLASSES
+   src.photon_platform.orders.LCC_SUBCLASSES
+   src.photon_platform.orders.MOUNT_ANGEL_SHELF_MAP
+   src.photon_platform.orders.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.DrawingPlateSpec
+   src.photon_platform.orders.ImprintMeta
+   src.photon_platform.orders.OrderWork
+   src.photon_platform.orders.PillarSpec
+   src.photon_platform.orders.ShelfCatalog
+   src.photon_platform.orders.MirrorRecord
+   src.photon_platform.orders.ConcordanceRow
+   src.photon_platform.orders.LCCCallNumber
+   src.photon_platform.orders.LCCClassSpec
+   src.photon_platform.orders.MountAngelShelfZone
+   src.photon_platform.orders.PMESTFacetFormula
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.load_shelf
+   src.photon_platform.orders.harvest_work
+   src.photon_platform.orders.load_provenance
+   src.photon_platform.orders.plan_harvest
+   src.photon_platform.orders.export_skos_jsonld
+   src.photon_platform.orders.parse_lcc_call_number
+   src.photon_platform.orders.render_information_orders_svg
+
+
+Package Contents
+----------------
+
+.. py:data:: DEFAULT_SHELF_PATH
+
+.. py:class:: DrawingPlateSpec
+
+   Primary diagram, visual tree, fold-out plate, or synoptic table targeted for capture.
+
+
+   .. py:attribute:: plate_id
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: capture_mode
+      :type:  str
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+.. py:class:: ImprintMeta
+
+   Identity metadata for an organization's Orders shelf.
+
+
+   .. py:attribute:: org
+      :type:  str
+
+
+   .. py:attribute:: repo
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: protocol_version
+      :type:  str
+      :value: '1.0'
+
+
+
+.. py:class:: OrderWork
+
+   Catalog entry for a classic information order, library system, or formal prescription.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: native_title
+      :type:  str
+
+
+   .. py:attribute:: author
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  str
+
+
+   .. py:attribute:: pillar
+      :type:  str
+
+
+   .. py:attribute:: order_kind
+      :type:  str
+
+
+   .. py:attribute:: rights_status
+      :type:  str
+
+
+   .. py:attribute:: stage
+      :type:  str
+
+
+   .. py:attribute:: languages
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: archive_urls
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: drawing_plates
+      :type:  tuple[DrawingPlateSpec, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: parametric_target
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: cross_org_refs
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: harvestable
+      :type: bool
+
+
+      Return whether primary scans or open schedules may be mirrored automatically.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this work entry to a JSON-compatible dictionary.
+
+      :returns: Dictionary representation of the work record.
+
+
+
+.. py:class:: PillarSpec
+
+   Thematic pillar grouping related library and information order systems.
+
+
+   .. py:attribute:: key
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: accent
+      :type:  str
+
+
+.. py:class:: ShelfCatalog
+
+   Complete typed catalog loaded from ``resources/shelf.json``.
+
+
+   .. py:attribute:: imprint
+      :type:  ImprintMeta
+
+
+   .. py:attribute:: pillars
+      :type:  dict[str, PillarSpec]
+
+
+   .. py:attribute:: stages
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: works
+      :type:  tuple[OrderWork, ...]
+      :value: ()
+
+
+
+   .. py:method:: by_pillar(pillar_key: str) -> tuple[OrderWork, ...]
+
+      Filter works belonging to a specific pillar key.
+
+      :param pillar_key: Canonical pillar slug from :attr:`pillars`.
+
+      :returns: Tuple of matching :class:`OrderWork` entries.
+
+
+
+   .. py:method:: get(slug: str) -> OrderWork | None
+
+      Look up a single work by its unique slug.
+
+      :param slug: Kebab-case work identifier.
+
+      :returns: Matching :class:`OrderWork`, or ``None`` if absent.
+
+
+
+   .. py:method:: all_plates() -> tuple[tuple[OrderWork, DrawingPlateSpec], ...]
+
+      Return every registered diagram plate paired with its parent work.
+
+      :returns: Tuple of ``(OrderWork, DrawingPlateSpec)`` pairs across the shelf.
+
+
+
+   .. py:method:: summary() -> dict[str, Any]
+
+      Compute machine-readable readiness and coverage metrics for the shelf.
+
+      :returns: Summary dictionary with work, plate, pillar, rights, and stage counts.
+
+
+
+.. py:function:: load_shelf(path: pathlib.Path = DEFAULT_SHELF_PATH) -> ShelfCatalog
+
+   Load and validate an Orders shelf manifest from JSON.
+
+   :param path: Filesystem path to ``shelf.json``.
+
+   :returns: Validated :class:`ShelfCatalog` instance.
+
+   :raises ValueError: If a work references an unknown pillar or lifecycle stage.
+
+
+.. py:class:: MirrorRecord
+
+   Verified download provenance entry persisted in ``resources/provenance.json``.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: url
+      :type:  str
+
+
+   .. py:attribute:: mirror_rel
+      :type:  str
+
+
+   .. py:attribute:: sha256
+      :type:  str
+
+
+   .. py:attribute:: size_bytes
+      :type:  int
+
+
+   .. py:attribute:: content_type
+      :type:  str
+
+
+   .. py:attribute:: fetched_utc
+      :type:  str
+
+
+.. py:function:: harvest_work(slug: str, shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, mirror_dir: pathlib.Path = _DEFAULT_MIRROR_DIR, provenance_path: pathlib.Path = _DEFAULT_PROVENANCE_PATH, timeout_s: int = 30) -> list[MirrorRecord]
+
+   Download public-domain or open-standard archival sources for a work with SHA-256 tracking.
+
+   :param slug: Canonical work slug in ``shelf.json``.
+   :param shelf_path: Path to ``shelf.json``.
+   :param mirror_dir: Git-ignored mirror storage root.
+   :param provenance_path: Tracked JSON ledger path.
+   :param timeout_s: HTTP request timeout in seconds.
+
+   :returns: List of newly recorded :class:`MirrorRecord` items.
+
+   :raises ValueError: If the slug is unknown or not cleared for automated harvesting.
+
+
+.. py:function:: load_provenance(path: pathlib.Path = _DEFAULT_PROVENANCE_PATH) -> list[MirrorRecord]
+
+   Read verified mirror records from ``resources/provenance.json``.
+
+   :param path: Path to provenance ledger JSON.
+
+   :returns: List of recorded :class:`MirrorRecord` entries.
+
+
+.. py:function:: plan_harvest(shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, slug: str | None = None) -> list[dict[str, object]]
+
+   Build an offline dry-run acquisition manifest respecting copyright policy.
+
+   :param shelf_path: Path to ``resources/shelf.json``.
+   :param slug: Optional single work slug filter.
+
+   :returns: List of harvest plan entries detailing allowed public-domain/open targets.
+
+
+.. py:data:: DEWEY_1876_CLASSES
+   :type:  dict[str, str]
+
+.. py:data:: KNOWLEDGE_CONCORDANCE
+   :type:  tuple[ConcordanceRow, ...]
+
+.. py:data:: LCC_MAIN_CLASSES
+   :type:  tuple[LCCClassSpec, ...]
+
+.. py:data:: LCC_SUBCLASSES
+   :type:  dict[str, str]
+
+.. py:data:: MOUNT_ANGEL_SHELF_MAP
+   :type:  tuple[MountAngelShelfZone, ...]
+
+.. py:class:: ConcordanceRow
+
+   Cross-classification concordance aligning one domain across six historic orders.
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: lcc
+      :type:  str
+
+
+   .. py:attribute:: dewey_1876
+      :type:  str
+
+
+   .. py:attribute:: udc
+      :type:  str
+
+
+   .. py:attribute:: ranganathan_pmest
+      :type:  str
+
+
+   .. py:attribute:: diderot_1751
+      :type:  str
+
+
+   .. py:attribute:: wurman_latch
+      :type:  str
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this concordance row to a dictionary.
+
+      :returns: Dictionary mapping each classification order to its notation.
+
+
+
+.. py:class:: LCCCallNumber
+
+   Parsed Library of Congress call number with canonical shelf-order sort key.
+
+   Note that LCC class numbers sort numerically (``NA2515`` before ``NA2810``), whereas
+   Cutter extensions sort as decimal fractions (``.V5`` = ``0.5`` before ``.V52`` = ``0.52``).
+
+
+   .. py:attribute:: class_letters
+      :type:  str
+
+
+   .. py:attribute:: class_number
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cutter_1
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: cutter_2
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: year
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: canonical
+      :type: str
+
+
+      Format call number in canonical Library of Congress notation.
+
+
+   .. py:property:: shelf_sort_key
+      :type: tuple[str, fractions.Fraction, str, str, str]
+
+
+      Return deterministic shelf-filing sort key matching LCC catalog rules.
+
+
+.. py:class:: LCCClassSpec
+
+   Descriptor for a Library of Congress Classification main class or subclass.
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: scope
+      :type:  str
+
+
+.. py:class:: MountAngelShelfZone
+
+   Architectural-bibliographic zone linking Alvar Aalto's Mount Angel Abbey Library to LCC.
+
+
+   .. py:attribute:: level_name
+      :type:  str
+
+
+   .. py:attribute:: elevation_ft
+      :type:  str
+
+
+   .. py:attribute:: stack_furniture
+      :type:  str
+
+
+   .. py:attribute:: lcc_classes
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: collection_focus
+      :type:  str
+
+
+   .. py:attribute:: daylight_character
+      :type:  str
+
+
+.. py:class:: PMESTFacetFormula
+
+   S. R. Ranganathan's five fundamental facets synthesized into Colon Classification notation.
+
+   Canonical punctuation sequence: ``BasicClass [P] ; [M] : [E] . [S] ' [T]``.
+
+
+   .. py:attribute:: basic_class
+      :type:  str
+
+
+   .. py:attribute:: personality
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: matter
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: energy
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: space
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: time
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: colon_notation
+      :type: str
+
+
+      Synthesize canonical Ranganathan Colon Classification string.
+
+
+   .. py:method:: to_dict() -> dict[str, str]
+
+      Serialize facet values alongside synthesized colon notation.
+
+      :returns: Dictionary of PMEST facets and synthesized string.
+
+
+
+.. py:function:: export_skos_jsonld() -> dict[str, Any]
+
+   Export the cross-classification concordance as a W3C SKOS JSON-LD ConceptScheme.
+
+   :returns: JSON-LD dictionary conforming to W3C SKOS ``ConceptScheme`` vocabulary.
+
+
+.. py:function:: parse_lcc_call_number(raw: str) -> LCCCallNumber
+
+   Parse a Library of Congress call number string into exact sortable components.
+
+   :param raw: Call number string such as ``"NA2810 .V5 1562"`` or ``"QA451 .H4 1926"``.
+
+   :returns: Parsed :class:`LCCCallNumber` instance.
+
+   :raises ValueError: If ``raw`` does not match valid LCC call-number syntax.
+
+
+.. py:function:: render_information_orders_svg() -> str
+
+   Render a standalone theme-safe SVG contrasting Tree, Facet, and Hypergraph orders.
+
+   :returns: XML-valid SVG document string.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+
