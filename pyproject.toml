@@ -1,0 +1,55 @@
+[project]
+name = "photon-platform-orders"
+dynamic = ["version"]
+authors = [
+  { name = "phi ARCHITECT", email = "github@phiarchitect.com" },
+]
+description = "Classic information orders, library classification systems (LCC, DDC, UDC, PMEST), knowledge trees, and parametric taxonomy models."
+readme = "README.rst"
+requires-python = ">=3.13"
+license = { file = "LICENSE" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+photon-orders = "photon_platform.orders.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["photon_platform*"]
+namespaces = true
+
+[tool.setuptools.dynamic]
+version = { attr = "photon_platform.orders.__version__" }
+
+[project.urls]
+"Website" = "https://photon-platform.github.io/orders"
+"Repository" = "https://github.com/photon-platform/orders"
+"Issues" = "https://github.com/photon-platform/orders/issues"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+src = ["src", "tests", "demos"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "ANN", "D"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.isort]
+known-first-party = ["photon_platform"]

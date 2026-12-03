@@ -1,0 +1,661 @@
+{
+  "imprint": {
+    "org": "photon-platform",
+    "repo": "orders",
+    "title": "Information Orders",
+    "subtitle": "Library Classification Systems, Knowledge Trees, Faceted Ontologies & Formal Prescriptions",
+    "domain": "information",
+    "protocol_version": "1.0"
+  },
+  "pillars": {
+    "library-systems": {
+      "title": "Library & Bibliographic Classification Systems",
+      "subtitle": "Enumerative and faceted library architectures from Callimachus and Gessner to LCC, Dewey, Otlet/UDC, and Ranganathan",
+      "accent": "#2b5b84"
+    },
+    "knowledge-trees": {
+      "title": "Universal Knowledge Trees & Visual Taxonomies",
+      "subtitle": "Philosophical trees, combinatorial wheels, synoptic brackets, and biological hierarchies",
+      "accent": "#b8860b"
+    },
+    "systems-hierarchies": {
+      "title": "Systems, Holarchies & Hypertext Orders",
+      "subtitle": "Nearly decomposable hierarchies, holons, Purple Numbers, relational algebra, and orthogonal hypergraphs",
+      "accent": "#2e6f40"
+    },
+    "formal-prescriptions": {
+      "title": "Formal Grammars, Rules & Semantic Standards",
+      "subtitle": "Generative rule prescriptions, shape grammars, and open knowledge-organization standards (SKOS, RDF, ISO 25964)",
+      "accent": "#8b3a3a"
+    }
+  },
+  "stages": [
+    "stage_0_candidate",
+    "stage_1_cataloged",
+    "stage_2_mirrored",
+    "stage_3_folios_vetted",
+    "stage_4_codex_live",
+    "stage_5_parametric_modeled"
+  ],
+  "works": [
+    {
+      "slug": "lcc-library-of-congress-classification",
+      "title": "Library of Congress Classification (LCC) Schedules & Outline",
+      "native_title": "Library of Congress Classification (Classes A–Z)",
+      "author": "Library of Congress (Herbert Putnam, Charles Martel, J. C. M. Hanson)",
+      "year": "1901–present",
+      "pillar": "library-systems",
+      "order_kind": "library_classification",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://www.loc.gov/catdir/cpso/lcco/",
+        "https://www.loc.gov/aba/publications/FreeLCC/freelcc.html"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "lcc-outline-az-synoptic",
+          "title": "21-Class Alphanumeric LCC Architecture & Cutter Call-Number Anatomy",
+          "capture_mode": "euclid_svg",
+          "notes": "PILOT #1: Active classification system of Mount Angel Abbey Library (phiarchitect/mountangel)."
+        },
+        {
+          "plate_id": "lcc-mount-angel-stack-map",
+          "title": "Mount Angel Abbey Library Architectural Levels Mapped to LCC Schedules (BX, NA, QA, Z)",
+          "capture_mode": "euclid_svg",
+          "notes": "Bridges Alvar Aalto's physical reading fan and birch stacks to LCC shelf order."
+        }
+      ],
+      "parametric_target": "Full 21-class LCC model, call-number parser, canonical shelf-order sort key, and Mount Angel Abbey Library spatial stack map.",
+      "cross_org_refs": ["phiarchitect/mountangel", "phiarchitect/orders", "geometor/orders"],
+      "notes": "US federal public-domain classification schedules governing Mount Angel Abbey Library and major research libraries."
+    },
+    {
+      "slug": "dewey-1876-classification",
+      "title": "A Classification and Subject Index for Cataloguing and Arranging the Books and Pamphlets of a Library",
+      "native_title": "A Classification and Subject Index (Amherst, 1876)",
+      "author": "Melvil Dewey",
+      "year": "1876",
+      "pillar": "library-systems",
+      "order_kind": "library_classification",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/aclassification00dewegoog",
+        "https://www.gutenberg.org/ebooks/12513"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "dewey-1876-ten-classes",
+          "title": "1876 Original Ten Main Classes & 100 Divisions Synoptic Table (42-Page First Edition)",
+          "capture_mode": "euclid_svg",
+          "notes": "PILOT #2: Compact 42-page public-domain masterpiece introducing relative decimal location."
+        }
+      ],
+      "parametric_target": "Executable 1876 ten-class decimal tree resolver and concordance to LCC/UDC/PMEST.",
+      "cross_org_refs": ["phiarchitect/orders"],
+      "notes": "Replaced fixed physical shelf coordinates with relative decimal subject addressing."
+    },
+    {
+      "slug": "otlet-traite-documentation-udc",
+      "title": "Universal Decimal Classification & Treatise on Documentation",
+      "native_title": "Manuel du Répertoire Bibliographique Universel (1905) / Traité de Documentation (1934)",
+      "author": "Paul Otlet & Henri La Fontaine",
+      "year": "1905 / 1934",
+      "pillar": "library-systems",
+      "order_kind": "faceted_ontology",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French"],
+      "archive_urls": [
+        "https://archive.org/details/manueldurpertoi00instgoog",
+        "https://archive.org/details/OtletTraitDocumentationUgent"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "otlet-mundaneum-diagrams",
+          "title": "Mundaneum Visual Knowledge Diagrams & Synthetic Auxiliary Notation Tables",
+          "capture_mode": "euclid_svg",
+          "notes": "Remarkable modernist visual diagrams of universal hyper-documentation and relational punctuation."
+        }
+      ],
+      "parametric_target": "UDC auxiliary-facet relation parser (: , + / = ()) bridging enumerative decimals to facet synthesis.",
+      "cross_org_refs": ["photon-platform/engelbart", "photon-platform/nelson"],
+      "notes": "Direct pre-digital ancestor of hypertext, semantic linking, and the PHOTON Platform."
+    },
+    {
+      "slug": "ranganathan-colon-pmest",
+      "title": "The Five Laws of Library Science, Colon Classification & Prolegomena to Library Classification",
+      "native_title": "Colon Classification (1933) / Prolegomena (1937)",
+      "author": "S. R. Ranganathan",
+      "year": "1931 / 1933 / 1937",
+      "pillar": "library-systems",
+      "order_kind": "faceted_ontology",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "ranganathan-pmest-lattice",
+          "title": "PMEST Fundamental Categories (Personality, Matter, Energy, Space, Time) Facet Formula",
+          "capture_mode": "euclid_svg",
+          "notes": "Analytical-synthetic facet architecture directly inspiring Swedish SfB and ISO 12006-2/OmniClass."
+        }
+      ],
+      "parametric_target": "Executable PMEST colon-notation synthesizer and SfB/OmniClass architectural facet bridge.",
+      "cross_org_refs": ["phiarchitect/orders", "phiarchitect/holonica"],
+      "notes": "Breakthrough analytico-synthetic theory: compose order dynamically from orthogonal facets rather than rigid trees."
+    },
+    {
+      "slug": "callimachus-pinakes",
+      "title": "Pinakes (Tables of Persons Eminent in Every Branch of Learning)",
+      "native_title": "Πίνακες (Pinakes)",
+      "author": "Callimachus of Cyrene",
+      "year": "c. 245 BCE",
+      "pillar": "library-systems",
+      "order_kind": "library_classification",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Greek", "English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "pinakes-alexandria-schema",
+          "title": "Reconstructed 120-Scroll Library of Alexandria Genre-Author-Incipit Taxonomy",
+          "capture_mode": "table_data",
+          "notes": "Archetypal catalog uniting thematic classes, alphabetical author order, incipit, and line count."
+        }
+      ],
+      "parametric_target": "Historical root record in the Library Classification Lineage table.",
+      "cross_org_refs": ["geometor/euclid"],
+      "notes": "First known systematic library catalog in Western history (Library of Alexandria)."
+    },
+    {
+      "slug": "gessner-bibliotheca-pandectae",
+      "title": "Universal Library & Pandects (21-Class Knowledge Order)",
+      "native_title": "Bibliotheca Universalis (1545) & Pandectae (1548)",
+      "author": "Conrad Gessner",
+      "year": "1545–1548",
+      "pillar": "library-systems",
+      "order_kind": "library_classification",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Latin"],
+      "archive_urls": [
+        "https://www.e-rara.ch/zuz/content/titleinfo/1224605",
+        "https://www.e-rara.ch/zuz/content/titleinfo/1224606"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "gessner-pandectae-21-books",
+          "title": "Pandectae Synoptic Table of 21 Disciplines (Trivium & Quadrivium to Mechanics & Theology)",
+          "capture_mode": "euclid_svg",
+          "notes": "Renaissance Zurich print synoptic chart organizing all known Latin, Greek, and Hebrew books."
+        }
+      ],
+      "parametric_target": "21-class Renaissance knowledge hierarchy compared against Diderot and LCC.",
+      "cross_org_refs": ["geometor/press"],
+      "notes": "Father of modern bibliography; paired alphabetical author catalog with thematic Pandectae."
+    },
+    {
+      "slug": "naude-advis-bibliotheque",
+      "title": "Advice on Establishing a Library",
+      "native_title": "Advis pour dresser une bibliothèque",
+      "author": "Gabriel Naudé",
+      "year": "1627",
+      "pillar": "library-systems",
+      "order_kind": "library_classification",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French", "English"],
+      "archive_urls": [
+        "https://gallica.bnf.fr/ark:/12148/bpt6k5469412q",
+        "https://archive.org/details/instructionsconc00naud"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "naude-faculties-shelf-order",
+          "title": "Naudé's Seven Faculties & Architectural Prescriptions for Light, Orientation, and Access",
+          "capture_mode": "table_data",
+          "notes": "Explicitly links library architecture (daylight, elevation, dryness) to shelf arrangement."
+        }
+      ],
+      "parametric_target": "Architectural-bibliographic requirements map linking Naudé to Mount Angel Abbey Library.",
+      "cross_org_refs": ["phiarchitect/mountangel", "phiarchitect/orders"],
+      "notes": "Foundational treatise uniting library science with physical library architecture."
+    },
+    {
+      "slug": "cutter-rules-expansive",
+      "title": "Rules for a Printed Dictionary Catalogue & Expansive Classification",
+      "native_title": "Rules for a Dictionary Catalog (1876) / Expansive Classification (1891)",
+      "author": "Charles Ammi Cutter",
+      "year": "1876 / 1891–1893",
+      "pillar": "library-systems",
+      "order_kind": "library_classification",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/rulesforadictio06cuttgoog",
+        "https://archive.org/details/expansiveclassif01cutt"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "cutter-alphanumeric-notation",
+          "title": "Cutter Expansive A–Z Base & Author-Number Table (Direct Ancestor of LCC)",
+          "capture_mode": "table_data",
+          "notes": "Invented Cutter numbers still embedded in every Library of Congress call number."
+        }
+      ],
+      "parametric_target": "Cutter-number alphanumeric author encoding integrated with LCC parser.",
+      "cross_org_refs": ["phiarchitect/mountangel"],
+      "notes": "Directly shaped the Library of Congress A–Z notation and Cutter author numbers."
+    },
+    {
+      "slug": "bliss-organization-of-knowledge",
+      "title": "The Organization of Knowledge and the System of the Sciences & Bibliographic Classification",
+      "native_title": "The Organization of Knowledge (1929) / BC1 & BC2",
+      "author": "Henry Evelyn Bliss",
+      "year": "1929 / 1935",
+      "pillar": "library-systems",
+      "order_kind": "faceted_ontology",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "bliss-gradation-by-speciality",
+          "title": "Bliss's Gradation by Speciality (Philosophy → Logic/Math → Physics → Biology → Society → Arts)",
+          "capture_mode": "euclid_svg",
+          "notes": "Orders disciplines along evolutionary dependence and scientific consensus."
+        }
+      ],
+      "parametric_target": "Gradation-by-speciality dependency DAG.",
+      "cross_org_refs": ["geometor/orders"],
+      "notes": "BC2 became one of the purest modern faceted classification implementations."
+    },
+    {
+      "slug": "porphyry-isagoge-tree",
+      "title": "Isagoge (Introduction to Aristotle's Categories — Tree of Porphyry)",
+      "native_title": "Εἰσαγωγή (Isagoge / Arbor Porphyriana)",
+      "author": "Porphyry of Tyre",
+      "year": "c. 270 CE",
+      "pillar": "knowledge-trees",
+      "order_kind": "knowledge_tree",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Greek", "Latin", "English"],
+      "archive_urls": [
+        "https://archive.org/details/organonorlogica01arisgoog"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "arbor-porphyriana",
+          "title": "Arbor Porphyriana: Binary Genus-Differentia Dichotomy (Substance → Human)",
+          "capture_mode": "euclid_svg",
+          "notes": "Archetypal tree diagram of Western classification theory (1,700+ years of influence)."
+        }
+      ],
+      "parametric_target": "Binary genus-differentia tree generator.",
+      "cross_org_refs": ["geometor/aristotle", "geometor/proclus"],
+      "notes": "Visualized Aristotle's Categories as a nested dichotomous tree diagram."
+    },
+    {
+      "slug": "llull-ars-magna",
+      "title": "The Great Art & Brief Art (Combinatorial Knowledge Wheels)",
+      "native_title": "Ars Magna / Ars Brevis",
+      "author": "Ramon Llull",
+      "year": "c. 1305–1308",
+      "pillar": "knowledge-trees",
+      "order_kind": "knowledge_tree",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Latin", "Catalan", "English"],
+      "archive_urls": [
+        "https://www.e-rara.ch/bau_1/content/titleinfo/1289460"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "llull-figura-a-t-quarta",
+          "title": "Figura A, Figura T & Quarta Figura (Concentric Rotating Combinatorial Discs)",
+          "capture_mode": "euclid_svg",
+          "notes": "Mechanical paper wheels generating ordered combinations of conceptual primitives."
+        }
+      ],
+      "parametric_target": "Parametric Llullian concentric combinatorial wheel SVG generator.",
+      "cross_org_refs": ["geometor/orders", "geometor/cusa"],
+      "notes": "Precursor to faceted combinatorics, Leibniz's Characteristica, and computing."
+    },
+    {
+      "slug": "ramus-dialectique-synoptic",
+      "title": "Dialectics & Dichotomous Synoptic Charts",
+      "native_title": "Dialectique / Scholae in liberales artes",
+      "author": "Petrus Ramus (Pierre de la Ramée)",
+      "year": "1555–1569",
+      "pillar": "knowledge-trees",
+      "order_kind": "knowledge_tree",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French", "Latin"],
+      "archive_urls": [
+        "https://gallica.bnf.fr/ark:/12148/bpt6k708750"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "ramus-bracket-chart",
+          "title": "Ramist Left-to-Right Brace-Bracketed Dichotomous Knowledge Tables",
+          "capture_mode": "euclid_svg",
+          "notes": "Popularized horizontal braced tree typography directly echoed in modern outlines."
+        }
+      ],
+      "parametric_target": "Horizontal Ramist brace-tree SVG layout engine.",
+      "cross_org_refs": ["photon-platform/engelbart"],
+      "notes": "Transformed print layout into a spatial hierarchy of nested brackets."
+    },
+    {
+      "slug": "bacon-advancement-of-learning",
+      "title": "The Advancement of Learning & Novum Organum",
+      "native_title": "Of the Proficience and Advancement of Learning",
+      "author": "Francis Bacon",
+      "year": "1605 / 1620",
+      "pillar": "knowledge-trees",
+      "order_kind": "knowledge_tree",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English", "Latin"],
+      "archive_urls": [
+        "https://archive.org/details/advancementoflea00bacouoft"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "bacon-three-faculties-tree",
+          "title": "Tripartite Division of Human Learning: Memory (History), Imagination (Poesy), Reason (Philosophy)",
+          "capture_mode": "euclid_svg",
+          "notes": "Direct conceptual ancestor of Diderot's Encyclopédie tree and Dewey's inverted order."
+        }
+      ],
+      "parametric_target": "Baconian tripartite root tree mapped to Diderot (1751) and Dewey (1876).",
+      "cross_org_refs": ["geometor/aristotle"],
+      "notes": "Anchored the modern scientific encyclopedia tradition."
+    },
+    {
+      "slug": "wilkins-real-character-1668",
+      "title": "An Essay towards a Real Character, and a Philosophical Language",
+      "native_title": "An Essay towards a Real Character, and a Philosophical Language",
+      "author": "John Wilkins",
+      "year": "1668",
+      "pillar": "knowledge-trees",
+      "order_kind": "faceted_ontology",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://archive.org/details/essaytowardsreal00wilk"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "wilkins-40-genera-tables",
+          "title": "40 Universal Genera Synoptic Tables & Geometric Ideographic Glyph Grammar",
+          "capture_mode": "euclid_svg",
+          "notes": "Constructs every concept's visual glyph directly from its genus-difference-species address."
+        }
+      ],
+      "parametric_target": "Wilkins 40-genus ontology tree and geometric real-character glyph synthesizer.",
+      "cross_org_refs": ["geometor/orders"],
+      "notes": "Extraordinary 17th-century Royal Society attempt at a self-describing universal ontology."
+    },
+    {
+      "slug": "diderot-systeme-figure-1751",
+      "title": "Figurative System of Human Knowledge (Encyclopédie Fold-Out Tree)",
+      "native_title": "Système figuré des connaissances humaines (Encyclopédie, Tome I)",
+      "author": "Denis Diderot & Jean le Rond d'Alembert",
+      "year": "1751",
+      "pillar": "knowledge-trees",
+      "order_kind": "knowledge_tree",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["French", "English"],
+      "archive_urls": [
+        "https://gallica.bnf.fr/ark:/12148/bpt6k50533b"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "encyclopedie-systeme-figure-foldout",
+          "title": "Fold-Out Synoptic Chart: Entendement → Mémoire, Raison, Imagination",
+          "capture_mode": "euclid_svg",
+          "notes": "PILOT PLATE: Iconic Enlightenment fold-out diagram uniting tree order with cross-references (renvois)."
+        }
+      ],
+      "parametric_target": "Full JSON tree & interactive SVG reconstruction of the 1751 Système figuré.",
+      "cross_org_refs": ["photon-platform/nelson"],
+      "notes": "Paired Baconian tree taxonomy with non-hierarchical hypertextual cross-references (renvois)."
+    },
+    {
+      "slug": "linnaeus-systema-naturae",
+      "title": "System of Nature (Binomial Taxonomic Hierarchy)",
+      "native_title": "Systema Naturae per Regna Tria Naturae",
+      "author": "Carl Linnaeus",
+      "year": "1735 / 1758",
+      "pillar": "knowledge-trees",
+      "order_kind": "knowledge_tree",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Latin"],
+      "archive_urls": [
+        "https://archive.org/details/mobot31753000798865"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "linnaeus-1735-folio-tables",
+          "title": "1735 Broadsheet Tables: Regnum → Classis → Ordo → Genus → Species",
+          "capture_mode": "euclid_svg",
+          "notes": "Codified the rank-nested biological hierarchy and binomial naming prescription."
+        }
+      ],
+      "parametric_target": "Strict ranked-tree schema comparator (Kingdom–Species vs. IFC Spatial Containment).",
+      "cross_org_refs": ["geometor/thompson", "phiarchitect/holonica"],
+      "notes": "Definitive archetype of ranked nested classification and standardized nomenclature."
+    },
+    {
+      "slug": "bush-as-we-may-think-1945",
+      "title": "As We May Think (Associative Indexing & Memex)",
+      "native_title": "As We May Think (The Atlantic Monthly)",
+      "author": "Vannevar Bush",
+      "year": "1945",
+      "pillar": "systems-hierarchies",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "bush-associative-trails",
+          "title": "Associative Trail Topology vs. Single-Parent Library Filing",
+          "capture_mode": "euclid_svg",
+          "notes": "Explicit critique of artificial alphabetic/numerical filing; catalyst for Engelbart and Nelson."
+        }
+      ],
+      "parametric_target": "Associative trail graph primitive contrasted with strict trees.",
+      "cross_org_refs": ["photon-platform/engelbart", "photon-platform/nelson"],
+      "notes": "Sparked the shift from static hierarchical filing to augmented associative trails."
+    },
+    {
+      "slug": "simon-architecture-of-complexity-1962",
+      "title": "The Architecture of Complexity (Nearly Decomposable Hierarchies)",
+      "native_title": "The Architecture of Complexity (Proceedings of the APS, Vol. 106, No. 6)",
+      "author": "Herbert A. Simon",
+      "year": "1962",
+      "pillar": "systems-hierarchies",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "simon-hora-tempus-hierarchy",
+          "title": "Hora & Tempus Watchmakers: Stable Sub-Assemblies & Nearly Decomposable Matrices",
+          "capture_mode": "euclid_svg",
+          "notes": "Proves mathematically why hierarchical modular systems evolve exponentially faster."
+        }
+      ],
+      "parametric_target": "Block-diagonal nearly-decomposable coupling matrix model.",
+      "cross_org_refs": ["phiarchitect/holonica", "phiarchitect/orders"],
+      "notes": "Foundational theoretical bridge connecting architectural modularity, biology, and information systems."
+    },
+    {
+      "slug": "koestler-holarchy-1967",
+      "title": "The Ghost in the Machine (Holons & Open Hierarchical Systems)",
+      "native_title": "The Ghost in the Machine",
+      "author": "Arthur Koestler",
+      "year": "1967",
+      "pillar": "systems-hierarchies",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "koestler-janus-holarchy",
+          "title": "Janus-Faced Holon: Self-Assertive Whole Inward, Integrative Part Outward",
+          "capture_mode": "euclid_svg",
+          "notes": "Directly powers phiarchitect/holonica's compositional engine."
+        }
+      ],
+      "parametric_target": "Holarchic bidirectional whole-part interface specification.",
+      "cross_org_refs": ["phiarchitect/holonica"],
+      "notes": "Resolves the false tension between rigid top-down hierarchy and autonomous components."
+    },
+    {
+      "slug": "engelbart-nelson-hypertext-orders",
+      "title": "Purple Numbers (OHS) & Xanalogical zzstructure — Sibling PHOTON Archives",
+      "native_title": "Augmenting Human Intellect (1962) / Literary Machines (1981) / ZigZag (2001)",
+      "author": "Douglas C. Engelbart & Theodor Holm Nelson",
+      "year": "1962–2001",
+      "pillar": "systems-hierarchies",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://photon-platform.github.io/engelbart/",
+        "https://photon-platform.github.io/nelson/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "engelbart-nelson-duality",
+          "title": "Hierarchical Purple-Number Outlines & Viewspecs vs. Orthogonal zzstructure Dimensions",
+          "capture_mode": "euclid_svg",
+          "notes": "Anchored directly in sibling repos photon-platform/engelbart and photon-platform/nelson."
+        }
+      ],
+      "parametric_target": "Structural transform linking Purple Number outline paths, PMEST facets, and zzstructure cells.",
+      "cross_org_refs": ["photon-platform/engelbart", "photon-platform/nelson"],
+      "notes": "Live InterSphinx anchors already built inside photon-platform."
+    },
+    {
+      "slug": "codd-relational-model-1970",
+      "title": "A Relational Model of Data for Large Shared Data Banks",
+      "native_title": "Communications of the ACM, Vol. 13, No. 6",
+      "author": "Edgar F. Codd",
+      "year": "1970",
+      "pillar": "systems-hierarchies",
+      "order_kind": "formal_grammar",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "codd-relational-normalization",
+          "title": "Decoupling Logical n-ary Relations from Physical Hierarchical Access Paths",
+          "capture_mode": "euclid_svg",
+          "notes": "Replaced brittle tree/network database pointers with set-theoretic relational algebra."
+        }
+      ],
+      "parametric_target": "Relational vs. hierarchical schema comparison in the Structural Morphisms study.",
+      "cross_org_refs": ["geometor/orders"],
+      "notes": "Mathematical foundation of modern structured data organization."
+    },
+    {
+      "slug": "wurman-information-architects-latch",
+      "title": "Information Architects (The Five Hat Racks / LATCH)",
+      "native_title": "Information Architects",
+      "author": "Richard Saul Wurman",
+      "year": "1996",
+      "pillar": "systems-hierarchies",
+      "order_kind": "faceted_ontology",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "wurman-latch-axes",
+          "title": "LATCH Organizing Axes: Location, Alphabet, Time, Category, Hierarchy",
+          "capture_mode": "euclid_svg",
+          "notes": "Coined 'Information Architecture' as an architect trained under Louis Kahn."
+        }
+      ],
+      "parametric_target": "LATCH organizing-axis tags integrated into the Cross-System Concordance.",
+      "cross_org_refs": ["phiarchitect/orders"],
+      "notes": "Architect-turned-information-designer proving architecture and information share one organizing grammar."
+    },
+    {
+      "slug": "stiny-gips-shape-grammars-1972",
+      "title": "Shape Grammars and the Generative Specification of Painting and Sculpture",
+      "native_title": "IFIP Congress 1971 / Information Processing 71",
+      "author": "George Stiny & James Gips",
+      "year": "1972",
+      "pillar": "formal-prescriptions",
+      "order_kind": "formal_grammar",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "stiny-palladian-grammar",
+          "title": "Formal Shape-Rule Derivations (e.g., Stiny & Mitchell 1978 Palladian Villa Grammar)",
+          "capture_mode": "euclid_svg",
+          "notes": "Directly connects formal linguistic production rules (Pāṇini/Chomsky) to Palladian architecture."
+        }
+      ],
+      "parametric_target": "Rule-production grammar spec bridging photon-platform/orders and phiarchitect/orders.",
+      "cross_org_refs": ["phiarchitect/orders", "geometor/orders"],
+      "notes": "Formalizes architectural drawing canons as generative production systems."
+    },
+    {
+      "slug": "w3c-skos-rdf-iso25964",
+      "title": "W3C SKOS (Simple Knowledge Organization System), RDF & ISO 25964",
+      "native_title": "SKOS Reference (W3C Recommendation, 2009)",
+      "author": "W3C Semantic Web Deployment Working Group / ISO",
+      "year": "2009–present",
+      "pillar": "formal-prescriptions",
+      "order_kind": "formal_grammar",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://www.w3.org/TR/skos-reference/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "skos-broader-narrower-related",
+          "title": "SKOS ConceptScheme Graph: skos:broader, skos:narrower, skos:related, skos:exactMatch",
+          "capture_mode": "euclid_svg",
+          "notes": "Open semantic web serialization for thesauri, classifications, and cross-org crosswalks."
+        }
+      ],
+      "parametric_target": "SKOS JSON-LD exporter for LCC, Dewey, PMEST, and cross-org shelf concepts.",
+      "cross_org_refs": ["photon-platform/publish", "photon-platform/clerk"],
+      "notes": "Open web standard for machine-readable vocabularies and cross-classification mappings."
+    }
+  ]
+}
