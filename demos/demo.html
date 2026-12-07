@@ -64,6 +64,9 @@
           <a href="../mendeleev_1869/index.html"  >Mendeleev (1869)</a>
         </li>
         <li>
+          <a href="../lcc/index.html"  >LCC Schedules</a>
+        </li>
+        <li>
           <a href="../canon/index.html"  >Canon</a>
         </li>
         <li>
@@ -117,8 +120,10 @@
             <span class="n">MOUNT_ANGEL_SHELF_MAP</span><span class="p">,</span>
             <span class="n">PMESTFacetFormula</span><span class="p">,</span>
             <span class="n">load_shelf</span><span class="p">,</span>
+            <span class="n">mount_angel_bay_for_call_number</span><span class="p">,</span>
             <span class="n">parse_lcc_call_number</span><span class="p">,</span>
             <span class="n">render_information_orders_svg</span><span class="p">,</span>
+            <span class="n">render_mount_angel_lcc_svg</span><span class="p">,</span>
         <span class="p">)</span>
 
 
@@ -149,10 +154,18 @@
             <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">=== Ranganathan PMEST Synthesis ===</span><span class="se">\n</span><span class="s2">  </span><span class="si">{</span><span class="n">pmest</span><span class="o">.</span><span class="n">colon_notation</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
             <span class="n">repo_root</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parents</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
-            <span class="n">svg_path</span> <span class="o">=</span> <span class="n">repo_root</span> <span class="o">/</span> <span class="s2">"docsrc"</span> <span class="o">/</span> <span class="s2">"_static"</span> <span class="o">/</span> <span class="s2">"images"</span> <span class="o">/</span> <span class="s2">"information_orders_morphologies.svg"</span>
-            <span class="n">svg_path</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+            <span class="n">img_dir</span> <span class="o">=</span> <span class="n">repo_root</span> <span class="o">/</span> <span class="s2">"docsrc"</span> <span class="o">/</span> <span class="s2">"_static"</span> <span class="o">/</span> <span class="s2">"images"</span>
+            <span class="n">img_dir</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="n">parents</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+            <span class="n">svg_path</span> <span class="o">=</span> <span class="n">img_dir</span> <span class="o">/</span> <span class="s2">"information_orders_morphologies.svg"</span>
             <span class="n">svg_path</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">render_information_orders_svg</span><span class="p">(),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
-            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Generated SVG diagram: </span><span class="si">{</span><span class="n">svg_path</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+            <span class="n">ma_svg</span> <span class="o">=</span> <span class="n">img_dir</span> <span class="o">/</span> <span class="s2">"mount_angel_lcc_section.svg"</span>
+            <span class="n">ma_svg</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">render_mount_angel_lcc_svg</span><span class="p">(),</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Generated SVG diagrams: </span><span class="si">{</span><span class="n">svg_path</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">ma_svg</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">=== Mount Angel Call-Number Resolution ==="</span><span class="p">)</span>
+            <span class="k">for</span> <span class="n">call_str</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"NA2810 .V5 1562"</span><span class="p">,</span> <span class="s2">"BX3001 .B4"</span><span class="p">,</span> <span class="s2">"QA451 .H4 1926"</span><span class="p">,</span> <span class="s2">"Z696 .U4"</span><span class="p">):</span>
+                <span class="n">bay</span> <span class="o">=</span> <span class="n">mount_angel_bay_for_call_number</span><span class="p">(</span><span class="n">call_str</span><span class="p">)</span>
+                <span class="n">lvl</span> <span class="o">=</span> <span class="n">bay</span><span class="p">[</span><span class="s2">"mount_angel_level"</span><span class="p">]</span>
+                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">bay</span><span class="p">[</span><span class="s1">'call_number'</span><span class="p">]</span><span class="si">}</span><span class="s2"> -&gt; </span><span class="si">{</span><span class="n">lvl</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">bay</span><span class="p">[</span><span class="s1">'elevation_ft'</span><span class="p">]</span><span class="si">}</span><span class="s2">) [</span><span class="si">{</span><span class="n">bay</span><span class="p">[</span><span class="s1">'folio_ref'</span><span class="p">]</span><span class="si">}</span><span class="s2">]"</span><span class="p">)</span>
 
 
         <span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
@@ -249,7 +262,7 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../_static/documentation_options.js?v=e259d695"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>

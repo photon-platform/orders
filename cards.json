@@ -1247,6 +1247,991 @@
       "image": "https://photon-platform.github.io/orders/_static/images/information_orders_morphologies.svg",
       "image_alt": "Three Structural Morphologies of Information and Library Orders"
     },
+    "lcc/class_b_monasticism/christianity_theology/index": {
+      "id": "lcc/class_b_monasticism/christianity_theology/index",
+      "docname": "lcc/class_b_monasticism/christianity_theology/index",
+      "type": "section",
+      "title": "Christianity, Scripture & Theology (BR–BV)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/christianity_theology/",
+      "kicker": "PHOTON • orders",
+      "description": "Core Christian textual and liturgical schedules BR (Early Fathers & Church History), BS (The Bible), BT (Doctrinal Theology), and BV (Practical Theology, Liturgy, Hymnology, Asceticism, Mysticism).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Christianity, Scripture & Theology (BR–BV)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/christianity_theology/notes": {
+      "id": "lcc/class_b_monasticism/christianity_theology/notes",
+      "docname": "lcc/class_b_monasticism/christianity_theology/notes",
+      "type": "section",
+      "title": "Christianity, Scripture & Theology (BR–BV) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/christianity_theology/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Patristics (BR60–67), Scripture (BS), and Liturgical/Hymnological studies (BV169–530) bridge theological order with harmonic sacred-music order (Class M).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Christianity, Scripture & Theology (BR–BV) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/christianity_theology/summary": {
+      "id": "lcc/class_b_monasticism/christianity_theology/summary",
+      "docname": "lcc/class_b_monasticism/christianity_theology/summary",
+      "type": "section",
+      "title": "Christianity, Scripture & Theology (BR–BV) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/christianity_theology/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Core Christian textual and liturgical schedules BR (Early Fathers & Church History), BS (The Bible), BT (Doctrinal Theology), and BV (Practical Theology, Liturgy, Hymnology, Asceticism, Mysticism).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Christianity, Scripture & Theology (BR–BV) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/index": {
+      "id": "lcc/class_b_monasticism/index",
+      "docname": "lcc/class_b_monasticism/index",
+      "type": "section",
+      "title": "Class B — Philosophy, Theology & Monasticism (B–BX)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/",
+      "kicker": "PHOTON • orders",
+      "description": "23 official LCC folios spanning philosophy (B–BJ), world religions (BL–BQ), Christianity & liturgy (BR–BV), and Christian denominations with Benedictine monasticism (BX2400–4563).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class B — Philosophy, Psychology, Religion.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/overview_philosophy/index": {
+      "id": "lcc/class_b_monasticism/overview_philosophy/index",
+      "docname": "lcc/class_b_monasticism/overview_philosophy/index",
+      "type": "section",
+      "title": "Class B Overview & Philosophy Subclasses (B–BJ)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/overview_philosophy/",
+      "kicker": "PHOTON • orders",
+      "description": "Class B cover index and philosophical subclasses B (General Philosophy), BC (Logic), BD (Speculative Philosophy & Cosmology), BF (Psychology), BH (Aesthetics), and BJ (Ethics).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "Class B Overview & Philosophy Subclasses (B–BJ)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/overview_philosophy/notes": {
+      "id": "lcc/class_b_monasticism/overview_philosophy/notes",
+      "docname": "lcc/class_b_monasticism/overview_philosophy/notes",
+      "type": "section",
+      "title": "Class B Overview & Philosophy Subclasses (B–BJ) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/overview_philosophy/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Mount Angel Abbey Library shelters Class B philosophy and reference collections along Aalto’s cantilevered Mezzanine Reference Gallery (-5’-4”) and Level 2 upper stacks (-14’-0”).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class B — Philosophy, Psychology, Religion.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/overview_philosophy/summary": {
+      "id": "lcc/class_b_monasticism/overview_philosophy/summary",
+      "docname": "lcc/class_b_monasticism/overview_philosophy/summary",
+      "type": "section",
+      "title": "Class B Overview & Philosophy Subclasses (B–BJ) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/overview_philosophy/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class B cover index and philosophical subclasses B (General Philosophy), BC (Logic), BD (Speculative Philosophy & Cosmology), BF (Psychology), BH (Aesthetics), and BJ (Ethics).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class B — Philosophy, Psychology, Religion.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/subclass_bx_monasticism/index": {
+      "id": "lcc/class_b_monasticism/subclass_bx_monasticism/index",
+      "docname": "lcc/class_b_monasticism/subclass_bx_monasticism/index",
+      "type": "section",
+      "title": "Subclass BX — Christian Denominations & Monastic Orders",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/subclass_bx_monasticism/",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass BX Christian Denominations featuring BX2400–4563 Monasticism and Religious Orders, BX2890–4192 Religious Orders of Men (Benedictines BX3001–3050), and BX4600–4644 Churches, Cathedrals, and Abbeys.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0021.g1.png",
+      "image_alt": "Subclass BX — Christian Denominations & Monastic Orders",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/subclass_bx_monasticism/notes": {
+      "id": "lcc/class_b_monasticism/subclass_bx_monasticism/notes",
+      "docname": "lcc/class_b_monasticism/subclass_bx_monasticism/notes",
+      "type": "section",
+      "title": "Subclass BX — Christian Denominations & Monastic Orders — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/subclass_bx_monasticism/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Core Mount Angel Abbey focal schedule: BX2400–4563 (Monasticism) and BX2890–4192 (Religious Orders of Men, housing the Rule of St. Benedict at BX3001–3050). Wired directly to MOUNT_ANGEL_SHELF_MAP in…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0021.g1.png",
+      "image_alt": "Official LCC Class BX outline showing BX2400-4563 Monasticism and Religious Orders, BX2890-4192 Religious Orders of Men, and BX4600-4644 Abbeys.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/subclass_bx_monasticism/summary": {
+      "id": "lcc/class_b_monasticism/subclass_bx_monasticism/summary",
+      "docname": "lcc/class_b_monasticism/subclass_bx_monasticism/summary",
+      "type": "section",
+      "title": "Subclass BX — Christian Denominations & Monastic Orders — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/subclass_bx_monasticism/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass BX Christian Denominations featuring BX2400–4563 Monasticism and Religious Orders, BX2890–4192 Religious Orders of Men (Benedictines BX3001–3050), and BX4600–4644 Churches, Cathedrals, and Abbeys.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0021.g1.png",
+      "image_alt": "Official LCC Class BX outline showing BX2400-4563 Monasticism and Religious Orders, BX2890-4192 Religious Orders of Men, and BX4600-4644 Abbeys.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/summary": {
+      "id": "lcc/class_b_monasticism/summary",
+      "docname": "lcc/class_b_monasticism/summary",
+      "type": "section",
+      "title": "Class B — Philosophy, Theology & Monasticism (B–BX) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class B spans 23 official outline pages from general philosophy (B) and logic (BC) through scripture (BS), practical liturgy (BV), and Christian denominations (BX) — anchoring Mount Angel Abbey Library’s Mezzanine Reference Gallery and…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class B — Philosophy, Theology & Monasticism (B–BX) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/world_religions/index": {
+      "id": "lcc/class_b_monasticism/world_religions/index",
+      "docname": "lcc/class_b_monasticism/world_religions/index",
+      "type": "section",
+      "title": "World Religions & Comparative Traditions (BL–BQ)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/world_religions/",
+      "kicker": "PHOTON • orders",
+      "description": "Comparative religious schedules BL (Religions, Mythology, Rationalism), BM (Judaism), BP (Islam, Bahai Faith, Theosophy), and BQ (Buddhism & Sangha monasticism).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "World Religions & Comparative Traditions (BL–BQ)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/world_religions/notes": {
+      "id": "lcc/class_b_monasticism/world_religions/notes",
+      "docname": "lcc/class_b_monasticism/world_religions/notes",
+      "type": "section",
+      "title": "World Religions & Comparative Traditions (BL–BQ) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/world_religions/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Note the cross-cultural parallel between Buddhist monastic Sangha orders (BQ6001–6160) on folio 0014 and Christian monasticism (BX2400–4563) on folio 0021.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "World Religions & Comparative Traditions (BL–BQ) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_b_monasticism/world_religions/summary": {
+      "id": "lcc/class_b_monasticism/world_religions/summary",
+      "docname": "lcc/class_b_monasticism/world_religions/summary",
+      "type": "section",
+      "title": "World Religions & Comparative Traditions (BL–BQ) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_b_monasticism/world_religions/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Comparative religious schedules BL (Religions, Mythology, Rationalism), BM (Judaism), BP (Islam, Bahai Faith, Theosophy), and BQ (Buddhism & Sangha monasticism).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "World Religions & Comparative Traditions (BL–BQ) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/index": {
+      "id": "lcc/class_n_architecture/index",
+      "docname": "lcc/class_n_architecture/index",
+      "type": "section",
+      "title": "Class N — Fine Arts & Architecture (N–NX)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/",
+      "kicker": "PHOTON • orders",
+      "description": "9 official LCC folios uniting Visual Arts (N), Architecture (NA1–9428 — Vitruvius, Vignola, Religious Architecture), Sculpture, Drawing, Painting, Copperplate Print Media, and Decorative Arts.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0024.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class N — Fine Arts (including Subclass NA Architecture).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/overview_visual_arts/index": {
+      "id": "lcc/class_n_architecture/overview_visual_arts/index",
+      "docname": "lcc/class_n_architecture/overview_visual_arts/index",
+      "type": "section",
+      "title": "Class N Overview & Subclass N — Visual Arts",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/overview_visual_arts/",
+      "kicker": "PHOTON • orders",
+      "description": "Class N overview banner and Subclass N (Visual Arts, N1–9211) establishing theory, aesthetics, museum collections, and art history ahead of Architecture.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0024.g1.png",
+      "image_alt": "Class N Overview & Subclass N — Visual Arts",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/overview_visual_arts/notes": {
+      "id": "lcc/class_n_architecture/overview_visual_arts/notes",
+      "docname": "lcc/class_n_architecture/overview_visual_arts/notes",
+      "type": "section",
+      "title": "Class N Overview & Subclass N — Visual Arts — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/overview_visual_arts/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class N sits directly adjacent to Class M (Music) on Level 2 of Alvar Aalto’s fan-shaped stack room at Mount Angel Abbey Library, bathed in northern Willamette Valley daylight.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0024.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class N — Fine Arts (including Subclass NA Architecture).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/overview_visual_arts/summary": {
+      "id": "lcc/class_n_architecture/overview_visual_arts/summary",
+      "docname": "lcc/class_n_architecture/overview_visual_arts/summary",
+      "type": "section",
+      "title": "Class N Overview & Subclass N — Visual Arts — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/overview_visual_arts/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class N overview banner and Subclass N (Visual Arts, N1–9211) establishing theory, aesthetics, museum collections, and art history ahead of Architecture.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0024.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class N — Fine Arts (including Subclass NA Architecture).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/prints_decorative_arts/index": {
+      "id": "lcc/class_n_architecture/prints_decorative_arts/index",
+      "docname": "lcc/class_n_architecture/prints_decorative_arts/index",
+      "type": "section",
+      "title": "Print Media, Decorative Arts & General Arts (NE–NX)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/prints_decorative_arts/",
+      "kicker": "PHOTON • orders",
+      "description": "Engraving, copperplate printmaking, decorative crafts, and multidisciplinary art schedules NE (Print Media), NK (Decorative Arts), and NX (Arts in General).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Print Media, Decorative Arts & General Arts (NE–NX)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/prints_decorative_arts/notes": {
+      "id": "lcc/class_n_architecture/prints_decorative_arts/notes",
+      "docname": "lcc/class_n_architecture/prints_decorative_arts/notes",
+      "type": "section",
+      "title": "Print Media, Decorative Arts & General Arts (NE–NX) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/prints_decorative_arts/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Copperplate engraving (NE1400–1879, the exact medium of Vignola’s 1562 Regola) and woodcut block books link historical book-arts production to the Digital Scriptorium workflow.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Print Media, Decorative Arts & General Arts (NE–NX) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/prints_decorative_arts/summary": {
+      "id": "lcc/class_n_architecture/prints_decorative_arts/summary",
+      "docname": "lcc/class_n_architecture/prints_decorative_arts/summary",
+      "type": "section",
+      "title": "Print Media, Decorative Arts & General Arts (NE–NX) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/prints_decorative_arts/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Engraving, copperplate printmaking, decorative crafts, and multidisciplinary art schedules NE (Print Media), NK (Decorative Arts), and NX (Arts in General).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Print Media, Decorative Arts & General Arts (NE–NX) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/sculpture_drawing_painting/index": {
+      "id": "lcc/class_n_architecture/sculpture_drawing_painting/index",
+      "docname": "lcc/class_n_architecture/sculpture_drawing_painting/index",
+      "type": "section",
+      "title": "Sculpture, Drawing & Painting (NB–ND)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/sculpture_drawing_painting/",
+      "kicker": "PHOTON • orders",
+      "description": "Sister plastic and graphic art schedules NB (Sculpture), NC (Drawing, Design, Illustration), and ND (Painting & Illuminated Manuscripts).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Sculpture, Drawing & Painting (NB–ND)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/sculpture_drawing_painting/notes": {
+      "id": "lcc/class_n_architecture/sculpture_drawing_painting/notes",
+      "docname": "lcc/class_n_architecture/sculpture_drawing_painting/notes",
+      "type": "section",
+      "title": "Sculpture, Drawing & Painting (NB–ND) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/sculpture_drawing_painting/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Architectural orthographic drawing, perspective treatises, and illuminated codices cross-reference directly into NC730–758 and ND2889–3416.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Sculpture, Drawing & Painting (NB–ND) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/sculpture_drawing_painting/summary": {
+      "id": "lcc/class_n_architecture/sculpture_drawing_painting/summary",
+      "docname": "lcc/class_n_architecture/sculpture_drawing_painting/summary",
+      "type": "section",
+      "title": "Sculpture, Drawing & Painting (NB–ND) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/sculpture_drawing_painting/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Sister plastic and graphic art schedules NB (Sculpture), NC (Drawing, Design, Illustration), and ND (Painting & Illuminated Manuscripts).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Sculpture, Drawing & Painting (NB–ND) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/subclass_na_architecture/index": {
+      "id": "lcc/class_n_architecture/subclass_na_architecture/index",
+      "docname": "lcc/class_n_architecture/subclass_na_architecture/index",
+      "type": "section",
+      "title": "Subclass NA — Architecture (NA1–9428)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/subclass_na_architecture/",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass NA (Architecture, NA1–9428): General treatises (NA2500–2599, Vitruvius NA2515), architectural drawing & orders (NA2695–2793, NA2810–2817), details (NA2835–4050), religious architecture (NA4590–5621), and city pl",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0026.g1.png",
+      "image_alt": "Subclass NA — Architecture (NA1–9428)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/subclass_na_architecture/notes": {
+      "id": "lcc/class_n_architecture/subclass_na_architecture/notes",
+      "docname": "lcc/class_n_architecture/subclass_na_architecture/notes",
+      "type": "section",
+      "title": "Subclass NA — Architecture (NA1–9428) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/subclass_na_architecture/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Primary architectural anchor across the Five-Org Orders Constellation: Vitruvius’s De Architectura shelves at NA2515, Vignola’s Regola delli cinque ordini at NA2810–NA2817, and monastic abbey architecture at NA4590–NA5621.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0026.g1.png",
+      "image_alt": "Official LCC Subclass NA — Architecture schedule spanning NA1-9428 (General Works NA2500-2599, Drawing & Design NA2695-2793, Details NA2835-4050, Religious Architecture NA4590-5621).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/subclass_na_architecture/summary": {
+      "id": "lcc/class_n_architecture/subclass_na_architecture/summary",
+      "docname": "lcc/class_n_architecture/subclass_na_architecture/summary",
+      "type": "section",
+      "title": "Subclass NA — Architecture (NA1–9428) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/subclass_na_architecture/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass NA (Architecture, NA1–9428): General treatises (NA2500–2599, Vitruvius NA2515), architectural drawing & orders (NA2695–2793, NA2810–2817), details (NA2835–4050), religious architecture (NA4590–5621), and city planning.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0026.g1.png",
+      "image_alt": "Official LCC Subclass NA — Architecture schedule spanning NA1-9428 (General Works NA2500-2599, Drawing & Design NA2695-2793, Details NA2835-4050, Religious Architecture NA4590-5621).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_n_architecture/summary": {
+      "id": "lcc/class_n_architecture/summary",
+      "docname": "lcc/class_n_architecture/summary",
+      "type": "section",
+      "title": "Class N — Fine Arts & Architecture (N–NX) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_n_architecture/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class N spans 9 official outline pages organizing visual arts, sculpture, drawing, painting, print media, and decorative arts around Subclass NA (Architecture, NA1–9428) — the shelf home of Vitruvius (NA2515), Vignola’s Regola…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class N — Fine Arts & Architecture (N–NX) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/astronomy_physics_chemistry/index": {
+      "id": "lcc/class_q_science/astronomy_physics_chemistry/index",
+      "docname": "lcc/class_q_science/astronomy_physics_chemistry/index",
+      "type": "section",
+      "title": "Astronomy, Physics, Chemistry & Geology (QB–QE)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/astronomy_physics_chemistry/",
+      "kicker": "PHOTON • orders",
+      "description": "Physical-science schedules QB (Astronomy & Celestial Mechanics), QC (Physics, Atomic Structure & Acoustics), QD (Chemistry, Periodic Law & Crystallography), and QE (Geology & Mineralogy).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0038.g1.png",
+      "image_alt": "Astronomy, Physics, Chemistry & Geology (QB–QE)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/astronomy_physics_chemistry/notes": {
+      "id": "lcc/class_q_science/astronomy_physics_chemistry/notes",
+      "docname": "lcc/class_q_science/astronomy_physics_chemistry/notes",
+      "type": "section",
+      "title": "Astronomy, Physics, Chemistry & Geology (QB–QE) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/astronomy_physics_chemistry/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Connects Kepler’s Harmonices Mundi (QB), Helmholtz & musical acoustics (QC221–246), Mendeleev’s Periodic Law & Janet Left-Step quantum symmetry (QD467), and crystallographic space groups (QD901–999).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0038.g1.png",
+      "image_alt": "Official LCC Subclass QD — Chemistry schedule linking Inorganic Chemistry (QD146-197), Physical/Theoretical Chemistry (Periodic Law), and Crystallography (QD901-999).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/astronomy_physics_chemistry/summary": {
+      "id": "lcc/class_q_science/astronomy_physics_chemistry/summary",
+      "docname": "lcc/class_q_science/astronomy_physics_chemistry/summary",
+      "type": "section",
+      "title": "Astronomy, Physics, Chemistry & Geology (QB–QE) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/astronomy_physics_chemistry/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Physical-science schedules QB (Astronomy & Celestial Mechanics), QC (Physics, Atomic Structure & Acoustics), QD (Chemistry, Periodic Law & Crystallography), and QE (Geology & Mineralogy).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0038.g1.png",
+      "image_alt": "Official LCC Subclass QD — Chemistry schedule linking Inorganic Chemistry (QD146-197), Physical/Theoretical Chemistry (Periodic Law), and Crystallography (QD901-999).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/index": {
+      "id": "lcc/class_q_science/index",
+      "docname": "lcc/class_q_science/index",
+      "type": "section",
+      "title": "Class Q — Science, Mathematics & Natural History (Q–QR)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/",
+      "kicker": "PHOTON • orders",
+      "description": "13 official LCC folios spanning Cybernetics & Information Theory (Q300–390), Mathematics & Geometry (QA440–699), Physics & Acoustics (QC), Periodic Chemistry & Crystallography (QD), and Natural History (QH–QR).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0033.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class Q — Science (QA Mathematics, QD Chemistry, QH-QL Natural History).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/natural_history_biology/index": {
+      "id": "lcc/class_q_science/natural_history_biology/index",
+      "docname": "lcc/class_q_science/natural_history_biology/index",
+      "type": "section",
+      "title": "Natural History, Botany, Zoology & Microbiology (QH–QR)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/natural_history_biology/",
+      "kicker": "PHOTON • orders",
+      "description": "Biological schedules QH (Natural History, Evolution & Ecology), QK (Botany), QL (Zoology), QM (Human Anatomy), QP (Physiology), and QR (Microbiology — Archaea & Bacteria).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Natural History, Botany, Zoology & Microbiology (QH–QR)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/natural_history_biology/notes": {
+      "id": "lcc/class_q_science/natural_history_biology/notes",
+      "docname": "lcc/class_q_science/natural_history_biology/notes",
+      "type": "section",
+      "title": "Natural History, Botany, Zoology & Microbiology (QH–QR) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/natural_history_biology/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Maps directly onto Carl Linnaeus’s Systema Naturae (1735) across QE351 (Mineralogy), QK (Botany — mirrored in phi-WORKS/propagate), QL (Zoology), and QR (Microbiology — Woese’s Archaea and Bacteria).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Natural History, Botany, Zoology & Microbiology (QH–QR) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/natural_history_biology/summary": {
+      "id": "lcc/class_q_science/natural_history_biology/summary",
+      "docname": "lcc/class_q_science/natural_history_biology/summary",
+      "type": "section",
+      "title": "Natural History, Botany, Zoology & Microbiology (QH–QR) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/natural_history_biology/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Biological schedules QH (Natural History, Evolution & Ecology), QK (Botany), QL (Zoology), QM (Human Anatomy), QP (Physiology), and QR (Microbiology — Archaea & Bacteria).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Natural History, Botany, Zoology & Microbiology (QH–QR) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/overview_general/index": {
+      "id": "lcc/class_q_science/overview_general/index",
+      "docname": "lcc/class_q_science/overview_general/index",
+      "type": "section",
+      "title": "Class Q Overview & Subclass Q — Science (General)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/overview_general/",
+      "kicker": "PHOTON • orders",
+      "description": "Class Q overview banner and Subclass Q (General Science, Cybernetics Q300–390, and Information Theory Q350–390).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0033.g1.png",
+      "image_alt": "Class Q Overview & Subclass Q — Science (General)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/overview_general/notes": {
+      "id": "lcc/class_q_science/overview_general/notes",
+      "docname": "lcc/class_q_science/overview_general/notes",
+      "type": "section",
+      "title": "Class Q Overview & Subclass Q — Science (General) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/overview_general/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Notable modern insertion inside Class Q: Cybernetics (Q300–390) and Claude Shannon’s Information Theory (Q350–390) stand right at the threshold of pure science ahead of Mathematics.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0033.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class Q — Science (QA Mathematics, QD Chemistry, QH-QL Natural History).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/overview_general/summary": {
+      "id": "lcc/class_q_science/overview_general/summary",
+      "docname": "lcc/class_q_science/overview_general/summary",
+      "type": "section",
+      "title": "Class Q Overview & Subclass Q — Science (General) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/overview_general/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class Q overview banner and Subclass Q (General Science, Cybernetics Q300–390, and Information Theory Q350–390).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0033.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class Q — Science (QA Mathematics, QD Chemistry, QH-QL Natural History).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/subclass_qa_mathematics/index": {
+      "id": "lcc/class_q_science/subclass_qa_mathematics/index",
+      "docname": "lcc/class_q_science/subclass_qa_mathematics/index",
+      "type": "section",
+      "title": "Subclass QA — Mathematics (QA1–939)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/subclass_qa_mathematics/",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass QA (Mathematics, QA1–939): electronic computing (QA75.5–76.95), algebra & symmetry (QA150–272.5), analysis, and Geometry/Trigonometry/Topology (QA440–699, Euclid QA451).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0035.g1.png",
+      "image_alt": "Subclass QA — Mathematics (QA1–939)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/subclass_qa_mathematics/notes": {
+      "id": "lcc/class_q_science/subclass_qa_mathematics/notes",
+      "docname": "lcc/class_q_science/subclass_qa_mathematics/notes",
+      "type": "section",
+      "title": "Subclass QA — Mathematics (QA1–939) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/subclass_qa_mathematics/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Home shelf for the entire geometor organization: Euclid’s Elements (QA451), Apollonius’s Conics (QA485), projective geometry, and computer science (QA75.5–76.95). Shelved on Mount Angel Level 1 (-28’-6”).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0035.g1.png",
+      "image_alt": "Official LCC Subclass QA — Mathematics schedule (Computer Science QA75.5-76.95, Algebra QA150-272.5, Geometry/Trigonometry/Topology QA440-699).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/subclass_qa_mathematics/summary": {
+      "id": "lcc/class_q_science/subclass_qa_mathematics/summary",
+      "docname": "lcc/class_q_science/subclass_qa_mathematics/summary",
+      "type": "section",
+      "title": "Subclass QA — Mathematics (QA1–939) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/subclass_qa_mathematics/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass QA (Mathematics, QA1–939): electronic computing (QA75.5–76.95), algebra & symmetry (QA150–272.5), analysis, and Geometry/Trigonometry/Topology (QA440–699, Euclid QA451).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0035.g1.png",
+      "image_alt": "Official LCC Subclass QA — Mathematics schedule (Computer Science QA75.5-76.95, Algebra QA150-272.5, Geometry/Trigonometry/Topology QA440-699).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_q_science/summary": {
+      "id": "lcc/class_q_science/summary",
+      "docname": "lcc/class_q_science/summary",
+      "type": "section",
+      "title": "Class Q — Science, Mathematics & Natural History (Q–QR) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_q_science/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class Q spans 13 official outline pages uniting cybernetics/information theory (Q300–390), mathematics and geometry (QA440–699), physics and acoustics (QC), chemistry and the periodic law (QD), and natural…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Q — Science, Mathematics & Natural History (Q–QR) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/bibliography_za_information/index": {
+      "id": "lcc/class_z_library_science/bibliography_za_information/index",
+      "docname": "lcc/class_z_library_science/bibliography_za_information/index",
+      "type": "section",
+      "title": "Bibliography & Subclass ZA — Information Resources (Z1003.8–ZA5190)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/bibliography_za_information/",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass Z Part 3 (Z1003.8–8999) covering national, subject, and personal bibliographies alongside Subclass ZA (ZA3038–5190) for electronic networks, databases, and digital media.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Bibliography & Subclass ZA — Information Resources (Z1003.8–ZA5190)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/bibliography_za_information/notes": {
+      "id": "lcc/class_z_library_science/bibliography_za_information/notes",
+      "docname": "lcc/class_z_library_science/bibliography_za_information/notes",
+      "type": "section",
+      "title": "Bibliography & Subclass ZA — Information Resources (Z1003.8–ZA5190) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/bibliography_za_information/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass ZA (added in 1996) extends Herbert Putnam’s 1897–1904 shelf taxonomy into electronic networks, hypertext, and structured databases.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Bibliography & Subclass ZA — Information Resources (Z1003.8–ZA5190) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/bibliography_za_information/summary": {
+      "id": "lcc/class_z_library_science/bibliography_za_information/summary",
+      "docname": "lcc/class_z_library_science/bibliography_za_information/summary",
+      "type": "section",
+      "title": "Bibliography & Subclass ZA — Information Resources (Z1003.8–ZA5190) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/bibliography_za_information/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass Z Part 3 (Z1003.8–8999) covering national, subject, and personal bibliographies alongside Subclass ZA (ZA3038–5190) for electronic networks, databases, and digital media.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Bibliography & Subclass ZA — Information Resources (Z1003.8–ZA5190) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/cataloging_classification/index": {
+      "id": "lcc/class_z_library_science/cataloging_classification/index",
+      "docname": "lcc/class_z_library_science/cataloging_classification/index",
+      "type": "section",
+      "title": "Subclass Z (Part 2) — Cataloging, Classification & Stack Management (Z681–1003.5)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/cataloging_classification/",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass Z Part 2 (Z681–1003.5): bookstacks (Z684–685), cataloging (Z693–695), classification & notation (Z696–697), Cutter shelflisting (Z698), machine retrieval (Z699), and stack management (Z703.5).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0048.g1.png",
+      "image_alt": "Subclass Z (Part 2) — Cataloging, Classification & Stack Management (Z681–1003.5)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/cataloging_classification/notes": {
+      "id": "lcc/class_z_library_science/cataloging_classification/notes",
+      "docname": "lcc/class_z_library_science/cataloging_classification/notes",
+      "type": "section",
+      "title": "Subclass Z (Part 2) — Cataloging, Classification & Stack Management (Z681–1003.5) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/cataloging_classification/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "The reflexive heart of photon-platform/orders: Z696-697 classifies classification schemes themselves (LCC, Dewey 1876, UDC, Ranganathan PMEST), while Z698 governs Cutter decimal shelflisting modeled in parse_lcc_call_number.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0048.g1.png",
+      "image_alt": "Official LCC Subclass Z outline (Z681-1003.5) defining Shelving/Bookstacks (Z684-685), Classification and Notation (Z696-697), Shelflisting (Z698), and Stack Management (Z703.5).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/cataloging_classification/summary": {
+      "id": "lcc/class_z_library_science/cataloging_classification/summary",
+      "docname": "lcc/class_z_library_science/cataloging_classification/summary",
+      "type": "section",
+      "title": "Subclass Z (Part 2) — Cataloging, Classification & Stack Management (Z681–1003.5) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/cataloging_classification/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Subclass Z Part 2 (Z681–1003.5): bookstacks (Z684–685), cataloging (Z693–695), classification & notation (Z696–697), Cutter shelflisting (Z698), machine retrieval (Z699), and stack management (Z703.5).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0048.g1.png",
+      "image_alt": "Official LCC Subclass Z outline (Z681-1003.5) defining Shelving/Bookstacks (Z684-685), Classification and Notation (Z696-697), Shelflisting (Z698), and Stack Management (Z703.5).",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/index": {
+      "id": "lcc/class_z_library_science/index",
+      "docname": "lcc/class_z_library_science/index",
+      "type": "section",
+      "title": "Class Z — Bibliography, Library Science & Information (Z–ZA)",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/",
+      "kicker": "PHOTON • orders",
+      "description": "5 official LCC folios governing paleography, incunabula, library architecture (Z679–680), shelving (Z684–685), classification & notation (Z696–697), Cutter shelflisting (Z698), and electronic information resources (ZA).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0046.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class Z — Bibliography, Library Science, and Information Resources.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/overview_books/index": {
+      "id": "lcc/class_z_library_science/overview_books/index",
+      "docname": "lcc/class_z_library_science/overview_books/index",
+      "type": "section",
+      "title": "Class Z Overview, Books, Printing & Library Architecture",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/overview_books/",
+      "kicker": "PHOTON • orders",
+      "description": "Class Z overview banner and Subclass Z Part 1 (Z4–680.6): paleography, book design, incunabula, printing, library science, and library architecture (Z679–680 — Alvar Aalto’s Mount Angel Abbey Library).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0046.g1.png",
+      "image_alt": "Class Z Overview, Books, Printing & Library Architecture",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/overview_books/notes": {
+      "id": "lcc/class_z_library_science/overview_books/notes",
+      "docname": "lcc/class_z_library_science/overview_books/notes",
+      "type": "section",
+      "title": "Class Z Overview, Books, Printing & Library Architecture — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/overview_books/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Self-referential architectural bridge: Alvar Aalto’s Mount Angel Abbey Library is both an exemplar of Z679-680 (Library buildings & lighting) and a living spatial instantiation of the LCC schedules themselves.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0046.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class Z — Bibliography, Library Science, and Information Resources.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/overview_books/summary": {
+      "id": "lcc/class_z_library_science/overview_books/summary",
+      "docname": "lcc/class_z_library_science/overview_books/summary",
+      "type": "section",
+      "title": "Class Z Overview, Books, Printing & Library Architecture — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/overview_books/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class Z overview banner and Subclass Z Part 1 (Z4–680.6): paleography, book design, incunabula, printing, library science, and library architecture (Z679–680 — Alvar Aalto’s Mount Angel Abbey Library).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0046.g1.png",
+      "image_alt": "Official Library of Congress Classification Outline cover banner for Class Z — Bibliography, Library Science, and Information Resources.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/class_z_library_science/summary": {
+      "id": "lcc/class_z_library_science/summary",
+      "docname": "lcc/class_z_library_science/summary",
+      "type": "section",
+      "title": "Class Z — Bibliography, Library Science & Information (Z–ZA) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/class_z_library_science/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Class Z spans 5 official outline pages governing the physical book, paleography, library architecture (Z679–680), shelving (Z684–685), classification and notation (Z696–697), Cutter shelflisting (Z698), machine retrieval (Z699), stack…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Z — Bibliography, Library Science & Information (Z–ZA) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/index": {
+      "id": "lcc/index",
+      "docname": "lcc/index",
+      "type": "book",
+      "title": "Library of Congress Classification Outlines (B, N, Q, Z)",
+      "url": "https://photon-platform.github.io/orders/lcc/",
+      "subtitle": "Official US Public-Domain Outlines for Classes B, N, Q & Z — Wired to Mount Angel Abbey Library",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Library Classification · Mount Angel Stacks",
+      "description": "Complete 50-folio official US Public-Domain Library of Congress Classification Outlines for Classes B (Monasticism BX), N (Architecture NA), Q (Mathematics QA, Chemistry QD, Natural History QH–QR), and Z (Library Architecture Z679 &…",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0024.g1.png",
+      "image_alt": "Library of Congress Classification Outlines (B, N, Q, Z)",
+      "media_style": "dark-plate",
+      "featured": 1,
+      "facets": {
+        "author": "Library of Congress (Herbert Putnam & Charles Martel)",
+        "year": "1901–Present",
+        "year_sort": 1901,
+        "year_label": "Washington, D.C. · US Public Domain",
+        "year_display": "Washington, D.C. · US Public Domain",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "lcc/summary": {
+      "id": "lcc/summary",
+      "docname": "lcc/summary",
+      "type": "section",
+      "title": "Library of Congress Classification Outlines (B, N, Q, Z) — Summary",
+      "url": "https://photon-platform.github.io/orders/lcc/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 50-folio official Library of Congress Classification Outlines for Classes B (Philosophy, Theology & Benedictine Monasticism), N (Fine Arts & Architecture), Q (Science, Mathematics, Chemistry & Natural History), and Z…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Library of Congress Classification Outlines (B, N, Q, Z) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
     "linnaeus_1735/01_regnum_lapideum/index": {
       "id": "linnaeus_1735/01_regnum_lapideum/index",
       "docname": "linnaeus_1735/01_regnum_lapideum/index",
@@ -1901,7 +2886,7 @@
       "description": "The 1735 Leiden title page with Psalm CIV.24 epigraph and Linnaeus’s 20 foundational aphorisms defining Division, Denomination, and the boundaries of Stones, Plants, and Animals.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
       "image_alt": "Title Page — Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 — Title Page)",
       "facets": {
         "languages": [
@@ -2013,7 +2998,7 @@
       "description": "Title page of the 1735 Leiden editio princeps announcing the five-level taxonomic architecture (Regnum, Classis, Ordo, Genus, Species) across all three realms of Nature.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
       "image_alt": "Title Page — Systema Naturae (Leiden, 1735)",
       "media_style": "dark-plate",
       "facets": {
@@ -2033,7 +3018,7 @@
       "description": "CAROLI LINNÆI, SVECI, DOCTORIS MEDICINÆ, SYSTEMA NATURÆ, SIVE REGNA TRIA NATURÆ SYSTEMATICE PROPOSITA PER CLASSES, ORDINES, GENERA, & SPECIES.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
       "image_alt": "Title Page — Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 — Title Page)",
       "facets": {
         "languages": [
@@ -2052,7 +3037,7 @@
       "description": "Missouri Botanical Garden copy (mobot31753002972252), bearing library stamp and Soulsby No. 39 bibliographic annotation.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
       "image_alt": "Title Page — Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 — Title Page)",
       "facets": {
         "languages": [
@@ -2071,7 +3056,7 @@
       "description": "Title page of the 1735 Leiden editio princeps announcing the five-level taxonomic architecture (Regnum, Classis, Ordo, Genus, Species) across all three realms of Nature.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
       "image_alt": "Title Page — Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 — Title Page)",
       "facets": {
         "languages": [
@@ -2171,7 +3156,7 @@
       "description": "Dmitri Mendeleev’s original 1869 Russian periodic broadside and 1871 German eight-group Annalen table predicting ekaboron (Sc), eka-aluminium (Ga), and ekasilicon (Ge), paired with an exact 118-element Madelung/Janet quantum model.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "The Periodic Law of Chemical Elements (1869–1871)",
       "media_style": "dark-plate",
       "featured": 1,
@@ -2213,7 +3198,7 @@
       "description": "The 1869 Russian prototype broadsheet (vertical periods) and the 1871 German Annalen eight-group synthesis with hydride/oxide valence headers.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
       "facets": {
         "languages": [
@@ -2248,7 +3233,7 @@
       "description": "Mendeleev’s first printed 1869 Russian broadside (Опытъ системы элементовъ) introducing periodic recurrence by atomic weight and marking explicit numerical vacancies ? = 45, ? = 68, ? = 70, and ? = 180.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements",
       "media_style": "dark-plate",
       "facets": {
@@ -2268,7 +3253,7 @@
       "description": "Archival plate 0001.png (pre-1918 Russian orthography with hard sign ъ and yat ѣ). Note the vertical-period orientation later transposed into horizontal series in 1871.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
       "facets": {
         "languages": [
@@ -2287,7 +3272,7 @@
       "description": "Составилъ Д. Менделѣевъ (17 Февраля 1869 г., Санкт-Петербургъ).",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
       "facets": {
         "languages": [
@@ -2306,7 +3291,7 @@
       "description": "Mendeleev’s first printed 1869 Russian broadside (Опытъ системы элементовъ) introducing periodic recurrence by atomic weight and marking explicit numerical vacancies ? = 45, ? = 68, ? = 70, and ? = 180.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
       "facets": {
         "languages": [
@@ -2402,7 +3387,7 @@
       "description": "Annalen der Chemie und Pharmacie, VIII. Supplementband (1872, datiert 1871), S. 151.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
       "image_alt": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law) (Mendeleev, Tabelle II (1871))",
       "facets": {
         "languages": [
@@ -2421,7 +3406,7 @@
       "description": "Full-page witness of Mendeleev’s 1871 German Annalen Tabelle II, establishing the eight-group valence matrix (R2O–RO4 / RH4–RH) and refined numerical forecasts for Sc, Ga, Ge, and Tc.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
       "image_alt": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law)",
       "media_style": "dark-plate",
       "facets": {
@@ -2441,7 +3426,7 @@
       "description": "Full leaf scan 0002.png preserving the heading Tabelle II. and right-margin running title der chemischen Elemente. Note Mendeleev’s daring correction Te = 125 (ahead of J = 127), later explained by Henry Moseley’s 1913 atomic-number law…",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
       "image_alt": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law) (Mendeleev, Tabelle II (1871))",
       "facets": {
         "languages": [
@@ -2460,7 +3445,7 @@
       "description": "Full-page witness of Mendeleev’s 1871 German Annalen Tabelle II, establishing the eight-group valence matrix (R2O–RO4 / RH4–RH) and refined numerical forecasts for Sc, Ga, Ge, and Tc.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
       "image_alt": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law) (Mendeleev, Tabelle II (1871))",
       "facets": {
         "languages": [
@@ -2565,6 +3550,18 @@
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
       "image_alt": "src.photon_platform.orders.models"
     },
+    "modules/api/src/photon_platform/orders/models/lcc_schedules/index": {
+      "id": "modules/api/src/photon_platform/orders/models/lcc_schedules/index",
+      "docname": "modules/api/src/photon_platform/orders/models/lcc_schedules/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.models.lcc_schedules",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/models/lcc_schedules/",
+      "kicker": "PHOTON • orders",
+      "description": "Executable Library of Congress Classification (LCC) schedule model & Mount Angel spatial map.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.models.lcc_schedules"
+    },
     "modules/api/src/photon_platform/orders/models/nature/index": {
       "id": "modules/api/src/photon_platform/orders/models/nature/index",
       "docname": "modules/api/src/photon_platform/orders/models/nature/index",
@@ -2635,8 +3632,8 @@
       "description": "Alvar Aalto’s Mount Angel Abbey Library (1970, digitally reconstructed in phiarchitect/mountangel) organizes its collections under the Library of Congress Classification (LCC) system. photon_platform.orders.MOUNT_ANGEL_SHELF_MAP maps LCC…",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image": "https://photon-platform.github.io/orders/_static/images/information_orders_morphologies.svg",
-      "image_alt": "Three Structural Morphologies of Information and Library Orders"
+      "image": "https://photon-platform.github.io/orders/_static/images/mount_angel_lcc_section.svg",
+      "image_alt": "Mount Angel Abbey Library Stepped Architectural Section Mapped to LCC Schedules"
     },
     "todos/index": {
       "id": "todos/index",

@@ -31,6 +31,7 @@ Attributes
 
    src.photon_platform.orders.EDITIONS
    src.photon_platform.orders.DEFAULT_SHELF_PATH
+   src.photon_platform.orders.DEFAULT_LCC_SCHEDULES_PATH
    src.photon_platform.orders.ELEMENTS_118
    src.photon_platform.orders.LINNAEUS_1735_KINGDOMS
    src.photon_platform.orders.MENDELEEV_PREDICTIONS
@@ -59,6 +60,7 @@ Classes
    src.photon_platform.orders.ElementSpec
    src.photon_platform.orders.JanetCell
    src.photon_platform.orders.KingdomSpec
+   src.photon_platform.orders.LCCScheduleRange
    src.photon_platform.orders.MendeleevPrediction
    src.photon_platform.orders.TaxonNode
    src.photon_platform.orders.ConcordanceRow
@@ -84,12 +86,17 @@ Functions
    src.photon_platform.orders.janet_coordinates
    src.photon_platform.orders.janet_period_lengths
    src.photon_platform.orders.load_dewey_1876
+   src.photon_platform.orders.load_lcc_schedules
    src.photon_platform.orders.lookup_dewey_1876
+   src.photon_platform.orders.lookup_lcc_range
    src.photon_platform.orders.madelung_subshells
+   src.photon_platform.orders.mount_angel_bay_for_call_number
    src.photon_platform.orders.render_iupac_periodic_svg
    src.photon_platform.orders.render_janet_periodic_svg
+   src.photon_platform.orders.render_mount_angel_lcc_svg
    src.photon_platform.orders.render_nature_taxonomy_svg
    src.photon_platform.orders.search_dewey_1876
+   src.photon_platform.orders.search_lcc_schedules
    src.photon_platform.orders.telluric_helix_point
    src.photon_platform.orders.export_skos_jsonld
    src.photon_platform.orders.parse_lcc_call_number
@@ -421,6 +428,8 @@ Package Contents
    :returns: List of harvest plan entries detailing allowed public-domain/open targets.
 
 
+.. py:data:: DEFAULT_LCC_SCHEDULES_PATH
+
 .. py:data:: ELEMENTS_118
    :type:  tuple[ElementSpec, ...]
 
@@ -554,6 +563,62 @@ Package Contents
 
    .. py:attribute:: classes
       :type:  tuple[str, ...]
+
+
+.. py:class:: LCCScheduleRange
+
+   One official range entry from the captured Library of Congress Classification Outlines.
+
+
+   .. py:attribute:: subclass
+      :type:  str
+
+
+   .. py:attribute:: start
+      :type:  float
+
+
+   .. py:attribute:: end
+      :type:  float
+
+
+   .. py:attribute:: range_label
+      :type:  str
+
+
+   .. py:attribute:: heading
+      :type:  str
+
+
+   .. py:attribute:: parent
+      :type:  str
+
+
+   .. py:attribute:: folio
+      :type:  str
+
+
+   .. py:attribute:: mount_angel_level
+      :type:  str
+
+
+   .. py:property:: span
+      :type: float
+
+
+      Numeric span width used to order matches from most specific to broadest.
+
+
+   .. py:method:: contains(subclass: str, number: float) -> bool
+
+      Return True when ``subclass`` matches and ``number`` falls within ``[start, end]``.
+
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this schedule range entry to a plain dictionary.
+
 
 
 .. py:class:: MendeleevPrediction
@@ -708,6 +773,15 @@ Package Contents
    :returns: Mapping from 3-digit string code (``"000"`` through ``"999"``) to :class:`Dewey1876Entry`.
 
 
+.. py:function:: load_lcc_schedules(path: str | pathlib.Path | None = None) -> tuple[LCCScheduleRange, ...]
+
+   Load the structured LCC schedule ranges for Classes B, N, Q, and Z.
+
+   :param path: Optional override path to ``schedules_na_qa_bx_z.json``.
+
+   :returns: Immutable tuple of :class:`LCCScheduleRange` instances.
+
+
 .. py:function:: lookup_dewey_1876(code: str) -> Dewey1876Entry
 
    Look up a single 1876 Amherst three-digit class/division/section code.
@@ -719,6 +793,18 @@ Package Contents
    :raises KeyError: If ``code`` is not in ``000``–``999``.
 
 
+.. py:function:: lookup_lcc_range(call_number: str, *, path: str | pathlib.Path | None = None) -> list[LCCScheduleRange]
+
+   Resolve an LCC call number to all matching official outline ranges (narrowest first).
+
+   :param call_number: Valid LCC call number string such as ``"NA2515 .V5 1567"``,
+                       ``"NA2810 .V5 1562"``, ``"QA451 .H4 1926"``, or ``"BX3001 .B4"``.
+   :param path: Optional override path to ``schedules_na_qa_bx_z.json``.
+
+   :returns: List of matching :class:`LCCScheduleRange` entries ordered from narrowest span
+             to broadest enclosing class.
+
+
 .. py:function:: madelung_subshells(max_n_plus_l: int = 8) -> list[tuple[int, int, int]]
 
    Generate subshells ``(n, l, capacity)`` ordered strictly by Madelung ``(n + l, n)``.
@@ -726,6 +812,17 @@ Package Contents
    :param max_n_plus_l: Maximum value of ``n + l`` (``8`` covers through ``Z = 120``).
 
    :returns: List of ``(n, l, 2*(2*l + 1))`` tuples in exact quantum filling order.
+
+
+.. py:function:: mount_angel_bay_for_call_number(call_number: str, *, path: str | pathlib.Path | None = None) -> dict[str, Any]
+
+   Map any LCC call number to its official outline range and Mount Angel physical floor.
+
+   :param call_number: Valid LCC call number (e.g. ``"NA2810 .V5 1562"`` or ``"QA451 .H4 1926"``).
+   :param path: Optional override path to ``schedules_na_qa_bx_z.json``.
+
+   :returns: Dictionary with parsed call number, narrowest schedule match, full hierarchy,
+             and Mount Angel Abbey Library floor/elevation/furniture/daylight specification.
 
 
 .. py:function:: render_iupac_periodic_svg() -> str
@@ -742,6 +839,20 @@ Package Contents
    :returns: XML-valid standalone theme-safe SVG string.
 
 
+.. py:function:: render_mount_angel_lcc_svg(width: int = 960, height: int = 440) -> str
+
+   Render a 5-layer dark-mode ``.euclid-graphic`` section diagram of Mount Angel LCC bays.
+
+   Maps Alvar Aalto's four stepped hillside levels at Mount Angel Abbey Library (1970)
+   directly to the four captured official LCC schedules (``B/BX``, ``N/NA``, ``Q/QA/QD``,
+   and ``Z/ZA``). Pure static SVG with zero ``<script>`` tags.
+
+   :param width: SVG viewBox width in user units.
+   :param height: SVG viewBox height in user units.
+
+   :returns: Clean XML SVG string.
+
+
 .. py:function:: render_nature_taxonomy_svg() -> str
 
    Render a standalone theme-safe SVG contrasting Linnaeus (1735) with Woese's Three Domains.
@@ -756,6 +867,17 @@ Package Contents
    :param query: Search text to match against heading labels or codes.
 
    :returns: Ordered list of matching :class:`Dewey1876Entry` instances.
+
+
+.. py:function:: search_lcc_schedules(query: str, *, path: str | pathlib.Path | None = None) -> list[LCCScheduleRange]
+
+   Search captured LCC outline schedules by subclass, call-number range, or heading.
+
+   :param query: Case-insensitive search term (e.g., ``"Architecture"``, ``"Monasticism"``,
+                 ``"Geometry"``, or ``"Z696"``).
+   :param path: Optional override path to ``schedules_na_qa_bx_z.json``.
+
+   :returns: List of matching :class:`LCCScheduleRange` records.
 
 
 .. py:function:: telluric_helix_point(z: int, turns_per_period: float = 1.0) -> tuple[float, float, float]
@@ -1000,6 +1122,6 @@ Package Contents
 
 
 .. py:data:: __version__
-   :value: '0.2.0'
+   :value: '0.3.0'
 
 

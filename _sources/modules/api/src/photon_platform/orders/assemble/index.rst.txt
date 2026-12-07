@@ -13,6 +13,7 @@ src.photon_platform.orders.assemble
    - ``dewey_1876`` — Melvil Dewey, *A Classification and Subject Index* (Amherst, 1876)
    - ``linnaeus_1735`` — Carl Linnaeus, *Systema Naturae* (Leiden, 1735)
    - ``mendeleev_1869`` — Dmitri Mendeleev, *Periodic Law & Tables* (1869–1871)
+   - ``lcc`` — Library of Congress Classification Outlines (Classes B, N, Q, Z)
 
 
 

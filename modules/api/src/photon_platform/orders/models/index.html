@@ -64,6 +64,9 @@
           <a href="../../../../../../mendeleev_1869/index.html"  >Mendeleev (1869)</a>
         </li>
         <li>
+          <a href="../../../../../../lcc/index.html"  >LCC Schedules</a>
+        </li>
+        <li>
           <a href="../../../../../../canon/index.html"  >Canon</a>
         </li>
         <li>
@@ -104,6 +107,7 @@
         <div class="toctree-wrapper compound">
         <ul>
         <li class="toctree-l1"><a class="reference internal" href="dewey_1876/index.html">src.photon_platform.orders.models.dewey_1876</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="lcc_schedules/index.html">src.photon_platform.orders.models.lcc_schedules</a></li>
         <li class="toctree-l1"><a class="reference internal" href="nature/index.html">src.photon_platform.orders.models.nature</a></li>
         <li class="toctree-l1"><a class="reference internal" href="periodic/index.html">src.photon_platform.orders.models.periodic</a></li>
         </ul>
@@ -113,19 +117,22 @@
         <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.LINNAEUS_1735_KINGDOMS" title="src.photon_platform.orders.models.LINNAEUS_1735_KINGDOMS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LINNAEUS_1735_KINGDOMS</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.DEFAULT_LCC_SCHEDULES_PATH" title="src.photon_platform.orders.models.DEFAULT_LCC_SCHEDULES_PATH"><code class="xref py py-obj docutils literal notranslate"><span class="pre">DEFAULT_LCC_SCHEDULES_PATH</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.TAXONOMIC_RANKS" title="src.photon_platform.orders.models.TAXONOMIC_RANKS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TAXONOMIC_RANKS</span></code></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.LINNAEUS_1735_KINGDOMS" title="src.photon_platform.orders.models.LINNAEUS_1735_KINGDOMS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LINNAEUS_1735_KINGDOMS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.WOESE_DOMAINS" title="src.photon_platform.orders.models.WOESE_DOMAINS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">WOESE_DOMAINS</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.TAXONOMIC_RANKS" title="src.photon_platform.orders.models.TAXONOMIC_RANKS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TAXONOMIC_RANKS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.ELEMENTS_118" title="src.photon_platform.orders.models.ELEMENTS_118"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ELEMENTS_118</span></code></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.WOESE_DOMAINS" title="src.photon_platform.orders.models.WOESE_DOMAINS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">WOESE_DOMAINS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.MENDELEEV_PREDICTIONS" title="src.photon_platform.orders.models.MENDELEEV_PREDICTIONS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">MENDELEEV_PREDICTIONS</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.ELEMENTS_118" title="src.photon_platform.orders.models.ELEMENTS_118"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ELEMENTS_118</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.MENDELEEV_PREDICTIONS" title="src.photon_platform.orders.models.MENDELEEV_PREDICTIONS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">MENDELEEV_PREDICTIONS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
         </tbody>
@@ -138,19 +145,22 @@
         <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.Dewey1876Entry" title="src.photon_platform.orders.models.Dewey1876Entry"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Dewey1876Entry</span></code></a></p></td>
         <td><p>Single three-digit entry from Dewey's 1876 Amherst schedule (folios 0021–0030).</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.KingdomSpec" title="src.photon_platform.orders.models.KingdomSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">KingdomSpec</span></code></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.LCCScheduleRange" title="src.photon_platform.orders.models.LCCScheduleRange"><code class="xref py py-obj docutils literal notranslate"><span class="pre">LCCScheduleRange</span></code></a></p></td>
+        <td><p>One official range entry from the captured Library of Congress Classification Outlines.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.KingdomSpec" title="src.photon_platform.orders.models.KingdomSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">KingdomSpec</span></code></a></p></td>
         <td><p>One of Carl Linnaeus's three kingdoms from <em>Systema Naturae</em> (Leiden, 1735).</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.TaxonNode" title="src.photon_platform.orders.models.TaxonNode"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TaxonNode</span></code></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.TaxonNode" title="src.photon_platform.orders.models.TaxonNode"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TaxonNode</span></code></a></p></td>
         <td><p>Ranked biological organism record bridging Linnaean hierarchy to <code class="docutils literal notranslate"><span class="pre">phi-WORKS/propagate</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.ElementSpec" title="src.photon_platform.orders.models.ElementSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ElementSpec</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.ElementSpec" title="src.photon_platform.orders.models.ElementSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ElementSpec</span></code></a></p></td>
         <td><p>Chemical element entry with exact atomic number and IUPAC coordinates.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.JanetCell" title="src.photon_platform.orders.models.JanetCell"><code class="xref py py-obj docutils literal notranslate"><span class="pre">JanetCell</span></code></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.JanetCell" title="src.photon_platform.orders.models.JanetCell"><code class="xref py py-obj docutils literal notranslate"><span class="pre">JanetCell</span></code></a></p></td>
         <td><p>Exact Charles Janet (1928) Left-Step quantum periodic coordinate for atomic number <code class="docutils literal notranslate"><span class="pre">Z</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.MendeleevPrediction" title="src.photon_platform.orders.models.MendeleevPrediction"><code class="xref py py-obj docutils literal notranslate"><span class="pre">MendeleevPrediction</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.MendeleevPrediction" title="src.photon_platform.orders.models.MendeleevPrediction"><code class="xref py py-obj docutils literal notranslate"><span class="pre">MendeleevPrediction</span></code></a></p></td>
         <td><p>Famous 1869/1871 blank-slot prediction by Dmitri Mendeleev vs. discovered reality.</p></td>
         </tr>
         </tbody>
@@ -172,31 +182,46 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.search_dewey_1876" title="src.photon_platform.orders.models.search_dewey_1876"><code class="xref py py-obj docutils literal notranslate"><span class="pre">search_dewey_1876</span></code></a>(query) → list[Dewey1876Entry]</p></td>
         <td><p>Case-insensitive substring search across all 1,000 Dewey 1876 headings.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.export_propagate_taxonomy" title="src.photon_platform.orders.models.export_propagate_taxonomy"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_propagate_taxonomy</span></code></a>() → dict[str, Any]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.load_lcc_schedules" title="src.photon_platform.orders.models.load_lcc_schedules"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_lcc_schedules</span></code></a>([path]) → tuple[LCCScheduleRange, ...]</p></td>
+        <td><p>Load the structured LCC schedule ranges for Classes B, N, Q, and Z.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.lookup_lcc_range" title="src.photon_platform.orders.models.lookup_lcc_range"><code class="xref py py-obj docutils literal notranslate"><span class="pre">lookup_lcc_range</span></code></a>(call_number, *[, path]) → list[LCCScheduleRange]</p></td>
+        <td><p>Resolve an LCC call number to all matching official outline ranges (narrowest first).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.mount_angel_bay_for_call_number" title="src.photon_platform.orders.models.mount_angel_bay_for_call_number"><code class="xref py py-obj docutils literal notranslate"><span class="pre">mount_angel_bay_for_call_number</span></code></a>(call_number, *[, path]) → dict[str, Any]</p></td>
+        <td><p>Map any LCC call number to its official outline range and Mount Angel physical floor.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.render_mount_angel_lcc_svg" title="src.photon_platform.orders.models.render_mount_angel_lcc_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_mount_angel_lcc_svg</span></code></a>([width, height]) → str</p></td>
+        <td><p>Render a 5-layer dark-mode <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> section diagram of Mount Angel LCC bays.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.search_lcc_schedules" title="src.photon_platform.orders.models.search_lcc_schedules"><code class="xref py py-obj docutils literal notranslate"><span class="pre">search_lcc_schedules</span></code></a>(query, *[, path]) → list[LCCScheduleRange]</p></td>
+        <td><p>Search captured LCC outline schedules by subclass, call-number range, or heading.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.export_propagate_taxonomy" title="src.photon_platform.orders.models.export_propagate_taxonomy"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_propagate_taxonomy</span></code></a>() → dict[str, Any]</p></td>
         <td><p>Export ranked botanical taxonomy records consumable by <code class="docutils literal notranslate"><span class="pre">phi-WORKS/propagate</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.render_nature_taxonomy_svg" title="src.photon_platform.orders.models.render_nature_taxonomy_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_nature_taxonomy_svg</span></code></a>() → str</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.render_nature_taxonomy_svg" title="src.photon_platform.orders.models.render_nature_taxonomy_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_nature_taxonomy_svg</span></code></a>() → str</p></td>
         <td><p>Render a standalone theme-safe SVG contrasting Linnaeus (1735) with Woese's Three Domains.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.electron_configuration" title="src.photon_platform.orders.models.electron_configuration"><code class="xref py py-obj docutils literal notranslate"><span class="pre">electron_configuration</span></code></a>(z) → list[tuple[str, int]]</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.electron_configuration" title="src.photon_platform.orders.models.electron_configuration"><code class="xref py py-obj docutils literal notranslate"><span class="pre">electron_configuration</span></code></a>(z) → list[tuple[str, int]]</p></td>
         <td><p>Compute the exact ideal Madelung electron configuration for atomic number <code class="docutils literal notranslate"><span class="pre">z</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.janet_coordinates" title="src.photon_platform.orders.models.janet_coordinates"><code class="xref py py-obj docutils literal notranslate"><span class="pre">janet_coordinates</span></code></a>(z) → JanetCell</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.janet_coordinates" title="src.photon_platform.orders.models.janet_coordinates"><code class="xref py py-obj docutils literal notranslate"><span class="pre">janet_coordinates</span></code></a>(z) → JanetCell</p></td>
         <td><p>Compute Charles Janet's (1928) exact Left-Step periodic coordinates for atomic number <code class="docutils literal notranslate"><span class="pre">z</span></code>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.janet_period_lengths" title="src.photon_platform.orders.models.janet_period_lengths"><code class="xref py py-obj docutils literal notranslate"><span class="pre">janet_period_lengths</span></code></a>([max_period]) → tuple[int, ...]</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.janet_period_lengths" title="src.photon_platform.orders.models.janet_period_lengths"><code class="xref py py-obj docutils literal notranslate"><span class="pre">janet_period_lengths</span></code></a>([max_period]) → tuple[int, ...]</p></td>
         <td><p>Return exact Janet dyad period capacities <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">*</span> <span class="pre">((p</span> <span class="pre">+</span> <span class="pre">1)</span> <span class="pre">//</span> <span class="pre">2)**2</span></code> for periods <code class="docutils literal notranslate"><span class="pre">1..N</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.madelung_subshells" title="src.photon_platform.orders.models.madelung_subshells"><code class="xref py py-obj docutils literal notranslate"><span class="pre">madelung_subshells</span></code></a>([max_n_plus_l]) → list[tuple[int, int, int]]</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.madelung_subshells" title="src.photon_platform.orders.models.madelung_subshells"><code class="xref py py-obj docutils literal notranslate"><span class="pre">madelung_subshells</span></code></a>([max_n_plus_l]) → list[tuple[int, int, int]]</p></td>
         <td><p>Generate subshells <code class="docutils literal notranslate"><span class="pre">(n,</span> <span class="pre">l,</span> <span class="pre">capacity)</span></code> ordered strictly by Madelung <code class="docutils literal notranslate"><span class="pre">(n</span> <span class="pre">+</span> <span class="pre">l,</span> <span class="pre">n)</span></code>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.render_iupac_periodic_svg" title="src.photon_platform.orders.models.render_iupac_periodic_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_iupac_periodic_svg</span></code></a>() → str</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.render_iupac_periodic_svg" title="src.photon_platform.orders.models.render_iupac_periodic_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_iupac_periodic_svg</span></code></a>() → str</p></td>
         <td><p>Render all 118 elements in IUPAC 18-column layout highlighting Mendeleev's predicted gaps.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.render_janet_periodic_svg" title="src.photon_platform.orders.models.render_janet_periodic_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_janet_periodic_svg</span></code></a>() → str</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.render_janet_periodic_svg" title="src.photon_platform.orders.models.render_janet_periodic_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_janet_periodic_svg</span></code></a>() → str</p></td>
         <td><p>Render all 118 elements in Charles Janet's (1928) Left-Step Quantum Periodic Table SVG.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.telluric_helix_point" title="src.photon_platform.orders.models.telluric_helix_point"><code class="xref py py-obj docutils literal notranslate"><span class="pre">telluric_helix_point</span></code></a>(z[, turns_per_period]) → tuple[float, float, float]</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.photon_platform.orders.models.telluric_helix_point" title="src.photon_platform.orders.models.telluric_helix_point"><code class="xref py py-obj docutils literal notranslate"><span class="pre">telluric_helix_point</span></code></a>(z[, turns_per_period]) → tuple[float, float, float]</p></td>
         <td><p>Compute 3D cylindrical coordinates inspired by Béguyer de Chancourtois's <em>Vis Tellurique</em>.</p></td>
         </tr>
         </tbody>
@@ -287,6 +312,164 @@
         </dd>
         <dt class="field-even">Returns<span class="colon">:</span></dt>
         <dd class="field-even"><p>Ordered list of matching <a class="reference internal" href="#src.photon_platform.orders.models.Dewey1876Entry" title="src.photon_platform.orders.models.Dewey1876Entry"><code class="xref py py-class docutils literal notranslate"><span class="pre">Dewey1876Entry</span></code></a> instances.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.DEFAULT_LCC_SCHEDULES_PATH">
+        <span class="sig-prename descclassname"><span class="pre">src.photon_platform.orders.models.</span></span><span class="sig-name descname"><span class="pre">DEFAULT_LCC_SCHEDULES_PATH</span></span><a class="headerlink" href="#src.photon_platform.orders.models.DEFAULT_LCC_SCHEDULES_PATH" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.photon_platform.orders.models.</span></span><span class="sig-name descname"><span class="pre">LCCScheduleRange</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange" title="Link to this definition">¶</a></dt>
+        <dd><p>One official range entry from the captured Library of Congress Classification Outlines.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.subclass">
+        <span class="sig-name descname"><span class="pre">subclass</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.subclass" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.start">
+        <span class="sig-name descname"><span class="pre">start</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.start" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.end">
+        <span class="sig-name descname"><span class="pre">end</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.end" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.range_label">
+        <span class="sig-name descname"><span class="pre">range_label</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.range_label" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.heading">
+        <span class="sig-name descname"><span class="pre">heading</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.heading" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.parent">
+        <span class="sig-name descname"><span class="pre">parent</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.parent" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.folio">
+        <span class="sig-name descname"><span class="pre">folio</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.folio" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.mount_angel_level">
+        <span class="sig-name descname"><span class="pre">mount_angel_level</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.mount_angel_level" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py property">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.span">
+        <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">span</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.span" title="Link to this definition">¶</a></dt>
+        <dd><p>Numeric span width used to order matches from most specific to broadest.</p>
+        </dd></dl>
+
+        <dl class="py method">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.contains">
+        <span class="sig-name descname"><span class="pre">contains</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">subclass</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">number</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.contains" title="Link to this definition">¶</a></dt>
+        <dd><p>Return True when <code class="docutils literal notranslate"><span class="pre">subclass</span></code> matches and <code class="docutils literal notranslate"><span class="pre">number</span></code> falls within <code class="docutils literal notranslate"><span class="pre">[start,</span> <span class="pre">end]</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py method">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.LCCScheduleRange.to_dict">
+        <span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.photon_platform.orders.models.LCCScheduleRange.to_dict" title="Link to this definition">¶</a></dt>
+        <dd><p>Serialize this schedule range entry to a plain dictionary.</p>
+        </dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.load_lcc_schedules">
+        <span class="sig-prename descclassname"><span class="pre">src.photon_platform.orders.models.</span></span><span class="sig-name descname"><span class="pre">load_lcc_schedules</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.photon_platform.orders.models.LCCScheduleRange" title="src.photon_platform.orders.models.LCCScheduleRange"><span class="pre">LCCScheduleRange</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.photon_platform.orders.models.load_lcc_schedules" title="Link to this definition">¶</a></dt>
+        <dd><p>Load the structured LCC schedule ranges for Classes B, N, Q, and Z.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>path</strong> – Optional override path to <code class="docutils literal notranslate"><span class="pre">schedules_na_qa_bx_z.json</span></code>.</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Immutable tuple of <a class="reference internal" href="#src.photon_platform.orders.models.LCCScheduleRange" title="src.photon_platform.orders.models.LCCScheduleRange"><code class="xref py py-class docutils literal notranslate"><span class="pre">LCCScheduleRange</span></code></a> instances.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.lookup_lcc_range">
+        <span class="sig-prename descclassname"><span class="pre">src.photon_platform.orders.models.</span></span><span class="sig-name descname"><span class="pre">lookup_lcc_range</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">call_number</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.photon_platform.orders.models.LCCScheduleRange" title="src.photon_platform.orders.models.LCCScheduleRange"><span class="pre">LCCScheduleRange</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.photon_platform.orders.models.lookup_lcc_range" title="Link to this definition">¶</a></dt>
+        <dd><p>Resolve an LCC call number to all matching official outline ranges (narrowest first).</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>call_number</strong> – Valid LCC call number string such as <code class="docutils literal notranslate"><span class="pre">&quot;NA2515</span> <span class="pre">.V5</span> <span class="pre">1567&quot;</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">&quot;NA2810</span> <span class="pre">.V5</span> <span class="pre">1562&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;QA451</span> <span class="pre">.H4</span> <span class="pre">1926&quot;</span></code>, or <code class="docutils literal notranslate"><span class="pre">&quot;BX3001</span> <span class="pre">.B4&quot;</span></code>.</p></li>
+        <li><p><strong>path</strong> – Optional override path to <code class="docutils literal notranslate"><span class="pre">schedules_na_qa_bx_z.json</span></code>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>List of matching <a class="reference internal" href="#src.photon_platform.orders.models.LCCScheduleRange" title="src.photon_platform.orders.models.LCCScheduleRange"><code class="xref py py-class docutils literal notranslate"><span class="pre">LCCScheduleRange</span></code></a> entries ordered from narrowest span
+        to broadest enclosing class.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.mount_angel_bay_for_call_number">
+        <span class="sig-prename descclassname"><span class="pre">src.photon_platform.orders.models.</span></span><span class="sig-name descname"><span class="pre">mount_angel_bay_for_call_number</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">call_number</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.photon_platform.orders.models.mount_angel_bay_for_call_number" title="Link to this definition">¶</a></dt>
+        <dd><p>Map any LCC call number to its official outline range and Mount Angel physical floor.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>call_number</strong> – Valid LCC call number (e.g. <code class="docutils literal notranslate"><span class="pre">&quot;NA2810</span> <span class="pre">.V5</span> <span class="pre">1562&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;QA451</span> <span class="pre">.H4</span> <span class="pre">1926&quot;</span></code>).</p></li>
+        <li><p><strong>path</strong> – Optional override path to <code class="docutils literal notranslate"><span class="pre">schedules_na_qa_bx_z.json</span></code>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Dictionary with parsed call number, narrowest schedule match, full hierarchy,
+        and Mount Angel Abbey Library floor/elevation/furniture/daylight specification.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.render_mount_angel_lcc_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.photon_platform.orders.models.</span></span><span class="sig-name descname"><span class="pre">render_mount_angel_lcc_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">width</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">960</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">height</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">440</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.photon_platform.orders.models.render_mount_angel_lcc_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 5-layer dark-mode <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> section diagram of Mount Angel LCC bays.</p>
+        <p>Maps Alvar Aalto’s four stepped hillside levels at Mount Angel Abbey Library (1970)
+        directly to the four captured official LCC schedules (<code class="docutils literal notranslate"><span class="pre">B/BX</span></code>, <code class="docutils literal notranslate"><span class="pre">N/NA</span></code>, <code class="docutils literal notranslate"><span class="pre">Q/QA/QD</span></code>,
+        and <code class="docutils literal notranslate"><span class="pre">Z/ZA</span></code>). Pure static SVG with zero <code class="docutils literal notranslate"><span class="pre">&lt;script&gt;</span></code> tags.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>width</strong> – SVG viewBox width in user units.</p></li>
+        <li><p><strong>height</strong> – SVG viewBox height in user units.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Clean XML SVG string.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.photon_platform.orders.models.search_lcc_schedules">
+        <span class="sig-prename descclassname"><span class="pre">src.photon_platform.orders.models.</span></span><span class="sig-name descname"><span class="pre">search_lcc_schedules</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">query</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.photon_platform.orders.models.LCCScheduleRange" title="src.photon_platform.orders.models.LCCScheduleRange"><span class="pre">LCCScheduleRange</span></a><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.photon_platform.orders.models.search_lcc_schedules" title="Link to this definition">¶</a></dt>
+        <dd><p>Search captured LCC outline schedules by subclass, call-number range, or heading.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>query</strong> – Case-insensitive search term (e.g., <code class="docutils literal notranslate"><span class="pre">&quot;Architecture&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;Monasticism&quot;</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">&quot;Geometry&quot;</span></code>, or <code class="docutils literal notranslate"><span class="pre">&quot;Z696&quot;</span></code>).</p></li>
+        <li><p><strong>path</strong> – Optional override path to <code class="docutils literal notranslate"><span class="pre">schedules_na_qa_bx_z.json</span></code>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>List of matching <a class="reference internal" href="#src.photon_platform.orders.models.LCCScheduleRange" title="src.photon_platform.orders.models.LCCScheduleRange"><code class="xref py py-class docutils literal notranslate"><span class="pre">LCCScheduleRange</span></code></a> records.</p>
         </dd>
         </dl>
         </dd></dl>
@@ -763,7 +946,7 @@
 
   <script src="../../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../../_static/documentation_options.js?v=e259d695"></script>
   <script src="../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../../_static/js/collection_controls.js?v=aec22690"></script>

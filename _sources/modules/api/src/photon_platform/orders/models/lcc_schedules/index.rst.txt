@@ -1,0 +1,163 @@
+src.photon_platform.orders.models.lcc_schedules
+===============================================
+
+.. py:module:: src.photon_platform.orders.models.lcc_schedules
+
+.. autoapi-nested-parse::
+
+   Executable Library of Congress Classification (LCC) schedule model & Mount Angel spatial map.
+
+   Loads the vision-verified 50-folio official US Public-Domain LCC Outlines
+   (Classes ``B``, ``N``, ``Q``, ``Z``) from ``resources/lcc/schedules_na_qa_bx_z.json``,
+   resolves any LCC call number to its containing schedule hierarchy and physical floor
+   in Alvar Aalto's Mount Angel Abbey Library, and renders a 5-layer ``.euclid-graphic``
+   architectural cross-section SVG.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.lcc_schedules.DEFAULT_LCC_SCHEDULES_PATH
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.lcc_schedules.LCCScheduleRange
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.lcc_schedules.load_lcc_schedules
+   src.photon_platform.orders.models.lcc_schedules.lookup_lcc_range
+   src.photon_platform.orders.models.lcc_schedules.search_lcc_schedules
+   src.photon_platform.orders.models.lcc_schedules.mount_angel_bay_for_call_number
+   src.photon_platform.orders.models.lcc_schedules.render_mount_angel_lcc_svg
+
+
+Module Contents
+---------------
+
+.. py:data:: DEFAULT_LCC_SCHEDULES_PATH
+
+.. py:class:: LCCScheduleRange
+
+   One official range entry from the captured Library of Congress Classification Outlines.
+
+
+   .. py:attribute:: subclass
+      :type:  str
+
+
+   .. py:attribute:: start
+      :type:  float
+
+
+   .. py:attribute:: end
+      :type:  float
+
+
+   .. py:attribute:: range_label
+      :type:  str
+
+
+   .. py:attribute:: heading
+      :type:  str
+
+
+   .. py:attribute:: parent
+      :type:  str
+
+
+   .. py:attribute:: folio
+      :type:  str
+
+
+   .. py:attribute:: mount_angel_level
+      :type:  str
+
+
+   .. py:property:: span
+      :type: float
+
+
+      Numeric span width used to order matches from most specific to broadest.
+
+
+   .. py:method:: contains(subclass: str, number: float) -> bool
+
+      Return True when ``subclass`` matches and ``number`` falls within ``[start, end]``.
+
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this schedule range entry to a plain dictionary.
+
+
+
+.. py:function:: load_lcc_schedules(path: str | pathlib.Path | None = None) -> tuple[LCCScheduleRange, ...]
+
+   Load the structured LCC schedule ranges for Classes B, N, Q, and Z.
+
+   :param path: Optional override path to ``schedules_na_qa_bx_z.json``.
+
+   :returns: Immutable tuple of :class:`LCCScheduleRange` instances.
+
+
+.. py:function:: lookup_lcc_range(call_number: str, *, path: str | pathlib.Path | None = None) -> list[LCCScheduleRange]
+
+   Resolve an LCC call number to all matching official outline ranges (narrowest first).
+
+   :param call_number: Valid LCC call number string such as ``"NA2515 .V5 1567"``,
+                       ``"NA2810 .V5 1562"``, ``"QA451 .H4 1926"``, or ``"BX3001 .B4"``.
+   :param path: Optional override path to ``schedules_na_qa_bx_z.json``.
+
+   :returns: List of matching :class:`LCCScheduleRange` entries ordered from narrowest span
+             to broadest enclosing class.
+
+
+.. py:function:: search_lcc_schedules(query: str, *, path: str | pathlib.Path | None = None) -> list[LCCScheduleRange]
+
+   Search captured LCC outline schedules by subclass, call-number range, or heading.
+
+   :param query: Case-insensitive search term (e.g., ``"Architecture"``, ``"Monasticism"``,
+                 ``"Geometry"``, or ``"Z696"``).
+   :param path: Optional override path to ``schedules_na_qa_bx_z.json``.
+
+   :returns: List of matching :class:`LCCScheduleRange` records.
+
+
+.. py:function:: mount_angel_bay_for_call_number(call_number: str, *, path: str | pathlib.Path | None = None) -> dict[str, Any]
+
+   Map any LCC call number to its official outline range and Mount Angel physical floor.
+
+   :param call_number: Valid LCC call number (e.g. ``"NA2810 .V5 1562"`` or ``"QA451 .H4 1926"``).
+   :param path: Optional override path to ``schedules_na_qa_bx_z.json``.
+
+   :returns: Dictionary with parsed call number, narrowest schedule match, full hierarchy,
+             and Mount Angel Abbey Library floor/elevation/furniture/daylight specification.
+
+
+.. py:function:: render_mount_angel_lcc_svg(width: int = 960, height: int = 440) -> str
+
+   Render a 5-layer dark-mode ``.euclid-graphic`` section diagram of Mount Angel LCC bays.
+
+   Maps Alvar Aalto's four stepped hillside levels at Mount Angel Abbey Library (1970)
+   directly to the four captured official LCC schedules (``B/BX``, ``N/NA``, ``Q/QA/QD``,
+   and ``Z/ZA``). Pure static SVG with zero ``<script>`` tags.
+
+   :param width: SVG viewBox width in user units.
+   :param height: SVG viewBox height in user units.
+
+   :returns: Clean XML SVG string.
+
+
