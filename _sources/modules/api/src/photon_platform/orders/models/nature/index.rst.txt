@@ -1,0 +1,143 @@
+src.photon_platform.orders.models.nature
+========================================
+
+.. py:module:: src.photon_platform.orders.models.nature
+
+.. autoapi-nested-parse::
+
+   Classification of Nature models: Linnaeus (1735) and modern 3-domain cladistics.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.nature.TAXONOMIC_RANKS
+   src.photon_platform.orders.models.nature.LINNAEUS_1735_KINGDOMS
+   src.photon_platform.orders.models.nature.WOESE_DOMAINS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.nature.KingdomSpec
+   src.photon_platform.orders.models.nature.TaxonNode
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.nature.export_propagate_taxonomy
+   src.photon_platform.orders.models.nature.render_nature_taxonomy_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: KingdomSpec
+
+   One of Carl Linnaeus's three kingdoms from *Systema Naturae* (Leiden, 1735).
+
+
+   .. py:attribute:: latin_name
+      :type:  str
+
+
+   .. py:attribute:: english_name
+      :type:  str
+
+
+   .. py:attribute:: linnaean_aphorism
+      :type:  str
+
+
+   .. py:attribute:: classes
+      :type:  tuple[str, ...]
+
+
+.. py:class:: TaxonNode
+
+   Ranked biological organism record bridging Linnaean hierarchy to ``phi-WORKS/propagate``.
+
+
+   .. py:attribute:: binomial
+      :type:  str
+
+
+   .. py:attribute:: common_name
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: kingdom
+      :type:  str
+
+
+   .. py:attribute:: phylum_or_division
+      :type:  str
+
+
+   .. py:attribute:: taxonomic_class
+      :type:  str
+
+
+   .. py:attribute:: order
+      :type:  str
+
+
+   .. py:attribute:: family
+      :type:  str
+
+
+   .. py:attribute:: linnaeus_1735_class
+      :type:  str
+
+
+   .. py:attribute:: habitat_zone
+      :type:  int
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize taxon record to a JSON-compatible dictionary.
+
+      :returns: Dictionary of all taxonomic ranks and habitat stewardship metadata.
+
+
+
+.. py:data:: TAXONOMIC_RANKS
+   :type:  tuple[str, ...]
+   :value: ('Domain', 'Kingdom', 'Phylum / Division', 'Class', 'Order', 'Family', 'Genus', 'Species')
+
+
+.. py:data:: LINNAEUS_1735_KINGDOMS
+   :type:  tuple[KingdomSpec, ...]
+
+.. py:data:: WOESE_DOMAINS
+   :type:  tuple[tuple[str, str, tuple[str, ...]], ...]
+   :value: (('Bacteria', 'Prokaryotic cells with peptidoglycan walls and ester-linked membrane lipids',...
+
+
+.. py:function:: export_propagate_taxonomy() -> dict[str, Any]
+
+   Export ranked botanical taxonomy records consumable by ``phi-WORKS/propagate``.
+
+   :returns: Dictionary with canonical ranks, Linnaean 1735 reference, and species records.
+
+
+.. py:function:: render_nature_taxonomy_svg() -> str
+
+   Render a standalone theme-safe SVG contrasting Linnaeus (1735) with Woese's Three Domains.
+
+   :returns: XML-valid SVG document string.
+
+

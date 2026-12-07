@@ -5,7 +5,7 @@ src.photon_platform.orders
 
 .. autoapi-nested-parse::
 
-   Classic information orders, library systems (LCC, Dewey, PMEST), and knowledge models.
+   Classic information, natural, and periodic orders with multi-book codices and models.
 
 
 
@@ -17,8 +17,10 @@ Submodules
 
    /modules/api/src/photon_platform/orders/__main__/index
    /modules/api/src/photon_platform/orders/app/index
+   /modules/api/src/photon_platform/orders/assemble/index
    /modules/api/src/photon_platform/orders/catalog/index
    /modules/api/src/photon_platform/orders/harvester/index
+   /modules/api/src/photon_platform/orders/models/index
    /modules/api/src/photon_platform/orders/parametric/index
 
 
@@ -27,7 +29,13 @@ Attributes
 
 .. autoapisummary::
 
+   src.photon_platform.orders.EDITIONS
    src.photon_platform.orders.DEFAULT_SHELF_PATH
+   src.photon_platform.orders.ELEMENTS_118
+   src.photon_platform.orders.LINNAEUS_1735_KINGDOMS
+   src.photon_platform.orders.MENDELEEV_PREDICTIONS
+   src.photon_platform.orders.TAXONOMIC_RANKS
+   src.photon_platform.orders.WOESE_DOMAINS
    src.photon_platform.orders.DEWEY_1876_CLASSES
    src.photon_platform.orders.KNOWLEDGE_CONCORDANCE
    src.photon_platform.orders.LCC_MAIN_CLASSES
@@ -47,6 +55,12 @@ Classes
    src.photon_platform.orders.PillarSpec
    src.photon_platform.orders.ShelfCatalog
    src.photon_platform.orders.MirrorRecord
+   src.photon_platform.orders.Dewey1876Entry
+   src.photon_platform.orders.ElementSpec
+   src.photon_platform.orders.JanetCell
+   src.photon_platform.orders.KingdomSpec
+   src.photon_platform.orders.MendeleevPrediction
+   src.photon_platform.orders.TaxonNode
    src.photon_platform.orders.ConcordanceRow
    src.photon_platform.orders.LCCCallNumber
    src.photon_platform.orders.LCCClassSpec
@@ -59,10 +73,24 @@ Functions
 
 .. autoapisummary::
 
+   src.photon_platform.orders.assemble_edition
    src.photon_platform.orders.load_shelf
    src.photon_platform.orders.harvest_work
    src.photon_platform.orders.load_provenance
    src.photon_platform.orders.plan_harvest
+   src.photon_platform.orders.compare_1876_to_modern
+   src.photon_platform.orders.electron_configuration
+   src.photon_platform.orders.export_propagate_taxonomy
+   src.photon_platform.orders.janet_coordinates
+   src.photon_platform.orders.janet_period_lengths
+   src.photon_platform.orders.load_dewey_1876
+   src.photon_platform.orders.lookup_dewey_1876
+   src.photon_platform.orders.madelung_subshells
+   src.photon_platform.orders.render_iupac_periodic_svg
+   src.photon_platform.orders.render_janet_periodic_svg
+   src.photon_platform.orders.render_nature_taxonomy_svg
+   src.photon_platform.orders.search_dewey_1876
+   src.photon_platform.orders.telluric_helix_point
    src.photon_platform.orders.export_skos_jsonld
    src.photon_platform.orders.parse_lcc_call_number
    src.photon_platform.orders.render_information_orders_svg
@@ -70,6 +98,22 @@ Functions
 
 Package Contents
 ----------------
+
+.. py:data:: EDITIONS
+   :type:  dict[str, dict[str, str]]
+
+.. py:function:: assemble_edition(edition_slug: str, *, repo_root: str | pathlib.Path | None = None, write: bool = True, notes_only: bool = False) -> dict[str, Any]
+
+   Deterministically compile one consolidated edition under ``photon-platform/orders``.
+
+   :param edition_slug: Key in :data:`EDITIONS` (``"dewey_1876"``, ``"linnaeus_1735"``,
+                        or ``"mendeleev_1869"``).
+   :param repo_root: Repository root directory (defaults to parent of ``src/``).
+   :param write: When False, run in dry-run check mode.
+   :param notes_only: When True, rewrite only ``notes.rst`` files.
+
+   :returns: Structured assembly and audit report dictionary.
+
 
 .. py:data:: DEFAULT_SHELF_PATH
 
@@ -377,6 +421,353 @@ Package Contents
    :returns: List of harvest plan entries detailing allowed public-domain/open targets.
 
 
+.. py:data:: ELEMENTS_118
+   :type:  tuple[ElementSpec, ...]
+
+.. py:data:: LINNAEUS_1735_KINGDOMS
+   :type:  tuple[KingdomSpec, ...]
+
+.. py:data:: MENDELEEV_PREDICTIONS
+   :type:  tuple[MendeleevPrediction, ...]
+
+.. py:data:: TAXONOMIC_RANKS
+   :type:  tuple[str, ...]
+   :value: ('Domain', 'Kingdom', 'Phylum / Division', 'Class', 'Order', 'Family', 'Genus', 'Species')
+
+
+.. py:data:: WOESE_DOMAINS
+   :type:  tuple[tuple[str, str, tuple[str, ...]], ...]
+   :value: (('Bacteria', 'Prokaryotic cells with peptidoglycan walls and ester-linked membrane lipids',...
+
+
+.. py:class:: Dewey1876Entry
+
+   Single three-digit entry from Dewey's 1876 Amherst schedule (folios 0021–0030).
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: label
+      :type:  str
+
+
+   .. py:attribute:: level
+      :type:  str
+
+
+   .. py:attribute:: parent
+      :type:  str
+
+
+   .. py:attribute:: folio
+      :type:  str
+
+
+.. py:class:: ElementSpec
+
+   Chemical element entry with exact atomic number and IUPAC coordinates.
+
+
+   .. py:attribute:: z
+      :type:  int
+
+
+   .. py:attribute:: symbol
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: iupac_period
+      :type:  int
+
+
+   .. py:attribute:: iupac_group
+      :type:  int
+
+
+   .. py:attribute:: atomic_weight
+      :type:  str
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize element entry alongside its Madelung/Janet quantum coordinates.
+
+      :returns: Dictionary combining IUPAC metadata and Janet quantum cell data.
+
+
+
+.. py:class:: JanetCell
+
+   Exact Charles Janet (1928) Left-Step quantum periodic coordinate for atomic number ``Z``.
+
+
+   .. py:attribute:: z
+      :type:  int
+
+
+   .. py:attribute:: period
+      :type:  int
+
+
+   .. py:attribute:: column
+      :type:  int
+
+
+   .. py:attribute:: n
+      :type:  int
+
+
+   .. py:attribute:: l
+      :type:  int
+
+
+   .. py:attribute:: block
+      :type:  str
+
+
+   .. py:attribute:: subshell
+      :type:  str
+
+
+.. py:class:: KingdomSpec
+
+   One of Carl Linnaeus's three kingdoms from *Systema Naturae* (Leiden, 1735).
+
+
+   .. py:attribute:: latin_name
+      :type:  str
+
+
+   .. py:attribute:: english_name
+      :type:  str
+
+
+   .. py:attribute:: linnaean_aphorism
+      :type:  str
+
+
+   .. py:attribute:: classes
+      :type:  tuple[str, ...]
+
+
+.. py:class:: MendeleevPrediction
+
+   Famous 1869/1871 blank-slot prediction by Dmitri Mendeleev vs. discovered reality.
+
+
+   .. py:attribute:: mendeleev_name
+      :type:  str
+
+
+   .. py:attribute:: discovered_z
+      :type:  int
+
+
+   .. py:attribute:: discovered_symbol
+      :type:  str
+
+
+   .. py:attribute:: discovered_name
+      :type:  str
+
+
+   .. py:attribute:: discovery_year
+      :type:  int
+
+
+   .. py:attribute:: predicted_weight
+      :type:  str
+
+
+   .. py:attribute:: observed_weight
+      :type:  str
+
+
+   .. py:attribute:: predicted_density
+      :type:  str
+
+
+   .. py:attribute:: observed_density
+      :type:  str
+
+
+.. py:class:: TaxonNode
+
+   Ranked biological organism record bridging Linnaean hierarchy to ``phi-WORKS/propagate``.
+
+
+   .. py:attribute:: binomial
+      :type:  str
+
+
+   .. py:attribute:: common_name
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: kingdom
+      :type:  str
+
+
+   .. py:attribute:: phylum_or_division
+      :type:  str
+
+
+   .. py:attribute:: taxonomic_class
+      :type:  str
+
+
+   .. py:attribute:: order
+      :type:  str
+
+
+   .. py:attribute:: family
+      :type:  str
+
+
+   .. py:attribute:: linnaeus_1735_class
+      :type:  str
+
+
+   .. py:attribute:: habitat_zone
+      :type:  int
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize taxon record to a JSON-compatible dictionary.
+
+      :returns: Dictionary of all taxonomic ranks and habitat stewardship metadata.
+
+
+
+.. py:function:: compare_1876_to_modern(code: str) -> dict[str, str]
+
+   Compare an 1876 Amherst heading against modern DDC and Library of Congress (LCC).
+
+   :param code: Three-digit Dewey code (``"000"``–``"999"``).
+
+   :returns: Dictionary showing 1876 label, modern DDC equivalent, and LCC crosswalk class.
+
+
+.. py:function:: electron_configuration(z: int) -> list[tuple[str, int]]
+
+   Compute the exact ideal Madelung electron configuration for atomic number ``z``.
+
+   :param z: Atomic number ``1 <= z <= 120``.
+
+   :returns: List of ``(subshell_label, electron_count)`` pairs such as ``[("1s", 2), ("2s", 2)]``.
+
+   :raises ValueError: If ``z`` lies outside ``[1, 120]``.
+
+
+.. py:function:: export_propagate_taxonomy() -> dict[str, Any]
+
+   Export ranked botanical taxonomy records consumable by ``phi-WORKS/propagate``.
+
+   :returns: Dictionary with canonical ranks, Linnaean 1735 reference, and species records.
+
+
+.. py:function:: janet_coordinates(z: int) -> JanetCell
+
+   Compute Charles Janet's (1928) exact Left-Step periodic coordinates for atomic number ``z``.
+
+   Janet rows correspond directly to constant ``n + l`` (so Helium sits above Beryllium in
+   the ``s`` block on the far right, giving exact dyad period lengths ``2, 2, 8, 8, 18, 18,
+   32, 32 = 2k²`` across 32 columns arranged ``f (1-14) | d (15-24) | p (25-30) | s (31-32)``).
+
+   :param z: Atomic number ``1 <= z <= 120``.
+
+   :returns: Exact :class:`JanetCell` coordinate.
+
+   :raises ValueError: If ``z`` lies outside ``[1, 120]``.
+
+
+.. py:function:: janet_period_lengths(max_period: int = 8) -> tuple[int, ...]
+
+   Return exact Janet dyad period capacities ``2 * ((p + 1) // 2)**2`` for periods ``1..N``.
+
+   :param max_period: Number of periods to compute (default ``8``).
+
+   :returns: Tuple of exact integer period capacities (e.g. ``(2, 2, 8, 8, 18, 18, 32, 32)``).
+
+
+.. py:function:: load_dewey_1876() -> dict[str, Dewey1876Entry]
+
+   Load all 1,000 three-digit entries (``000`` through ``999``) from ``classes_1876.json``.
+
+   :returns: Mapping from 3-digit string code (``"000"`` through ``"999"``) to :class:`Dewey1876Entry`.
+
+
+.. py:function:: lookup_dewey_1876(code: str) -> Dewey1876Entry
+
+   Look up a single 1876 Amherst three-digit class/division/section code.
+
+   :param code: Numeric string (padded to 3 digits, e.g. ``"513"`` or ``"19"``).
+
+   :returns: Matching :class:`Dewey1876Entry`.
+
+   :raises KeyError: If ``code`` is not in ``000``–``999``.
+
+
+.. py:function:: madelung_subshells(max_n_plus_l: int = 8) -> list[tuple[int, int, int]]
+
+   Generate subshells ``(n, l, capacity)`` ordered strictly by Madelung ``(n + l, n)``.
+
+   :param max_n_plus_l: Maximum value of ``n + l`` (``8`` covers through ``Z = 120``).
+
+   :returns: List of ``(n, l, 2*(2*l + 1))`` tuples in exact quantum filling order.
+
+
+.. py:function:: render_iupac_periodic_svg() -> str
+
+   Render all 118 elements in IUPAC 18-column layout highlighting Mendeleev's predicted gaps.
+
+   :returns: XML-valid standalone theme-safe SVG string.
+
+
+.. py:function:: render_janet_periodic_svg() -> str
+
+   Render all 118 elements in Charles Janet's (1928) Left-Step Quantum Periodic Table SVG.
+
+   :returns: XML-valid standalone theme-safe SVG string.
+
+
+.. py:function:: render_nature_taxonomy_svg() -> str
+
+   Render a standalone theme-safe SVG contrasting Linnaeus (1735) with Woese's Three Domains.
+
+   :returns: XML-valid SVG document string.
+
+
+.. py:function:: search_dewey_1876(query: str) -> list[Dewey1876Entry]
+
+   Case-insensitive substring search across all 1,000 Dewey 1876 headings.
+
+   :param query: Search text to match against heading labels or codes.
+
+   :returns: Ordered list of matching :class:`Dewey1876Entry` instances.
+
+
+.. py:function:: telluric_helix_point(z: int, turns_per_period: float = 1.0) -> tuple[float, float, float]
+
+   Compute 3D cylindrical coordinates inspired by Béguyer de Chancourtois's *Vis Tellurique*.
+
+   :param z: Atomic number ``1 <= z <= 118``.
+   :param turns_per_period: Angular turns per Janet quantum period.
+
+   :returns: ``(x, y, height)`` 3D coordinates placing homologous quantum columns along vertical lines.
+
+
 .. py:data:: DEWEY_1876_CLASSES
    :type:  dict[str, str]
 
@@ -609,6 +1000,6 @@ Package Contents
 
 
 .. py:data:: __version__
-   :value: '0.1.0'
+   :value: '0.2.0'
 
 

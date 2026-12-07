@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="Classification of Nature: Linnaeus 1735 Three Kingdoms vs Woese Three Domains">
+  <style>
+    .svg-bg { fill: #f8f6f1; }
+    .panel { fill: #efeae0; stroke: #2e6f40; stroke-width: 1.3; rx: 8; }
+    .box { fill: #ffffff; stroke: #1d2430; stroke-width: 1.2; rx: 4; }
+    .root { fill: #2e6f40; stroke: #1d2430; stroke-width: 1.3; rx: 4; }
+    .accent { fill: #b8860b; stroke: #1d2430; stroke-width: 1.2; rx: 4; }
+    .edge { stroke: #4a5568; stroke-width: 1.4; fill: none; }
+    .title { font-family: Georgia, serif; fill: #1d2430; font-size: 18px; font-weight: bold; }
+    .head { font-family: Georgia, serif; fill: #1d2430; font-size: 14px; font-weight: bold; }
+    .txt { font-family: monospace; fill: #1d2430; font-size: 11px; }
+    .inv { font-family: monospace; fill: #ffffff; font-size: 11px; font-weight: bold; }
+    .sub { font-family: monospace; fill: #4a5568; font-size: 10px; }
+    @media (prefers-color-scheme: dark) {
+      .svg-bg { fill: #12151c; }
+      .panel { fill: #1a1f2b; stroke: #58b874; }
+      .box { fill: #252c3b; stroke: #f0eadc; }
+      .root { fill: #3b8a54; stroke: #f0eadc; }
+      .accent { fill: #c9921a; stroke: #f0eadc; }
+      .edge { stroke: #9fb0c8; }
+      .title, .head, .txt { fill: #f0eadc; }
+      .inv { fill: #12151c; }
+      .sub { fill: #a7b3c6; }
+    }
+  </style>
+  <rect class="svg-bg" x="0" y="0" width="960" height="500"/>
+  <text class="title" x="480" y="34" text-anchor="middle">Classification of Nature — Linnaeus (1735) &amp; Modern Phylogenetic Order</text>
+  <text class="sub" x="480" y="54" text-anchor="middle">Nested Ranked Broadsheets (Regnum → Classis → Ordo → Genus → Species) ↔ Woese Three-Domain Cladistics</text>
+  <g id="linnaeus-1735">
+    <rect class="panel" x="28" y="76" width="440" height="394"/>
+    <text class="head" x="248" y="104" text-anchor="middle">1. Linnaeus Systema Naturae (Leiden, 1735)</text>
+    <text class="sub" x="248" y="122" text-anchor="middle">Three Kingdoms Across 12 Folio Broadsheets</text>
+    <rect class="root" x="158" y="138" width="180" height="28"/>
+    <text class="inv" x="248" y="156" text-anchor="middle">IMPERIUM NATURAE</text>
+    <line class="edge" x1="248" y1="166" x2="248" y2="190"/>
+    <rect class="box" x="48" y="190" width="400" height="66"/>
+    <text class="txt" x="62" y="210">Regnum Lapideum — Lapides crescunt</text>
+    <text class="sub" x="62" y="232">3 Classes: Petrae, Minerae, Fossilia</text>
+    <line class="edge" x1="248" y1="166" x2="248" y2="274"/>
+    <rect class="box" x="48" y="274" width="400" height="66"/>
+    <text class="txt" x="62" y="294">Regnum Vegetabile — Crescunt &amp; vivunt</text>
+    <text class="sub" x="62" y="316">24 Sexual Classes: Monandria … Cryptogamia</text>
+    <line class="edge" x1="248" y1="166" x2="248" y2="358"/>
+    <rect class="box" x="48" y="358" width="400" height="66"/>
+    <text class="txt" x="62" y="378">Regnum Animale — Crescunt, vivunt &amp; sentiunt</text>
+    <text class="sub" x="62" y="400">6 Classes: Quadrupedia, Aves, Amphibia, Pisces, Insecta, Vermes</text>
+    <text class="sub" x="248" y="452" text-anchor="middle">Rank Ladder: Regnum → Classis → Ordo → Genus → Species</text>
+  </g>
+  <g id="woese-domains">
+    <rect class="panel" x="492" y="76" width="440" height="394"/>
+    <text class="head" x="712" y="104" text-anchor="middle">2. Phylogenetic Tree of Life (Haeckel → Woese)</text>
+    <text class="sub" x="712" y="122" text-anchor="middle">LUCA Root Branching into Three Molecular Domains</text>
+    <rect class="accent" x="632" y="394" width="160" height="30"/>
+    <text class="inv" x="712" y="413" text-anchor="middle">LUCA (Common Root)</text>
+    <path class="edge" d="M 712 394 L 580 318 L 580 230"/>
+    <path class="edge" d="M 712 394 L 780 330 L 712 230"/>
+    <path class="edge" d="M 780 330 L 844 230"/>
+    <rect class="box" x="514" y="152" width="132" height="78"/>
+    <text class="txt" x="580" y="176" text-anchor="middle">Bacteria</text>
+    <text class="sub" x="580" y="196" text-anchor="middle">Cyanobacteria</text>
+    <text class="sub" x="580" y="212" text-anchor="middle">Proteobacteria</text>
+    <rect class="box" x="648" y="152" width="132" height="78"/>
+    <text class="txt" x="714" y="176" text-anchor="middle">Archaea</text>
+    <text class="sub" x="714" y="196" text-anchor="middle">Asgard</text>
+    <text class="sub" x="714" y="212" text-anchor="middle">Euryarchaeota</text>
+    <rect class="box" x="782" y="152" width="132" height="78"/>
+    <text class="txt" x="848" y="176" text-anchor="middle">Eukarya</text>
+    <text class="sub" x="848" y="196" text-anchor="middle">Plantae</text>
+    <text class="sub" x="848" y="212" text-anchor="middle">Fungi</text>
+    <text class="sub" x="848" y="228" text-anchor="middle">Animalia</text>
+    <text class="sub" x="712" y="452" text-anchor="middle">Links: geometor/thompson · phyllotaxis · phi-WORKS/propagate</text>
+  </g>
+</svg>

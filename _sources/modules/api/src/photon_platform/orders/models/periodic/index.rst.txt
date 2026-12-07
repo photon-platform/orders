@@ -1,0 +1,232 @@
+src.photon_platform.orders.models.periodic
+==========================================
+
+.. py:module:: src.photon_platform.orders.models.periodic
+
+.. autoapi-nested-parse::
+
+   Exact 118-element Periodic Table, Mendeleev (1869/1871), and Charles Janet Left-Step models.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.periodic.ELEMENTS_118
+   src.photon_platform.orders.models.periodic.MENDELEEV_PREDICTIONS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.periodic.ElementSpec
+   src.photon_platform.orders.models.periodic.JanetCell
+   src.photon_platform.orders.models.periodic.MendeleevPrediction
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.periodic.madelung_subshells
+   src.photon_platform.orders.models.periodic.electron_configuration
+   src.photon_platform.orders.models.periodic.janet_coordinates
+   src.photon_platform.orders.models.periodic.janet_period_lengths
+   src.photon_platform.orders.models.periodic.telluric_helix_point
+   src.photon_platform.orders.models.periodic.render_janet_periodic_svg
+   src.photon_platform.orders.models.periodic.render_iupac_periodic_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: ElementSpec
+
+   Chemical element entry with exact atomic number and IUPAC coordinates.
+
+
+   .. py:attribute:: z
+      :type:  int
+
+
+   .. py:attribute:: symbol
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: iupac_period
+      :type:  int
+
+
+   .. py:attribute:: iupac_group
+      :type:  int
+
+
+   .. py:attribute:: atomic_weight
+      :type:  str
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize element entry alongside its Madelung/Janet quantum coordinates.
+
+      :returns: Dictionary combining IUPAC metadata and Janet quantum cell data.
+
+
+
+.. py:class:: JanetCell
+
+   Exact Charles Janet (1928) Left-Step quantum periodic coordinate for atomic number ``Z``.
+
+
+   .. py:attribute:: z
+      :type:  int
+
+
+   .. py:attribute:: period
+      :type:  int
+
+
+   .. py:attribute:: column
+      :type:  int
+
+
+   .. py:attribute:: n
+      :type:  int
+
+
+   .. py:attribute:: l
+      :type:  int
+
+
+   .. py:attribute:: block
+      :type:  str
+
+
+   .. py:attribute:: subshell
+      :type:  str
+
+
+.. py:class:: MendeleevPrediction
+
+   Famous 1869/1871 blank-slot prediction by Dmitri Mendeleev vs. discovered reality.
+
+
+   .. py:attribute:: mendeleev_name
+      :type:  str
+
+
+   .. py:attribute:: discovered_z
+      :type:  int
+
+
+   .. py:attribute:: discovered_symbol
+      :type:  str
+
+
+   .. py:attribute:: discovered_name
+      :type:  str
+
+
+   .. py:attribute:: discovery_year
+      :type:  int
+
+
+   .. py:attribute:: predicted_weight
+      :type:  str
+
+
+   .. py:attribute:: observed_weight
+      :type:  str
+
+
+   .. py:attribute:: predicted_density
+      :type:  str
+
+
+   .. py:attribute:: observed_density
+      :type:  str
+
+
+.. py:data:: ELEMENTS_118
+   :type:  tuple[ElementSpec, ...]
+
+.. py:data:: MENDELEEV_PREDICTIONS
+   :type:  tuple[MendeleevPrediction, ...]
+
+.. py:function:: madelung_subshells(max_n_plus_l: int = 8) -> list[tuple[int, int, int]]
+
+   Generate subshells ``(n, l, capacity)`` ordered strictly by Madelung ``(n + l, n)``.
+
+   :param max_n_plus_l: Maximum value of ``n + l`` (``8`` covers through ``Z = 120``).
+
+   :returns: List of ``(n, l, 2*(2*l + 1))`` tuples in exact quantum filling order.
+
+
+.. py:function:: electron_configuration(z: int) -> list[tuple[str, int]]
+
+   Compute the exact ideal Madelung electron configuration for atomic number ``z``.
+
+   :param z: Atomic number ``1 <= z <= 120``.
+
+   :returns: List of ``(subshell_label, electron_count)`` pairs such as ``[("1s", 2), ("2s", 2)]``.
+
+   :raises ValueError: If ``z`` lies outside ``[1, 120]``.
+
+
+.. py:function:: janet_coordinates(z: int) -> JanetCell
+
+   Compute Charles Janet's (1928) exact Left-Step periodic coordinates for atomic number ``z``.
+
+   Janet rows correspond directly to constant ``n + l`` (so Helium sits above Beryllium in
+   the ``s`` block on the far right, giving exact dyad period lengths ``2, 2, 8, 8, 18, 18,
+   32, 32 = 2k²`` across 32 columns arranged ``f (1-14) | d (15-24) | p (25-30) | s (31-32)``).
+
+   :param z: Atomic number ``1 <= z <= 120``.
+
+   :returns: Exact :class:`JanetCell` coordinate.
+
+   :raises ValueError: If ``z`` lies outside ``[1, 120]``.
+
+
+.. py:function:: janet_period_lengths(max_period: int = 8) -> tuple[int, ...]
+
+   Return exact Janet dyad period capacities ``2 * ((p + 1) // 2)**2`` for periods ``1..N``.
+
+   :param max_period: Number of periods to compute (default ``8``).
+
+   :returns: Tuple of exact integer period capacities (e.g. ``(2, 2, 8, 8, 18, 18, 32, 32)``).
+
+
+.. py:function:: telluric_helix_point(z: int, turns_per_period: float = 1.0) -> tuple[float, float, float]
+
+   Compute 3D cylindrical coordinates inspired by Béguyer de Chancourtois's *Vis Tellurique*.
+
+   :param z: Atomic number ``1 <= z <= 118``.
+   :param turns_per_period: Angular turns per Janet quantum period.
+
+   :returns: ``(x, y, height)`` 3D coordinates placing homologous quantum columns along vertical lines.
+
+
+.. py:function:: render_janet_periodic_svg() -> str
+
+   Render all 118 elements in Charles Janet's (1928) Left-Step Quantum Periodic Table SVG.
+
+   :returns: XML-valid standalone theme-safe SVG string.
+
+
+.. py:function:: render_iupac_periodic_svg() -> str
+
+   Render all 118 elements in IUPAC 18-column layout highlighting Mendeleev's predicted gaps.
+
+   :returns: XML-valid standalone theme-safe SVG string.
+
+

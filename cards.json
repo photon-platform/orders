@@ -23,17 +23,95 @@
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
       "image_alt": "About"
     },
+    "canon/formal-prescriptions": {
+      "id": "canon/formal-prescriptions",
+      "docname": "canon/formal-prescriptions",
+      "type": "canon",
+      "title": "Formal Prescriptions & Semantic Standards",
+      "url": "https://photon-platform.github.io/orders/canon/formal-prescriptions.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar IV · 2 Works",
+      "description": "Formal generative rule systems (Stiny & Gips Shape Grammars) and open semantic vocabulary standards (W3C SKOS / RDF / ISO 25964).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Formal Prescriptions & Semantic Standards"
+    },
     "canon/index": {
       "id": "canon/index",
       "docname": "canon/index",
       "type": "article",
-      "title": "Seed Canon & Diagram Shelf",
+      "title": "Canon of Information Orders",
       "url": "https://photon-platform.github.io/orders/canon/",
       "kicker": "PHOTON • orders",
-      "description": "The authoritative catalog lives in resources/shelf.json and is queryable via photon-orders shelf --json.",
+      "description": "Thirty foundational works spanning 2,300 years of library classification, universal knowledge trees, biological taxonomies, the periodic table of elements, hypertext topologies, and formal semantic prescriptions — organized into six…",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image_alt": "Seed Canon & Diagram Shelf"
+      "image_alt": "Canon of Information Orders"
+    },
+    "canon/knowledge-trees": {
+      "id": "canon/knowledge-trees",
+      "docname": "canon/knowledge-trees",
+      "type": "canon",
+      "title": "Universal Knowledge Trees & Visual Taxonomies",
+      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar II · 7 Works",
+      "description": "Visual knowledge trees and synoptic charts from Porphyry’s Arbor Porphyriana and Llull’s combinatorial wheels to Ramus, Bacon, Wilkins, Diderot’s 1751 Encyclopédie fold-out, and Linnaeus.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Universal Knowledge Trees & Visual Taxonomies"
+    },
+    "canon/library-systems": {
+      "id": "canon/library-systems",
+      "docname": "canon/library-systems",
+      "type": "canon",
+      "title": "Library & Bibliographic Classification Systems",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar I · 9 Works",
+      "description": "From Callimachus’s Pinakes and Gessner’s Bibliotheca Universalis to Cutter, Dewey 1876, Library of Congress Classification, UDC, and Ranganathan’s faceted Colon Classification.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Library & Bibliographic Classification Systems"
+    },
+    "canon/natural-taxonomies": {
+      "id": "canon/natural-taxonomies",
+      "docname": "canon/natural-taxonomies",
+      "type": "canon",
+      "title": "Classification of Nature & Biological Taxonomies",
+      "url": "https://photon-platform.github.io/orders/canon/natural-taxonomies.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar V · 3 Works",
+      "description": "Ranked classification of Nature from Carl Linnaeus’s 1735 Systema Naturae and Ernst Haeckel’s Tree of Life & Art Forms to Willi Hennig’s cladistics and Carl Woese’s Three Domains.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Classification of Nature & Biological Taxonomies"
+    },
+    "canon/periodic-chemical-orders": {
+      "id": "canon/periodic-chemical-orders",
+      "docname": "canon/periodic-chemical-orders",
+      "type": "canon",
+      "title": "The Periodic Table & Quantum Orders of Matter",
+      "url": "https://photon-platform.github.io/orders/canon/periodic-chemical-orders.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar VI · 4 Works",
+      "description": "Chemical periodicity and quantum shell orders from Lavoisier (1789), Chancourtois’s 3D Telluric Helix (1862), and Newlands’s Law of Octaves (1865) to Mendeleev (1869/1871) and Charles Janet’s 1928 Left-Step table.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "The Periodic Table & Quantum Orders of Matter"
+    },
+    "canon/systems-hypertext": {
+      "id": "canon/systems-hypertext",
+      "docname": "canon/systems-hypertext",
+      "type": "canon",
+      "title": "Systems Hierarchies & Hypertext Orders",
+      "url": "https://photon-platform.github.io/orders/canon/systems-hypertext.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar III · 6 Works",
+      "description": "Associative trails, nearly decomposable hierarchies, holarchies, Engelbart’s OHS & Purple Numbers, Ted Nelson’s Xanadu & zzstructure, Codd’s relational algebra, and Wurman’s LATCH.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Systems Hierarchies & Hypertext Orders"
     },
     "changelog": {
       "id": "changelog",
@@ -82,6 +160,1068 @@
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
       "image_alt": "Demos"
     },
+    "dewey_1876/appendix/index": {
+      "id": "dewey_1876/appendix/index",
+      "docname": "dewey_1876/appendix/index",
+      "type": "section",
+      "title": "Bound Witness — 1876 Call for a Library Conference",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/appendix/",
+      "kicker": "PHOTON • orders",
+      "description": "Rare printed circular bound into the UC Berkeley proof copy summoning American librarians to Philadelphia in October 1876 (founding the American Library Association), signed by Justin Winsor, C. A. Cutter, Wm. F. Poole, and Melvil Dewey.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0084.g1.png",
+      "image_alt": "1876 Call for a Library Conference with handwritten October 4-6 note (f. 0084)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/appendix/library_conference_1876/index": {
+      "id": "dewey_1876/appendix/library_conference_1876/index",
+      "docname": "dewey_1876/appendix/library_conference_1876/index",
+      "type": "section",
+      "title": "1876 Call for a Library Conference (Founding of the ALA)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/appendix/library_conference_1876/",
+      "kicker": "PHOTON • orders",
+      "description": "Rare bound printed circular summoning American librarians to Philadelphia on October 4–6, 1876 — the founding meeting of the American Library Association signed by Winsor, Cutter, Poole, Fiske, and Dewey.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0084.g1.png",
+      "image_alt": "1876 Call for a Library Conference (Founding of the ALA)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/appendix/library_conference_1876/notes": {
+      "id": "dewey_1876/appendix/library_conference_1876/notes",
+      "docname": "dewey_1876/appendix/library_conference_1876/notes",
+      "type": "section",
+      "title": "1876 Call for a Library Conference (Founding of the ALA) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/appendix/library_conference_1876/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spans folios 0084–0085 bound at the rear of the UC Berkeley proof copy.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0084.g1.png",
+      "image_alt": "1876 Call for a Library Conference with handwritten October 4-6 note (f. 0084)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/appendix/library_conference_1876/summary": {
+      "id": "dewey_1876/appendix/library_conference_1876/summary",
+      "docname": "dewey_1876/appendix/library_conference_1876/summary",
+      "type": "section",
+      "title": "1876 Call for a Library Conference (Founding of the ALA) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/appendix/library_conference_1876/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Rare bound printed circular summoning American librarians to Philadelphia on October 4–6, 1876 — the founding meeting of the American Library Association signed by Winsor, Cutter, Poole, Fiske, and Dewey.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0084.g1.png",
+      "image_alt": "1876 Call for a Library Conference with handwritten October 4-6 note (f. 0084)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/appendix/summary": {
+      "id": "dewey_1876/appendix/summary",
+      "docname": "dewey_1876/appendix/summary",
+      "type": "section",
+      "title": "Bound Witness — 1876 Call for a Library Conference — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/appendix/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Preserves the rare 1876 Call for a Library Conference circular bound into the UC Berkeley exemplar summoning 27 founding American librarians to Philadelphia on October 4–6, 1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Bound Witness — 1876 Call for a Library Conference — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/front_matter/index": {
+      "id": "dewey_1876/front_matter/index",
+      "docname": "dewey_1876/front_matter/index",
+      "type": "section",
+      "title": "Proof Wrapper, Title Page & Preface",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/front_matter/",
+      "kicker": "PHOTON • orders",
+      "description": "Dewey’s proof notice signed by J. C. Rowell, the anonymous 1876 Amherst title page, and the 8-page Preface explaining relative location (using Geometry 513.11) and mnemonic decimals.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g1.png",
+      "image_alt": "Dewey 1876 Proof Wrapper signed by J. C. Rowell with Cutter marginalia (f. 0007)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/front_matter/preface/index": {
+      "id": "dewey_1876/front_matter/preface/index",
+      "docname": "dewey_1876/front_matter/preface/index",
+      "type": "section",
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/front_matter/preface/",
+      "kicker": "PHOTON • orders",
+      "description": "Melvil Dewey’s eight-page Preface (pp. 3–10, signed June 10, 1876) establishing relative decimal location (using Geometry 513.11), mnemonic geographic/form digits, metric decimeter shelving, and debts to Cutter, Battez",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Preface (Amherst College Library, June 10, 1876)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/front_matter/preface/notes": {
+      "id": "dewey_1876/front_matter/preface/notes",
+      "docname": "dewey_1876/front_matter/preface/notes",
+      "type": "section",
+      "title": "Preface (Amherst College Library, June 10, 1876) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/front_matter/preface/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spans folios 0011–0018 (pp. 3–10). Connects directly to Bacon (1605) and Cutter (1876) in the PHOTON Information Orders shelf.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Preface (Amherst College Library, June 10, 1876) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/front_matter/preface/summary": {
+      "id": "dewey_1876/front_matter/preface/summary",
+      "docname": "dewey_1876/front_matter/preface/summary",
+      "type": "section",
+      "title": "Preface (Amherst College Library, June 10, 1876) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/front_matter/preface/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Melvil Dewey’s eight-page Preface (pp. 3–10, signed June 10, 1876) establishing relative decimal location (using Geometry 513.11), mnemonic geographic/form digits, metric decimeter shelving, and debts to Cutter, Battezzati, and Harris.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Preface (Amherst College Library, June 10, 1876) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/front_matter/proof_and_title/index": {
+      "id": "dewey_1876/front_matter/proof_and_title/index",
+      "docname": "dewey_1876/front_matter/proof_and_title/index",
+      "type": "section",
+      "title": "Proof Wrapper & Title Page (Amherst, 1876)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/front_matter/proof_and_title/",
+      "kicker": "PHOTON • orders",
+      "description": "Proof wrapper signed by UC Berkeley Librarian J. C. Rowell (with Cutter marginalia) and the anonymous 1876 Amherst title page.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g1.png",
+      "image_alt": "Proof Wrapper & Title Page (Amherst, 1876)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/front_matter/proof_and_title/notes": {
+      "id": "dewey_1876/front_matter/proof_and_title/notes",
+      "docname": "dewey_1876/front_matter/proof_and_title/notes",
+      "type": "section",
+      "title": "Proof Wrapper & Title Page (Amherst, 1876) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/front_matter/proof_and_title/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Witness classificationan00dewerich (folios 0007 and 0009) preserves the peer-review proof state circulated to American librarians before publication.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g1.png",
+      "image_alt": "Dewey 1876 Proof Wrapper signed by J. C. Rowell with Cutter marginalia (f. 0007)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/front_matter/proof_and_title/summary": {
+      "id": "dewey_1876/front_matter/proof_and_title/summary",
+      "docname": "dewey_1876/front_matter/proof_and_title/summary",
+      "type": "section",
+      "title": "Proof Wrapper & Title Page (Amherst, 1876) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/front_matter/proof_and_title/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Proof wrapper signed by UC Berkeley Librarian J. C. Rowell (with Cutter marginalia) and the anonymous 1876 Amherst title page.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g1.png",
+      "image_alt": "Dewey 1876 Proof Wrapper signed by J. C. Rowell with Cutter marginalia (f. 0007)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/front_matter/summary": {
+      "id": "dewey_1876/front_matter/summary",
+      "docname": "dewey_1876/front_matter/summary",
+      "type": "section",
+      "title": "Proof Wrapper, Title Page & Preface — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/front_matter/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Captures J. C. Rowell’s annotated proof wrapper, the anonymous 1876 Amherst title page, and Dewey’s eight-page Preface explaining relative location (513.11 Geometry), mnemonic geographic/form digits (5578 Geology of Mexico), and…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Proof Wrapper, Title Page & Preface — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/index": {
+      "id": "dewey_1876/index",
+      "docname": "dewey_1876/index",
+      "type": "book",
+      "title": "A Classification and Subject Index (Amherst, 1876)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/",
+      "subtitle": "For Cataloguing and Arranging the Books and Pamphlets of a Library",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Library Classification · 1876",
+      "description": "Melvil Dewey’s landmark 42-page Amherst first edition (UC Berkeley proof copy) introducing relative decimal addressing across 1,000 three-digit sections (000–999) plus the bound 1876 Call for a Library Conference.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0009.g1.png",
+      "image_alt": "A Classification and Subject Index (Amherst, 1876)",
+      "media_style": "dark-plate",
+      "featured": 1,
+      "facets": {
+        "author": "Melvil Dewey",
+        "year": "1876",
+        "year_sort": 1876,
+        "year_label": "Amherst, Mass., 1876",
+        "year_display": "Amherst, Mass., 1876",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_000/index": {
+      "id": "dewey_1876/schedules/class_000/index",
+      "docname": "dewey_1876/schedules/class_000/index",
+      "type": "section",
+      "title": "Class General Works (000–099)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_000/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class General Works (000–099) (60 assigned headings and 40 blank reserved slots), vision-verified from folio 0021 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class General Works (000–099)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_000/notes": {
+      "id": "dewey_1876/schedules/class_000/notes",
+      "docname": "dewey_1876/schedules/class_000/notes",
+      "type": "section",
+      "title": "Class General Works (000–099) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_000/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0021.png (p. 13): Note 0–9 and 70–99 intentionally blank; 19 holds Library Economy and Reports and 20 holds Book Rarities (prior to 2nd-edition reassignment of 020 to Library Science).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class General Works (000–099) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_000/summary": {
+      "id": "dewey_1876/schedules/class_000/summary",
+      "docname": "dewey_1876/schedules/class_000/summary",
+      "type": "section",
+      "title": "Class General Works (000–099) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_000/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class General Works (000–099) (60 assigned headings and 40 blank reserved slots), vision-verified from folio 0021 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class General Works (000–099) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_100/index": {
+      "id": "dewey_1876/schedules/class_100/index",
+      "docname": "dewey_1876/schedules/class_100/index",
+      "type": "section",
+      "title": "Class Philosophy (100–199)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_100/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Philosophy (100–199) (75 assigned headings and 25 blank reserved slots), vision-verified from folio 0022 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Philosophy (100–199)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_100/notes": {
+      "id": "dewey_1876/schedules/class_100/notes",
+      "docname": "dewey_1876/schedules/class_100/notes",
+      "type": "section",
+      "title": "Class Philosophy (100–199) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_100/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0022.png (p. 14): Pencil marginalia on UC Berkeley copy marks 795 beside 175 Amusements and brackets 140–149 (Introspective).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Philosophy (100–199) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_100/summary": {
+      "id": "dewey_1876/schedules/class_100/summary",
+      "docname": "dewey_1876/schedules/class_100/summary",
+      "type": "section",
+      "title": "Class Philosophy (100–199) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_100/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Philosophy (100–199) (75 assigned headings and 25 blank reserved slots), vision-verified from folio 0022 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Philosophy (100–199) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_200/index": {
+      "id": "dewey_1876/schedules/class_200/index",
+      "docname": "dewey_1876/schedules/class_200/index",
+      "type": "section",
+      "title": "Class Theology (200–299)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_200/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Theology (200–299) (98 assigned headings and 2 blank reserved slots), vision-verified from folio 0023 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Theology (200–299)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_200/notes": {
+      "id": "dewey_1876/schedules/class_200/notes",
+      "docname": "dewey_1876/schedules/class_200/notes",
+      "type": "section",
+      "title": "Class Theology (200–299) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_200/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0023.png (p. 15): Heavy librarian pencil edits on 213 (Miracles), 218 (Future Life cross-linked to 237), 219 (Symbolism), 239 (Evidences of Chr.), 241 (Catechisms), and 294.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Theology (200–299) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_200/summary": {
+      "id": "dewey_1876/schedules/class_200/summary",
+      "docname": "dewey_1876/schedules/class_200/summary",
+      "type": "section",
+      "title": "Class Theology (200–299) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_200/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Theology (200–299) (98 assigned headings and 2 blank reserved slots), vision-verified from folio 0023 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Theology (200–299) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_300/index": {
+      "id": "dewey_1876/schedules/class_300/index",
+      "docname": "dewey_1876/schedules/class_300/index",
+      "type": "section",
+      "title": "Class Sociology (300–399)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_300/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Sociology (300–399) (98 assigned headings and 2 blank reserved slots), vision-verified from folio 0024 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Sociology (300–399)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_300/notes": {
+      "id": "dewey_1876/schedules/class_300/notes",
+      "docname": "dewey_1876/schedules/class_300/notes",
+      "type": "section",
+      "title": "Class Sociology (300–399) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_300/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0024.png (p. 16): Clean printing of 300 Sociology (307–308 blank); note 335 Communism and 389 Weights and measures.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Sociology (300–399) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_300/summary": {
+      "id": "dewey_1876/schedules/class_300/summary",
+      "docname": "dewey_1876/schedules/class_300/summary",
+      "type": "section",
+      "title": "Class Sociology (300–399) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_300/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Sociology (300–399) (98 assigned headings and 2 blank reserved slots), vision-verified from folio 0024 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Sociology (300–399) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_400/index": {
+      "id": "dewey_1876/schedules/class_400/index",
+      "docname": "dewey_1876/schedules/class_400/index",
+      "type": "section",
+      "title": "Class Philology (400–499)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_400/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Philology (400–499) (99 assigned headings and 1 blank reserved slots), vision-verified from folio 0025 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Philology (400–499)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_400/notes": {
+      "id": "dewey_1876/schedules/class_400/notes",
+      "docname": "dewey_1876/schedules/class_400/notes",
+      "type": "section",
+      "title": "Class Philology (400–499) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_400/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0025.png (p. 17): Clean printing of 400 Philology (later renamed Language); note signature mark 3 at foot and 429 Saxon.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Philology (400–499) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_400/summary": {
+      "id": "dewey_1876/schedules/class_400/summary",
+      "docname": "dewey_1876/schedules/class_400/summary",
+      "type": "section",
+      "title": "Class Philology (400–499) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_400/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Philology (400–499) (99 assigned headings and 1 blank reserved slots), vision-verified from folio 0025 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Philology (400–499) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_500/index": {
+      "id": "dewey_1876/schedules/class_500/index",
+      "docname": "dewey_1876/schedules/class_500/index",
+      "type": "section",
+      "title": "Class Natural Science (500–599)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_500/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Natural Science (500–599) (100 assigned headings and 0 blank reserved slots), vision-verified from folio 0026 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Natural Science (500–599)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_500/notes": {
+      "id": "dewey_1876/schedules/class_500/notes",
+      "docname": "dewey_1876/schedules/class_500/notes",
+      "type": "section",
+      "title": "Class Natural Science (500–599) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_500/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0026.png (p. 18): 500 Natural Science with pencil notes Physiological Chemistry at foot and + Descriptive at 522. Note 513 Geometry, 518 Quaternions, and 548 Crystallography.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Natural Science (500–599) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_500/summary": {
+      "id": "dewey_1876/schedules/class_500/summary",
+      "docname": "dewey_1876/schedules/class_500/summary",
+      "type": "section",
+      "title": "Class Natural Science (500–599) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_500/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Natural Science (500–599) (100 assigned headings and 0 blank reserved slots), vision-verified from folio 0026 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Natural Science (500–599) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_600/index": {
+      "id": "dewey_1876/schedules/class_600/index",
+      "docname": "dewey_1876/schedules/class_600/index",
+      "type": "section",
+      "title": "Class Useful Arts (600–699)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_600/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Useful Arts (600–699) (99 assigned headings and 1 blank reserved slots), vision-verified from folio 0027 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Useful Arts (600–699)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_600/notes": {
+      "id": "dewey_1876/schedules/class_600/notes",
+      "docname": "dewey_1876/schedules/class_600/notes",
+      "type": "section",
+      "title": "Class Useful Arts (600–699) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_600/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0027.png (p. 19): 600 Useful Arts bearing circular LIBRARY OF THE UNIVERSITY OF CALIFORNIA stamp at top right; 688 blank.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Useful Arts (600–699) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_600/summary": {
+      "id": "dewey_1876/schedules/class_600/summary",
+      "docname": "dewey_1876/schedules/class_600/summary",
+      "type": "section",
+      "title": "Class Useful Arts (600–699) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_600/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Useful Arts (600–699) (99 assigned headings and 1 blank reserved slots), vision-verified from folio 0027 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Useful Arts (600–699) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_700/index": {
+      "id": "dewey_1876/schedules/class_700/index",
+      "docname": "dewey_1876/schedules/class_700/index",
+      "type": "section",
+      "title": "Class Fine Arts (700–799)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_700/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Fine Arts (700–799) (100 assigned headings and 0 blank reserved slots), vision-verified from folio 0028 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Fine Arts (700–799)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_700/notes": {
+      "id": "dewey_1876/schedules/class_700/notes",
+      "docname": "dewey_1876/schedules/class_700/notes",
+      "type": "section",
+      "title": "Class Fine Arts (700–799) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_700/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0028.png (p. 20): 700 Fine Arts uniting 720 Architecture, 742 Perspective, 744 Mathematical drawing, 772 Ambrotype and Daguerreotype, and 780 Music.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Fine Arts (700–799) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_700/summary": {
+      "id": "dewey_1876/schedules/class_700/summary",
+      "docname": "dewey_1876/schedules/class_700/summary",
+      "type": "section",
+      "title": "Class Fine Arts (700–799) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_700/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Fine Arts (700–799) (100 assigned headings and 0 blank reserved slots), vision-verified from folio 0028 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Fine Arts (700–799) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_800/index": {
+      "id": "dewey_1876/schedules/class_800/index",
+      "docname": "dewey_1876/schedules/class_800/index",
+      "type": "section",
+      "title": "Class Literature (800–899)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_800/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Literature (800–899) (98 assigned headings and 2 blank reserved slots), vision-verified from folio 0029 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Literature (800–899)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_800/notes": {
+      "id": "dewey_1876/schedules/class_800/notes",
+      "docname": "dewey_1876/schedules/class_800/notes",
+      "type": "section",
+      "title": "Class Literature (800–899) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_800/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0029.png (p. 21): 800 Literature (807–808 blank); pencil note Biogr. beside 818 and circling of 816 Letters.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Literature (800–899) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_800/summary": {
+      "id": "dewey_1876/schedules/class_800/summary",
+      "docname": "dewey_1876/schedules/class_800/summary",
+      "type": "section",
+      "title": "Class Literature (800–899) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_800/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class Literature (800–899) (98 assigned headings and 2 blank reserved slots), vision-verified from folio 0029 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class Literature (800–899) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_900/index": {
+      "id": "dewey_1876/schedules/class_900/index",
+      "docname": "dewey_1876/schedules/class_900/index",
+      "type": "section",
+      "title": "Class History (900–999)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_900/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class History (900–999) (100 assigned headings and 0 blank reserved slots), vision-verified from folio 0030 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class History (900–999)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_900/notes": {
+      "id": "dewey_1876/schedules/class_900/notes",
+      "docname": "dewey_1876/schedules/class_900/notes",
+      "type": "section",
+      "title": "Class History (900–999) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_900/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0030.png (p. 22): 900 History with extensive Perkins/Schwartz pencil marginalia (910–919, 920–929, 931 Chinese, 974–977 Atlantic/Middle/Southern/Pacific, 986 U.S. Colombia).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class History (900–999) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/class_900/summary": {
+      "id": "dewey_1876/schedules/class_900/summary",
+      "docname": "dewey_1876/schedules/class_900/summary",
+      "type": "section",
+      "title": "Class History (900–999) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/class_900/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1876 Amherst schedule for Class History (900–999) (100 assigned headings and 0 blank reserved slots), vision-verified from folio 0030 and queryable via photon_platform.orders.models.dewey_1876.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Class History (900–999) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/classes_and_divisions/index": {
+      "id": "dewey_1876/schedules/classes_and_divisions/index",
+      "docname": "dewey_1876/schedules/classes_and_divisions/index",
+      "type": "section",
+      "title": "Main Classes & One Hundred Divisions",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/classes_and_divisions/",
+      "kicker": "PHOTON • orders",
+      "description": "Dewey’s synoptic tables of the 10 Main Classes (p. 11) and 100 Two-Digit Divisions (p. 12) introducing the decimal trunk.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0019.g1.png",
+      "image_alt": "Main Classes & One Hundred Divisions",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/classes_and_divisions/notes": {
+      "id": "dewey_1876/schedules/classes_and_divisions/notes",
+      "docname": "dewey_1876/schedules/classes_and_divisions/notes",
+      "type": "section",
+      "title": "Main Classes & One Hundred Divisions — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/classes_and_divisions/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spans folios 0019–0020 (pp. 11–12), rendered with inverted dark-plate scans.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0019.g1.png",
+      "image_alt": "Dewey 1876 Nine Main Classes Table (p. 11, f. 0019)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/classes_and_divisions/summary": {
+      "id": "dewey_1876/schedules/classes_and_divisions/summary",
+      "docname": "dewey_1876/schedules/classes_and_divisions/summary",
+      "type": "section",
+      "title": "Main Classes & One Hundred Divisions — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/classes_and_divisions/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Dewey’s synoptic tables of the 10 Main Classes (p. 11) and 100 Two-Digit Divisions (p. 12) introducing the decimal trunk.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0019.g1.png",
+      "image_alt": "Dewey 1876 Nine Main Classes Table (p. 11, f. 0019)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/index": {
+      "id": "dewey_1876/schedules/index",
+      "docname": "dewey_1876/schedules/index",
+      "type": "section",
+      "title": "The One Thousand Decimal Sections (000–999)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/",
+      "kicker": "PHOTON • orders",
+      "description": "Complete vision-verified transcription of the 10 Main Classes, 100 Divisions, and all 1,000 three-digit sections (927 assigned + 73 blank reserved slots) from folios 0019–0030.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0019.g1.png",
+      "image_alt": "Dewey 1876 Nine Main Classes Table (p. 11, f. 0019)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/schedules/summary": {
+      "id": "dewey_1876/schedules/summary",
+      "docname": "dewey_1876/schedules/summary",
+      "type": "section",
+      "title": "The One Thousand Decimal Sections (000–999) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/schedules/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Complete 1,000-slot decimal architecture (10 classes, 100 divisions, 1,000 sections) faithfully transcribed from folios 0019–0030 and synchronized with classes_1876.json.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "The One Thousand Decimal Sections (000–999) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/explanations/index": {
+      "id": "dewey_1876/subject_index/explanations/index",
+      "docname": "dewey_1876/subject_index/explanations/index",
+      "type": "section",
+      "title": "Explanations & Cataloguing Rules",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/explanations/",
+      "kicker": "PHOTON • orders",
+      "description": "Dewey’s two-page cataloguing rules (pp. 41–42) governing verbatim title transcription, metric decimeter book sizes, author headings, and uniform Arabic numerals.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Explanations & Cataloguing Rules",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/explanations/notes": {
+      "id": "dewey_1876/subject_index/explanations/notes",
+      "docname": "dewey_1876/subject_index/explanations/notes",
+      "type": "section",
+      "title": "Explanations & Cataloguing Rules — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/explanations/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spans folios 0049–0050 (pp. 41–42).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Explanations & Cataloguing Rules — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/explanations/summary": {
+      "id": "dewey_1876/subject_index/explanations/summary",
+      "docname": "dewey_1876/subject_index/explanations/summary",
+      "type": "section",
+      "title": "Explanations & Cataloguing Rules — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/explanations/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Dewey’s two-page cataloguing rules (pp. 41–42) governing verbatim title transcription, metric decimeter book sizes, author headings, and uniform Arabic numerals.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Explanations & Cataloguing Rules — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/index": {
+      "id": "dewey_1876/subject_index/index",
+      "docname": "dewey_1876/subject_index/index",
+      "type": "section",
+      "title": "Relative Subject Index & Cataloguing Explanations",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/",
+      "kicker": "PHOTON • orders",
+      "description": "Dewey’s alphabetical Relative Subject Index (pp. 23–40, A–Z) resolving subjects directly to three-digit class numbers, followed by the two-page cataloguing rules and metric decimeter book-height scale (pp. 41–42).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Relative Subject Index & Cataloguing Explanations",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/index_a_l/index": {
+      "id": "dewey_1876/subject_index/index_a_l/index",
+      "docname": "dewey_1876/subject_index/index_a_l/index",
+      "type": "section",
+      "title": "Relative Subject Index (A–L)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/index_a_l/",
+      "kicker": "PHOTON • orders",
+      "description": "First half of Dewey’s 1876 alphabetical Relative Subject Index (pp. 23–31, Aborigines through Lexicons), routing diverse topical aspects straight to three-digit decimal classes.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Relative Subject Index (A–L)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/index_a_l/notes": {
+      "id": "dewey_1876/subject_index/index_a_l/notes",
+      "docname": "dewey_1876/subject_index/index_a_l/notes",
+      "type": "section",
+      "title": "Relative Subject Index (A–L) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/index_a_l/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spans folios 0031–0039 (pp. 23–31).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Relative Subject Index (A–L) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/index_a_l/summary": {
+      "id": "dewey_1876/subject_index/index_a_l/summary",
+      "docname": "dewey_1876/subject_index/index_a_l/summary",
+      "type": "section",
+      "title": "Relative Subject Index (A–L) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/index_a_l/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "First half of Dewey’s 1876 alphabetical Relative Subject Index (pp. 23–31, Aborigines through Lexicons), routing diverse topical aspects straight to three-digit decimal classes.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Relative Subject Index (A–L) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/index_m_z/index": {
+      "id": "dewey_1876/subject_index/index_m_z/index",
+      "docname": "dewey_1876/subject_index/index_m_z/index",
+      "type": "section",
+      "title": "Relative Subject Index (M–Z)",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/index_m_z/",
+      "kicker": "PHOTON • orders",
+      "description": "Second half of Dewey’s 1876 Relative Subject Index (pp. 32–40, Libraries through Zoroaster).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Relative Subject Index (M–Z)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/index_m_z/notes": {
+      "id": "dewey_1876/subject_index/index_m_z/notes",
+      "docname": "dewey_1876/subject_index/index_m_z/notes",
+      "type": "section",
+      "title": "Relative Subject Index (M–Z) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/index_m_z/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spans folios 0040–0048 (pp. 32–40).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Relative Subject Index (M–Z) — Critical Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/index_m_z/summary": {
+      "id": "dewey_1876/subject_index/index_m_z/summary",
+      "docname": "dewey_1876/subject_index/index_m_z/summary",
+      "type": "section",
+      "title": "Relative Subject Index (M–Z) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/index_m_z/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Second half of Dewey’s 1876 Relative Subject Index (pp. 32–40, Libraries through Zoroaster).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Relative Subject Index (M–Z) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/subject_index/summary": {
+      "id": "dewey_1876/subject_index/summary",
+      "docname": "dewey_1876/subject_index/summary",
+      "type": "section",
+      "title": "Relative Subject Index & Cataloguing Explanations — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/subject_index/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Covers the 18-page alphabetical Relative Subject Index (pp. 23–40, Aborigines to Zoroaster) and the two-page Explanations prescribing exact title-page transcription and metric decimeter book-height codes.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Relative Subject Index & Cataloguing Explanations — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dewey_1876/summary": {
+      "id": "dewey_1876/summary",
+      "docname": "dewey_1876/summary",
+      "type": "section",
+      "title": "A Classification and Subject Index (Amherst, 1876) — Summary",
+      "url": "https://photon-platform.github.io/orders/dewey_1876/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Melvil Dewey’s 42-page 1876 Amherst first edition replaced fixed physical shelf locations with relative decimal classification across 1,000 three-digit sections (927 assigned + 73 blank reserved slots), paired with an alphabetical…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "A Classification and Subject Index (Amherst, 1876) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
     "glossary": {
       "id": "glossary",
       "docname": "glossary",
@@ -106,6 +1246,883 @@
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
       "image": "https://photon-platform.github.io/orders/_static/images/information_orders_morphologies.svg",
       "image_alt": "Three Structural Morphologies of Information and Library Orders"
+    },
+    "linnaeus_1735/01_regnum_lapideum/index": {
+      "id": "linnaeus_1735/01_regnum_lapideum/index",
+      "docname": "linnaeus_1735/01_regnum_lapideum/index",
+      "type": "section",
+      "title": "I. Regnum Lapideum (The Mineral Kingdom)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/",
+      "kicker": "PHOTON • orders",
+      "description": "Double-page broadsheet classifying Rocks (Petrae), Ores & Salts (Minerae, with geometric crystal polyhedra), and Fossils/Aggregates (Fossilia), followed by 14 mineralogical observations.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0004.g1.png",
+      "image_alt": "Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia) (Linnaeus, Leiden, 1735 — f. 2r (Left))",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/index": {
+      "id": "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/index",
+      "docname": "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/index",
+      "type": "section",
+      "title": "Observationes in Regnum Lapideum (14 Aphorisms)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/observationes_lapideum/",
+      "kicker": "PHOTON • orders",
+      "description": "Fourteen mineralogical aphorisms separating inorganic accretion from biological generation and tracing soil Humus to organic decay.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0006.g1.png",
+      "image_alt": "Observationes in Regnum Lapideum (14 Aphorisms)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/la": {
+      "id": "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/la",
+      "docname": "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/la",
+      "type": "section",
+      "title": "Observationes in Regnum Lapideum",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/observationes_lapideum/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "1–4. Primogenitas Terras Glaream & Argillam nominamus; generatio Lapidum fit per appositionem externam (nulla ex ovo, nulla humorum circulatio).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0006.g1.png",
+      "image_alt": "Observationes in Regnum Lapideum (14 Aphorisms) (Linnaeus, Leiden, 1735 — f. 3r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/notes": {
+      "id": "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/notes",
+      "docname": "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/notes",
+      "type": "section",
+      "title": "Observationes in Regnum Lapideum (14 Aphorisms) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/observationes_lapideum/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0006 (f. 3r). Note Linnaeus’s anticipation of organic soil formation in Aphorism 9.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0006.g1.png",
+      "image_alt": "Observationes in Regnum Lapideum (14 Aphorisms) (Linnaeus, Leiden, 1735 — f. 3r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/summary": {
+      "id": "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/summary",
+      "docname": "linnaeus_1735/01_regnum_lapideum/observationes_lapideum/summary",
+      "type": "section",
+      "title": "Observationes in Regnum Lapideum (14 Aphorisms) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/observationes_lapideum/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Fourteen mineralogical aphorisms separating inorganic accretion from biological generation and tracing soil Humus to organic decay.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0006.g1.png",
+      "image_alt": "Observationes in Regnum Lapideum (14 Aphorisms) (Linnaeus, Leiden, 1735 — f. 3r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/summary": {
+      "id": "linnaeus_1735/01_regnum_lapideum/summary",
+      "docname": "linnaeus_1735/01_regnum_lapideum/summary",
+      "type": "section",
+      "title": "I. Regnum Lapideum (The Mineral Kingdom) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Divides inanimate earth into three classes — Petrae (simple rocks), Minerae (salts, sulfurs, and metals annotated with regular crystal polyhedra and planetary symbols), and Fossilia (earths, concretions, and petrifactions).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "I. Regnum Lapideum (The Mineral Kingdom) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/table_lapideum/index": {
+      "id": "linnaeus_1735/01_regnum_lapideum/table_lapideum/index",
+      "docname": "linnaeus_1735/01_regnum_lapideum/table_lapideum/index",
+      "type": "section",
+      "title": "Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/table_lapideum/",
+      "kicker": "PHOTON • orders",
+      "description": "Double-page Regnum Lapideum broadsheet organizing Rocks, Ores/Salts (by regular crystal polyhedra), and Fossils alongside Latin and Swedish mineral names.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0004.g1.png",
+      "image_alt": "Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/table_lapideum/la": {
+      "id": "linnaeus_1735/01_regnum_lapideum/table_lapideum/la",
+      "docname": "linnaeus_1735/01_regnum_lapideum/table_lapideum/la",
+      "type": "section",
+      "title": "Caroli Linnaei Regnum Lapideum",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/table_lapideum/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "Classis I. PETRÆ (Lapides simplices, metallurgis Bergarter): 1. Apyri (Asbestus, Amiantus, Ollaris, Talcum, Mica) 2. Calcarii (Schistus, Spatum, Marmor) 3. Vitrescentes (Cos, Silex, Quartzum)",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0004.g1.png",
+      "image_alt": "Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia) (Linnaeus, Leiden, 1735 — f. 2r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/table_lapideum/notes": {
+      "id": "linnaeus_1735/01_regnum_lapideum/table_lapideum/notes",
+      "docname": "linnaeus_1735/01_regnum_lapideum/table_lapideum/notes",
+      "type": "section",
+      "title": "Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/table_lapideum/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spanning folios 0004–0005. Bridges mineralogical taxonomy directly to geometor/orders crystal polyhedra.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0004.g1.png",
+      "image_alt": "Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia) (Linnaeus, Leiden, 1735 — f. 2r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/01_regnum_lapideum/table_lapideum/summary": {
+      "id": "linnaeus_1735/01_regnum_lapideum/table_lapideum/summary",
+      "docname": "linnaeus_1735/01_regnum_lapideum/table_lapideum/summary",
+      "type": "section",
+      "title": "Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/01_regnum_lapideum/table_lapideum/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Double-page Regnum Lapideum broadsheet organizing Rocks, Ores/Salts (by regular crystal polyhedra), and Fossils alongside Latin and Swedish mineral names.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0004.g1.png",
+      "image_alt": "Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia) (Linnaeus, Leiden, 1735 — f. 2r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/index": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/index",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/index",
+      "type": "section",
+      "title": "Clavis Systematis Sexualis (Key to the 24 Plant Classes)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/",
+      "kicker": "PHOTON • orders",
+      "description": "Iconic 1735 dichotomous key (’Sic planta propagat!’) sorting all flowering and cryptogamic plants into 24 classes via countable floral geometry — directly bridging phi-WORKS/propagate.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g11.png",
+      "image_alt": "Clavis Systematis Sexualis (Key to the 24 Plant Classes)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/la": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/la",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/la",
+      "type": "section",
+      "title": "Clavis Systematis Sexualis",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "Flos est plantarum gaudium. — Sic planta propagat!",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g11.png",
+      "image_alt": "Clavis Systematis Sexualis (Key to the 24 Plant Classes) (Linnaeus, Leiden, 1735 — f. 3v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/notes": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/notes",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/notes",
+      "type": "section",
+      "title": "Clavis Systematis Sexualis (Key to the 24 Plant Classes) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0007 (f. 3v). One of the clearest visual decision trees in the history of information design.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g11.png",
+      "image_alt": "Clavis Systematis Sexualis (Key to the 24 Plant Classes) (Linnaeus, Leiden, 1735 — f. 3v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/summary": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/summary",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/summary",
+      "type": "section",
+      "title": "Clavis Systematis Sexualis (Key to the 24 Plant Classes) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/clavis_sexualis/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Iconic 1735 dichotomous key (’Sic planta propagat!’) sorting all flowering and cryptogamic plants into 24 classes via countable floral geometry — directly bridging phi-WORKS/propagate.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g11.png",
+      "image_alt": "Clavis Systematis Sexualis (Key to the 24 Plant Classes) (Linnaeus, Leiden, 1735 — f. 3v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/index": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/index",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/index",
+      "type": "section",
+      "title": "II. Regnum Vegetabile (The Plant Kingdom & Sexual System)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/",
+      "kicker": "PHOTON • orders",
+      "description": "The iconic dichotomous Clavis Systematis Sexualis (‘Sic planta propagat!’), the 24-class Botanical Broadsheet (Monandria A through Cryptogamia Z), and 20 botanical observations.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g11.png",
+      "image_alt": "Clavis Systematis Sexualis (Key to the 24 Plant Classes) (Linnaeus, Leiden, 1735 — f. 3v)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/index": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/index",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/index",
+      "type": "section",
+      "title": "Observationes in Regnum Vegetabile (20 Aphorisms)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/",
+      "kicker": "PHOTON • orders",
+      "description": "Twenty botanical aphorisms articulating the distinction between an artificial indexical key (the Sexual System) and an ultimate Natural System of plant affinities.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0010.g1.png",
+      "image_alt": "Observationes in Regnum Vegetabile (20 Aphorisms)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/la": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/la",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/la",
+      "type": "section",
+      "title": "Observationes in Regnum Vegetabile",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "1–7. Fundamentum Botanices consistit in Divisione & Denominatione Systematica a Fructificatione (Flos: Calyx, Corolla, Stamina, Pistilla; Fructus: Pericarpium, Semina, Receptaculum).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0010.g1.png",
+      "image_alt": "Observationes in Regnum Vegetabile (20 Aphorisms) (Linnaeus, Leiden, 1735 — f. 5r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/notes": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/notes",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/notes",
+      "type": "section",
+      "title": "Observationes in Regnum Vegetabile (20 Aphorisms) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0010 (f. 5r). Aphorism 12 foreshadows Jussieu’s natural families and modern phylogenetic botany.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0010.g1.png",
+      "image_alt": "Observationes in Regnum Vegetabile (20 Aphorisms) (Linnaeus, Leiden, 1735 — f. 5r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/summary": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/summary",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/summary",
+      "type": "section",
+      "title": "Observationes in Regnum Vegetabile (20 Aphorisms) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/observationes_vegetabile/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Twenty botanical aphorisms articulating the distinction between an artificial indexical key (the Sexual System) and an ultimate Natural System of plant affinities.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0010.g1.png",
+      "image_alt": "Observationes in Regnum Vegetabile (20 Aphorisms) (Linnaeus, Leiden, 1735 — f. 5r)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/summary": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/summary",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/summary",
+      "type": "section",
+      "title": "II. Regnum Vegetabile (The Plant Kingdom & Sexual System) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Presents the famous dichotomous bracketed Clavis Systematis Sexualis (’Sic planta propagat!’), the 24-class botanical broadsheet from Monandria to Cryptogamia, and 20 botanical observations acknowledging the artificial utility of…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "II. Regnum Vegetabile (The Plant Kingdom & Sexual System) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/index": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/index",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/index",
+      "type": "section",
+      "title": "Regnum Vegetabile — Broadsheet Table (Classes A–Z)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/table_vegetabile/",
+      "kicker": "PHOTON • orders",
+      "description": "Double-page botanical broadsheet implementing the 24-class Sexual System across Classes A–Z with pistil-based orders and citations to predecessor botanists.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0008.g1.png",
+      "image_alt": "Regnum Vegetabile — Broadsheet Table (Classes A–Z)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/la": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/la",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/la",
+      "type": "section",
+      "title": "Caroli Linnaei Regnum Vegetabile",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/table_vegetabile/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "Classes A–M secundum numerum staminum (I–XIII): A. MONANDRIA (1) · B. DIANDRIA (2) · C. TRIANDRIA (3) · D. TETRANDRIA (4) · E. PENTANDRIA (5) · F. HEXANDRIA (6) · G. HEPTANDRIA (7) · H. OCTANDRIA (8) · I. ENNEANDRIA (9) · K. DECANDRIA…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0008.g1.png",
+      "image_alt": "Regnum Vegetabile — Broadsheet Table (Classes A–Z) (Linnaeus, Leiden, 1735 — f. 4r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/notes": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/notes",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/notes",
+      "type": "section",
+      "title": "Regnum Vegetabile — Broadsheet Table (Classes A–Z) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/table_vegetabile/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spanning folios 0008–0009. Directly paired with the botanical lineage model in photon_platform.orders.models.nature.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0008.g1.png",
+      "image_alt": "Regnum Vegetabile — Broadsheet Table (Classes A–Z) (Linnaeus, Leiden, 1735 — f. 4r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/summary": {
+      "id": "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/summary",
+      "docname": "linnaeus_1735/02_regnum_vegetabile/table_vegetabile/summary",
+      "type": "section",
+      "title": "Regnum Vegetabile — Broadsheet Table (Classes A–Z) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/02_regnum_vegetabile/table_vegetabile/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Double-page botanical broadsheet implementing the 24-class Sexual System across Classes A–Z with pistil-based orders and citations to predecessor botanists.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0008.g1.png",
+      "image_alt": "Regnum Vegetabile — Broadsheet Table (Classes A–Z) (Linnaeus, Leiden, 1735 — f. 4r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/index": {
+      "id": "linnaeus_1735/03_regnum_animale/index",
+      "docname": "linnaeus_1735/03_regnum_animale/index",
+      "type": "section",
+      "title": "III. Regnum Animale (The Animal Kingdom & Paradoxa)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/",
+      "kicker": "PHOTON • orders",
+      "description": "Ten zoological observations and the double-page six-class Animal Broadsheet (Quadrupedia opening with ‘Homo — Nosce te ipsum’, Aves, Amphibia, Pisces, Insecta, Vermes) plus the celebrated Paradoxa debunking mythical monsters.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0011.g1.png",
+      "image_alt": "Observationes in Regnum Animale (10 Aphorisms) (Linnaeus, Leiden, 1735 — f. 5v)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/observationes_animale/index": {
+      "id": "linnaeus_1735/03_regnum_animale/observationes_animale/index",
+      "docname": "linnaeus_1735/03_regnum_animale/observationes_animale/index",
+      "type": "section",
+      "title": "Observationes in Regnum Animale (10 Aphorisms)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/observationes_animale/",
+      "kicker": "PHOTON • orders",
+      "description": "Ten zoological observations establishing diagnostic character keys for mammals, birds, and insects while honoring Peter Artedi’s ichthyological system.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0011.g1.png",
+      "image_alt": "Observationes in Regnum Animale (10 Aphorisms)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/observationes_animale/la": {
+      "id": "linnaeus_1735/03_regnum_animale/observationes_animale/la",
+      "docname": "linnaeus_1735/03_regnum_animale/observationes_animale/la",
+      "type": "section",
+      "title": "Observationes in Regnum Animale",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/observationes_animale/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "1–4. Zoologia nobilissima pars Historiae Naturalis; in Tetrapodologia ordines a Dentibus, in Ornithologia a figura Rostri, in Entomologia ab Antennis & Alis desumpti. In Ichthyologia methodum communicavit summus nostri temporis…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0011.g1.png",
+      "image_alt": "Observationes in Regnum Animale (10 Aphorisms) (Linnaeus, Leiden, 1735 — f. 5v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/observationes_animale/notes": {
+      "id": "linnaeus_1735/03_regnum_animale/observationes_animale/notes",
+      "docname": "linnaeus_1735/03_regnum_animale/observationes_animale/notes",
+      "type": "section",
+      "title": "Observationes in Regnum Animale (10 Aphorisms) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/observationes_animale/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Folio 0011 (f. 5v). Preserves Linnaeus’s live tribute to Peter Artedi (1705–1735).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0011.g1.png",
+      "image_alt": "Observationes in Regnum Animale (10 Aphorisms) (Linnaeus, Leiden, 1735 — f. 5v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/observationes_animale/summary": {
+      "id": "linnaeus_1735/03_regnum_animale/observationes_animale/summary",
+      "docname": "linnaeus_1735/03_regnum_animale/observationes_animale/summary",
+      "type": "section",
+      "title": "Observationes in Regnum Animale (10 Aphorisms) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/observationes_animale/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Ten zoological observations establishing diagnostic character keys for mammals, birds, and insects while honoring Peter Artedi’s ichthyological system.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0011.g1.png",
+      "image_alt": "Observationes in Regnum Animale (10 Aphorisms) (Linnaeus, Leiden, 1735 — f. 5v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/summary": {
+      "id": "linnaeus_1735/03_regnum_animale/summary",
+      "docname": "linnaeus_1735/03_regnum_animale/summary",
+      "type": "section",
+      "title": "III. Regnum Animale (The Animal Kingdom & Paradoxa) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Divides animals into six classes (Quadrupedia, Aves, Amphibia, Pisces via Peter Artedi, Insecta, Vermes), placing Homo under Anthropomorpha with the sole diagnostic maxim Nosce te ipsum, and relegating the Hydra, Unicorn, Phoenix, and…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "III. Regnum Animale (The Animal Kingdom & Paradoxa) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/table_animale/index": {
+      "id": "linnaeus_1735/03_regnum_animale/table_animale/index",
+      "docname": "linnaeus_1735/03_regnum_animale/table_animale/index",
+      "type": "section",
+      "title": "Regnum Animale — Broadsheet Table & Paradoxa",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/table_animale/",
+      "kicker": "PHOTON • orders",
+      "description": "Double-page Regnum Animale broadsheet introducing six animal classes, placing Homo within Anthropomorpha (’Nosce te ipsum’), and scientifically debunking mythical creatures in Paradoxa.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0012.g1.png",
+      "image_alt": "Regnum Animale — Broadsheet Table & Paradoxa",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/table_animale/la": {
+      "id": "linnaeus_1735/03_regnum_animale/table_animale/la",
+      "docname": "linnaeus_1735/03_regnum_animale/table_animale/la",
+      "type": "section",
+      "title": "Caroli Linnaei Regnum Animale",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/table_animale/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "I. QUADRUPEDIA (Corpus hirsutum, Pedes quatuor, Feminae viviparae, lactiferae): Anthropomorpha (Homo — Nosce te ipsum, Simia, Bradypus), Ferae, Glires, Jumenta, Pecora.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0012.g1.png",
+      "image_alt": "Regnum Animale — Broadsheet Table & Paradoxa (Linnaeus, Leiden, 1735 — f. 6r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/table_animale/notes": {
+      "id": "linnaeus_1735/03_regnum_animale/table_animale/notes",
+      "docname": "linnaeus_1735/03_regnum_animale/table_animale/notes",
+      "type": "section",
+      "title": "Regnum Animale — Broadsheet Table & Paradoxa — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/table_animale/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Spanning folios 0012–0013. Modeled alongside Woese’s Three Domains in photon_platform.orders.models.nature.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0012.g1.png",
+      "image_alt": "Regnum Animale — Broadsheet Table & Paradoxa (Linnaeus, Leiden, 1735 — f. 6r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/03_regnum_animale/table_animale/summary": {
+      "id": "linnaeus_1735/03_regnum_animale/table_animale/summary",
+      "docname": "linnaeus_1735/03_regnum_animale/table_animale/summary",
+      "type": "section",
+      "title": "Regnum Animale — Broadsheet Table & Paradoxa — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/03_regnum_animale/table_animale/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Double-page Regnum Animale broadsheet introducing six animal classes, placing Homo within Anthropomorpha (’Nosce te ipsum’), and scientifically debunking mythical creatures in Paradoxa.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0012.g1.png",
+      "image_alt": "Regnum Animale — Broadsheet Table & Paradoxa (Linnaeus, Leiden, 1735 — f. 6r (Left))",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/index": {
+      "id": "linnaeus_1735/front_matter/index",
+      "docname": "linnaeus_1735/front_matter/index",
+      "type": "section",
+      "title": "Title Page & General Observations on the Three Kingdoms",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/",
+      "kicker": "PHOTON • orders",
+      "description": "The 1735 Leiden title page with Psalm CIV.24 epigraph and Linnaeus’s 20 foundational aphorisms defining Division, Denomination, and the boundaries of Stones, Plants, and Animals.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image_alt": "Title Page — Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 — Title Page)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/observationes/index": {
+      "id": "linnaeus_1735/front_matter/observationes/index",
+      "docname": "linnaeus_1735/front_matter/observationes/index",
+      "type": "section",
+      "title": "Observationes in Regna III. Naturae (20 Aphorisms)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/observationes/",
+      "kicker": "PHOTON • orders",
+      "description": "Twenty foundational Latin aphorisms defining Divisio & Denominatio as the twin pillars of natural order and drawing the iconic boundary among Minerals, Plants, and Animals.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0003.g11.png",
+      "image_alt": "Observationes in Regna III. Naturae (20 Aphorisms)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/observationes/la": {
+      "id": "linnaeus_1735/front_matter/observationes/la",
+      "docname": "linnaeus_1735/front_matter/observationes/la",
+      "type": "section",
+      "title": "Observationes in Regna III. Naturae",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/observationes/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "1–5. Viventia singula ex ovo propagari; ex generatione multiplicantur individua; notitia per sensus externos (Tactus, Gustus, Odoratus, Auditus, Visus) acquiritur.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0003.g11.png",
+      "image_alt": "Observationes in Regna III. Naturae (20 Aphorisms) (Linnaeus, Leiden, 1735 — f. 1v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/observationes/notes": {
+      "id": "linnaeus_1735/front_matter/observationes/notes",
+      "docname": "linnaeus_1735/front_matter/observationes/notes",
+      "type": "section",
+      "title": "Observationes in Regna III. Naturae (20 Aphorisms) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/observationes/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Signed Leiden, 23 July 1735 — the explicit methodological manifesto of ranked natural classification.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0003.g11.png",
+      "image_alt": "Observationes in Regna III. Naturae (20 Aphorisms) (Linnaeus, Leiden, 1735 — f. 1v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/observationes/summary": {
+      "id": "linnaeus_1735/front_matter/observationes/summary",
+      "docname": "linnaeus_1735/front_matter/observationes/summary",
+      "type": "section",
+      "title": "Observationes in Regna III. Naturae (20 Aphorisms) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/observationes/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Twenty foundational Latin aphorisms defining Divisio & Denominatio as the twin pillars of natural order and drawing the iconic boundary among Minerals, Plants, and Animals.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0003.g11.png",
+      "image_alt": "Observationes in Regna III. Naturae (20 Aphorisms) (Linnaeus, Leiden, 1735 — f. 1v)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/summary": {
+      "id": "linnaeus_1735/front_matter/summary",
+      "docname": "linnaeus_1735/front_matter/summary",
+      "type": "section",
+      "title": "Title Page & General Observations on the Three Kingdoms — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Opens with the Leiden title page (Psalm CIV.24 epigraph) and twenty methodological aphorisms establishing Divisio & Denominatio as the foundation of natural science.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Title Page & General Observations on the Three Kingdoms — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/title_page/index": {
+      "id": "linnaeus_1735/front_matter/title_page/index",
+      "docname": "linnaeus_1735/front_matter/title_page/index",
+      "type": "section",
+      "title": "Title Page — Systema Naturae (Leiden, 1735)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/title_page/",
+      "kicker": "PHOTON • orders",
+      "description": "Title page of the 1735 Leiden editio princeps announcing the five-level taxonomic architecture (Regnum, Classis, Ordo, Genus, Species) across all three realms of Nature.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image_alt": "Title Page — Systema Naturae (Leiden, 1735)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/title_page/la": {
+      "id": "linnaeus_1735/front_matter/title_page/la",
+      "docname": "linnaeus_1735/front_matter/title_page/la",
+      "type": "section",
+      "title": "Caroli Linnaei Systema Naturae (MDCCXXXV)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/title_page/la.html",
+      "kicker": "PHOTON • orders",
+      "description": "CAROLI LINNÆI, SVECI, DOCTORIS MEDICINÆ, SYSTEMA NATURÆ, SIVE REGNA TRIA NATURÆ SYSTEMATICE PROPOSITA PER CLASSES, ORDINES, GENERA, & SPECIES.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image_alt": "Title Page — Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 — Title Page)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/title_page/notes": {
+      "id": "linnaeus_1735/front_matter/title_page/notes",
+      "docname": "linnaeus_1735/front_matter/title_page/notes",
+      "type": "section",
+      "title": "Title Page — Systema Naturae (Leiden, 1735) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/title_page/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Missouri Botanical Garden copy (mobot31753002972252), bearing library stamp and Soulsby No. 39 bibliographic annotation.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image_alt": "Title Page — Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 — Title Page)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/front_matter/title_page/summary": {
+      "id": "linnaeus_1735/front_matter/title_page/summary",
+      "docname": "linnaeus_1735/front_matter/title_page/summary",
+      "type": "section",
+      "title": "Title Page — Systema Naturae (Leiden, 1735) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/front_matter/title_page/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Title page of the 1735 Leiden editio princeps announcing the five-level taxonomic architecture (Regnum, Classis, Ordo, Genus, Species) across all three realms of Nature.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g1.png",
+      "image_alt": "Title Page — Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 — Title Page)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "linnaeus_1735/index": {
+      "id": "linnaeus_1735/index",
+      "docname": "linnaeus_1735/index",
+      "type": "book",
+      "title": "Systema Naturae — Editio Princeps (Leiden, 1735)",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/",
+      "subtitle": "Sive Regna Tria Naturae Systematice Proposita per Classes, Ordines, Genera, & Species",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Natural Taxonomy · 1735",
+      "description": "Carl Linnaeus’s landmark 1735 Leiden imperial-folio broadsheet codifying the ranked classification of Nature (Kingdom → Class → Order → Genus → Species) across the Mineral, Vegetable, and Animal realms.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0007.g11.png",
+      "image_alt": "Systema Naturae — Editio Princeps (Leiden, 1735)",
+      "media_style": "dark-plate",
+      "featured": 1,
+      "facets": {
+        "author": "Carl Linnaeus (Carolus Linnaeus)",
+        "year": "1735",
+        "year_sort": 1735,
+        "year_label": "Leiden, 1735",
+        "year_display": "Leiden, 1735",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "linnaeus_1735/summary": {
+      "id": "linnaeus_1735/summary",
+      "docname": "linnaeus_1735/summary",
+      "type": "section",
+      "title": "Systema Naturae — Editio Princeps (Leiden, 1735) — Summary",
+      "url": "https://photon-platform.github.io/orders/linnaeus_1735/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Carl Linnaeus’s 1735 Leiden editio princeps compressed the entire natural world into twelve imperial folio leaves governed by a strict five-rank hierarchy (Regnum → Classis → Ordo → Genus → Species). Its famous three-line boundary…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Systema Naturae — Editio Princeps (Leiden, 1735) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
     },
     "log/26.337-000000/index": {
       "id": "log/26.337-000000/index",
@@ -142,6 +2159,316 @@
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
       "image_alt": "Log"
     },
+    "mendeleev_1869/index": {
+      "id": "mendeleev_1869/index",
+      "docname": "mendeleev_1869/index",
+      "type": "book",
+      "title": "The Periodic Law of Chemical Elements (1869–1871)",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/",
+      "subtitle": "Опытъ системы элементовъ (1869) & Die periodische Gesetzmässigkeit (1871)",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Chemical Order · 1869–1871",
+      "description": "Dmitri Mendeleev’s original 1869 Russian periodic broadside and 1871 German eight-group Annalen table predicting ekaboron (Sc), eka-aluminium (Ga), and ekasilicon (Ge), paired with an exact 118-element Madelung/Janet quantum model.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "The Periodic Law of Chemical Elements (1869–1871)",
+      "media_style": "dark-plate",
+      "featured": 1,
+      "facets": {
+        "author": "Dmitri Ivanovich Mendeleev",
+        "year": "1869",
+        "year_sort": 1869,
+        "year_label": "St. Petersburg, 1869–1871",
+        "year_display": "St. Petersburg, 1869–1871",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "mendeleev_1869/summary": {
+      "id": "mendeleev_1869/summary",
+      "docname": "mendeleev_1869/summary",
+      "type": "section",
+      "title": "The Periodic Law of Chemical Elements (1869–1871) — Summary",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Dmitri Mendeleev’s 1869 broadsheet and 1871 Annalen der Chemie table transformed chemistry from a catalog of isolated substances into a predictive periodic law. By ordering elements by atomic weight and recurring oxide/hydride valences…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "The Periodic Law of Chemical Elements (1869–1871) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/index": {
+      "id": "mendeleev_1869/tables/index",
+      "docname": "mendeleev_1869/tables/index",
+      "type": "section",
+      "title": "Primary Archival Periodic Tables (1869 & 1871)",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/",
+      "kicker": "PHOTON • orders",
+      "description": "The 1869 Russian prototype broadsheet (vertical periods) and the 1871 German Annalen eight-group synthesis with hydride/oxide valence headers.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/summary": {
+      "id": "mendeleev_1869/tables/summary",
+      "docname": "mendeleev_1869/tables/summary",
+      "type": "section",
+      "title": "Primary Archival Periodic Tables (1869 & 1871) — Summary",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Primary archival witnesses of Mendeleev’s 1869 St. Petersburg broadsheet (periods arranged vertically across six columns) and the 1871 Annalen der Chemie Tabelle II (eight vertical valence groups Gruppe I–VIII across twelve horizontal…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "Primary Archival Periodic Tables (1869 & 1871) — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1869_russian/index": {
+      "id": "mendeleev_1869/tables/table_1869_russian/index",
+      "docname": "mendeleev_1869/tables/table_1869_russian/index",
+      "type": "section",
+      "title": "1869 Broadsheet — An Attempt at a System of Elements",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1869_russian/",
+      "kicker": "PHOTON • orders",
+      "description": "Mendeleev’s first printed 1869 Russian broadside (Опытъ системы элементовъ) introducing periodic recurrence by atomic weight and marking explicit numerical vacancies ? = 45, ? = 68, ? = 70, and ? = 180.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "1869 Broadsheet — An Attempt at a System of Elements",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "Russian"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1869_russian/notes": {
+      "id": "mendeleev_1869/tables/table_1869_russian/notes",
+      "docname": "mendeleev_1869/tables/table_1869_russian/notes",
+      "type": "section",
+      "title": "1869 Broadsheet — An Attempt at a System of Elements — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1869_russian/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Archival plate 0001.png (pre-1918 Russian orthography with hard sign ъ and yat ѣ). Note the vertical-period orientation later transposed into horizontal series in 1871.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
+      "facets": {
+        "languages": [
+          "English",
+          "Russian"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1869_russian/ru": {
+      "id": "mendeleev_1869/tables/table_1869_russian/ru",
+      "docname": "mendeleev_1869/tables/table_1869_russian/ru",
+      "type": "section",
+      "title": "Опытъ системы элементовъ (1869)",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1869_russian/ru.html",
+      "kicker": "PHOTON • orders",
+      "description": "Составилъ Д. Менделѣевъ (17 Февраля 1869 г., Санкт-Петербургъ).",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
+      "facets": {
+        "languages": [
+          "English",
+          "Russian"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1869_russian/summary": {
+      "id": "mendeleev_1869/tables/table_1869_russian/summary",
+      "docname": "mendeleev_1869/tables/table_1869_russian/summary",
+      "type": "section",
+      "title": "1869 Broadsheet — An Attempt at a System of Elements — Summary",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1869_russian/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Mendeleev’s first printed 1869 Russian broadside (Опытъ системы элементовъ) introducing periodic recurrence by atomic weight and marking explicit numerical vacancies ? = 45, ? = 68, ? = 70, and ? = 180.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
+      "facets": {
+        "languages": [
+          "English",
+          "Russian"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1871_detail/de": {
+      "id": "mendeleev_1869/tables/table_1871_detail/de",
+      "docname": "mendeleev_1869/tables/table_1871_detail/de",
+      "type": "section",
+      "title": "Tabelle II — Gruppen I–VIII und Reihen 1–12",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1871_detail/de.html",
+      "kicker": "PHOTON • orders",
+      "description": "Hochkontrast-Ausschnitt der achtgruppigen periodischen Tafel (1871) mit den vier vorhergesagten Lücken:",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0003.g1.png",
+      "image_alt": "1871 Tabelle II — High-Contrast Valence & Vacancy Study (Mendeleev, Tabelle II Detail (1871))",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1871_detail/index": {
+      "id": "mendeleev_1869/tables/table_1871_detail/index",
+      "docname": "mendeleev_1869/tables/table_1871_detail/index",
+      "type": "section",
+      "title": "1871 Tabelle II — High-Contrast Valence & Vacancy Study",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1871_detail/",
+      "kicker": "PHOTON • orders",
+      "description": "High-contrast detail witness of 1871 Tabelle II isolating the eight valence headers, transition triads, and four predicted element vacancies verified programmatically in photon_platform.orders.models.periodic.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0003.g1.png",
+      "image_alt": "1871 Tabelle II — High-Contrast Valence & Vacancy Study",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1871_detail/notes": {
+      "id": "mendeleev_1869/tables/table_1871_detail/notes",
+      "docname": "mendeleev_1869/tables/table_1871_detail/notes",
+      "type": "section",
+      "title": "1871 Tabelle II — High-Contrast Valence & Vacancy Study — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1871_detail/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "High-resolution cropped printing 0003.png of 1871 Tabelle II for crisp dark-plate inspection of all subscripts and atomic-weight commas.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0003.g1.png",
+      "image_alt": "1871 Tabelle II — High-Contrast Valence & Vacancy Study (Mendeleev, Tabelle II Detail (1871))",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1871_detail/summary": {
+      "id": "mendeleev_1869/tables/table_1871_detail/summary",
+      "docname": "mendeleev_1869/tables/table_1871_detail/summary",
+      "type": "section",
+      "title": "1871 Tabelle II — High-Contrast Valence & Vacancy Study — Summary",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1871_detail/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "High-contrast detail witness of 1871 Tabelle II isolating the eight valence headers, transition triads, and four predicted element vacancies verified programmatically in photon_platform.orders.models.periodic.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0003.g1.png",
+      "image_alt": "1871 Tabelle II — High-Contrast Valence & Vacancy Study (Mendeleev, Tabelle II Detail (1871))",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1871_german/de": {
+      "id": "mendeleev_1869/tables/table_1871_german/de",
+      "docname": "mendeleev_1869/tables/table_1871_german/de",
+      "type": "section",
+      "title": "Tabelle II — Die periodische Gesetzmässigkeit (1871)",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1871_german/de.html",
+      "kicker": "PHOTON • orders",
+      "description": "Annalen der Chemie und Pharmacie, VIII. Supplementband (1872, datiert 1871), S. 151.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
+      "image_alt": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law) (Mendeleev, Tabelle II (1871))",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1871_german/index": {
+      "id": "mendeleev_1869/tables/table_1871_german/index",
+      "docname": "mendeleev_1869/tables/table_1871_german/index",
+      "type": "section",
+      "title": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law)",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1871_german/",
+      "kicker": "PHOTON • orders",
+      "description": "Full-page witness of Mendeleev’s 1871 German Annalen Tabelle II, establishing the eight-group valence matrix (R2O–RO4 / RH4–RH) and refined numerical forecasts for Sc, Ga, Ge, and Tc.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
+      "image_alt": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1871_german/notes": {
+      "id": "mendeleev_1869/tables/table_1871_german/notes",
+      "docname": "mendeleev_1869/tables/table_1871_german/notes",
+      "type": "section",
+      "title": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law) — Critical Notes",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1871_german/notes.html",
+      "kicker": "PHOTON • orders",
+      "description": "Full leaf scan 0002.png preserving the heading Tabelle II. and right-margin running title der chemischen Elemente. Note Mendeleev’s daring correction Te = 125 (ahead of J = 127), later explained by Henry Moseley’s 1913 atomic-number law…",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
+      "image_alt": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law) (Mendeleev, Tabelle II (1871))",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
+    "mendeleev_1869/tables/table_1871_german/summary": {
+      "id": "mendeleev_1869/tables/table_1871_german/summary",
+      "docname": "mendeleev_1869/tables/table_1871_german/summary",
+      "type": "section",
+      "title": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law) — Summary",
+      "url": "https://photon-platform.github.io/orders/mendeleev_1869/tables/table_1871_german/summary.html",
+      "kicker": "PHOTON • orders",
+      "description": "Full-page witness of Mendeleev’s 1871 German Annalen Tabelle II, establishing the eight-group valence matrix (R2O–RO4 / RH4–RH) and refined numerical forecasts for Sc, Ga, Ge, and Tc.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image": "https://photon-platform.github.io/orders/_images/0002.g11.png",
+      "image_alt": "1871 Annalen der Chemie — Tabelle II (Eight-Group Periodic Law) (Mendeleev, Tabelle II (1871))",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      }
+    },
     "modules/api/src/photon_platform/orders/__main__/index": {
       "id": "modules/api/src/photon_platform/orders/__main__/index",
       "docname": "modules/api/src/photon_platform/orders/__main__/index",
@@ -165,6 +2492,18 @@
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
       "image_alt": "src.photon_platform.orders.app"
+    },
+    "modules/api/src/photon_platform/orders/assemble/index": {
+      "id": "modules/api/src/photon_platform/orders/assemble/index",
+      "docname": "modules/api/src/photon_platform/orders/assemble/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.assemble",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/assemble/",
+      "kicker": "PHOTON • orders",
+      "description": "Multi-edition deterministic Digital Scriptorium assembler for photon-platform/orders.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.assemble"
     },
     "modules/api/src/photon_platform/orders/catalog/index": {
       "id": "modules/api/src/photon_platform/orders/catalog/index",
@@ -197,10 +2536,58 @@
       "title": "src.photon_platform.orders",
       "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/",
       "kicker": "PHOTON • orders",
-      "description": "Classic information orders, library systems (LCC, Dewey, PMEST), and knowledge models.",
+      "description": "Classic information, natural, and periodic orders with multi-book codices and models.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
       "image_alt": "src.photon_platform.orders"
+    },
+    "modules/api/src/photon_platform/orders/models/dewey_1876/index": {
+      "id": "modules/api/src/photon_platform/orders/models/dewey_1876/index",
+      "docname": "modules/api/src/photon_platform/orders/models/dewey_1876/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.models.dewey_1876",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/models/dewey_1876/",
+      "kicker": "PHOTON • orders",
+      "description": "Vision-verified 1,000-class data model for Melvil Dewey’s 1876 Amherst first edition.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.models.dewey_1876"
+    },
+    "modules/api/src/photon_platform/orders/models/index": {
+      "id": "modules/api/src/photon_platform/orders/models/index",
+      "docname": "modules/api/src/photon_platform/orders/models/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.models",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/models/",
+      "kicker": "PHOTON • orders",
+      "description": "Executable taxonomy, natural-history, and quantum-periodic models for Information Orders.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.models"
+    },
+    "modules/api/src/photon_platform/orders/models/nature/index": {
+      "id": "modules/api/src/photon_platform/orders/models/nature/index",
+      "docname": "modules/api/src/photon_platform/orders/models/nature/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.models.nature",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/models/nature/",
+      "kicker": "PHOTON • orders",
+      "description": "Classification of Nature models: Linnaeus (1735) and modern 3-domain cladistics.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.models.nature"
+    },
+    "modules/api/src/photon_platform/orders/models/periodic/index": {
+      "id": "modules/api/src/photon_platform/orders/models/periodic/index",
+      "docname": "modules/api/src/photon_platform/orders/models/periodic/index",
+      "type": "article",
+      "title": "src.photon_platform.orders.models.periodic",
+      "url": "https://photon-platform.github.io/orders/modules/api/src/photon_platform/orders/models/periodic/",
+      "kicker": "PHOTON • orders",
+      "description": "Exact 118-element Periodic Table, Mendeleev (1869/1871), and Charles Janet Left-Step models.",
+      "description_source": "fallback",
+      "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
+      "image_alt": "src.photon_platform.orders.models.periodic"
     },
     "modules/api/src/photon_platform/orders/parametric/index": {
       "id": "modules/api/src/photon_platform/orders/parametric/index",
@@ -226,17 +2613,17 @@
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
       "image_alt": "Modules"
     },
-    "process/index": {
-      "id": "process/index",
-      "docname": "process/index",
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
       "type": "article",
-      "title": "Gathering, Diagram Capture & Parametric Process",
-      "url": "https://photon-platform.github.io/orders/process/",
+      "title": "Archival Sources & Multi-Book Metrics",
+      "url": "https://photon-platform.github.io/orders/sources/",
       "kicker": "PHOTON • orders",
-      "description": "photon-platform/orders uses the exact same 6-stage Orders Protocol v1.0 shared with phiarchitect/orders and geometor/orders.",
+      "description": "Systema Naturae (1735)",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/logo.png",
-      "image_alt": "Gathering, Diagram Capture & Parametric Process"
+      "image_alt": "Archival Sources & Multi-Book Metrics"
     },
     "studies/index": {
       "id": "studies/index",

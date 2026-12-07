@@ -1,0 +1,94 @@
+src.photon_platform.orders.models.dewey_1876
+============================================
+
+.. py:module:: src.photon_platform.orders.models.dewey_1876
+
+.. autoapi-nested-parse::
+
+   Vision-verified 1,000-class data model for Melvil Dewey's 1876 Amherst first edition.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.dewey_1876.Dewey1876Entry
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.photon_platform.orders.models.dewey_1876.load_dewey_1876
+   src.photon_platform.orders.models.dewey_1876.lookup_dewey_1876
+   src.photon_platform.orders.models.dewey_1876.search_dewey_1876
+   src.photon_platform.orders.models.dewey_1876.compare_1876_to_modern
+
+
+Module Contents
+---------------
+
+.. py:class:: Dewey1876Entry
+
+   Single three-digit entry from Dewey's 1876 Amherst schedule (folios 0021–0030).
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: label
+      :type:  str
+
+
+   .. py:attribute:: level
+      :type:  str
+
+
+   .. py:attribute:: parent
+      :type:  str
+
+
+   .. py:attribute:: folio
+      :type:  str
+
+
+.. py:function:: load_dewey_1876() -> dict[str, Dewey1876Entry]
+
+   Load all 1,000 three-digit entries (``000`` through ``999``) from ``classes_1876.json``.
+
+   :returns: Mapping from 3-digit string code (``"000"`` through ``"999"``) to :class:`Dewey1876Entry`.
+
+
+.. py:function:: lookup_dewey_1876(code: str) -> Dewey1876Entry
+
+   Look up a single 1876 Amherst three-digit class/division/section code.
+
+   :param code: Numeric string (padded to 3 digits, e.g. ``"513"`` or ``"19"``).
+
+   :returns: Matching :class:`Dewey1876Entry`.
+
+   :raises KeyError: If ``code`` is not in ``000``–``999``.
+
+
+.. py:function:: search_dewey_1876(query: str) -> list[Dewey1876Entry]
+
+   Case-insensitive substring search across all 1,000 Dewey 1876 headings.
+
+   :param query: Search text to match against heading labels or codes.
+
+   :returns: Ordered list of matching :class:`Dewey1876Entry` instances.
+
+
+.. py:function:: compare_1876_to_modern(code: str) -> dict[str, str]
+
+   Compare an 1876 Amherst heading against modern DDC and Library of Congress (LCC).
+
+   :param code: Three-digit Dewey code (``"000"``–``"999"``).
+
+   :returns: Dictionary showing 1876 label, modern DDC equivalent, and LCC crosswalk class.
+
+
