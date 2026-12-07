@@ -8,6 +8,10 @@
 Information Orders
 ==================
 
+.. image:: _static/medallion.svg
+   :alt: Information Orders Medallion
+   :class: repo-medallion-hero
+
 .. include:: intro.rst
 
 Captured Primary Codices (Multi-Book Scriptorium)
