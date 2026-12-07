@@ -1,0 +1,9 @@
+:folio: 0041
+:page: p. 33
+:unit: subject_index/index_m_z
+:title: Relative Subject Index (M–Z)
+:language: en
+
+.. rubric:: Subject Index — p. 33 (Mathematics — Mythology)
+
+Covers ``Mechanics 531``, ``Medicine 610``, ``Metaphysics 110``, ``Mineralogy 549``, ``Music 780``, ``Mythology 291–293``.

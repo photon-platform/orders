@@ -1,0 +1,1 @@
+Divides inanimate earth into three classes — *Petrae* (simple rocks), *Minerae* (salts, sulfurs, and metals annotated with regular crystal polyhedra and planetary symbols), and *Fossilia* (earths, concretions, and petrifactions).

@@ -1,0 +1,9 @@
+:folio: 0037
+:page: p. 29
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 29 (Fine arts — Grammar)
+
+Covers ``French literature 840``, ``Gardening 635/710``, ``Geography 910``, ``Geology 550``, ``Geometry 513``, ``Grammar 415–485``.

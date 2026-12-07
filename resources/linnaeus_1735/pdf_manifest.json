@@ -1,0 +1,24 @@
+{
+  "edition": "linnaeus_1735",
+  "source_pdf": "resources/linnaeus_1735/pdfs/mobot31753002972252.pdf",
+  "total_pages": 13,
+  "dpi": 30,
+  "preserve_color": false,
+  "folio_png_count": 13,
+  "rendered_new_count": 13,
+  "extracted_text_pages": 13,
+  "extracted_graphics_count": 11,
+  "extracted_graphics": [
+    "0001-img1.png",
+    "0001-img2.png",
+    "0001-img3.png",
+    "0002-img1.png",
+    "0002-img2.png",
+    "0002-img3.png",
+    "0003-img1.png",
+    "0003-img2.png",
+    "0003-img3.png",
+    "0004-img1.png",
+    "0004-img2.png"
+  ]
+}

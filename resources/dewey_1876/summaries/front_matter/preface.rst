@@ -1,0 +1,1 @@
+Melvil Dewey's eight-page Preface (pp. 3–10, signed June 10, 1876) establishing relative decimal location (using Geometry `513.11`), mnemonic geographic/form digits, metric decimeter shelving, and debts to Cutter, Battezzati, and Harris.

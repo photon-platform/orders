@@ -1,0 +1,1 @@
+Full-page witness of Mendeleev's 1871 German *Annalen* ``Tabelle II``, establishing the eight-group valence matrix (``R2O``–``RO4`` / ``RH4``–``RH``) and refined numerical forecasts for Sc, Ga, Ge, and Tc.

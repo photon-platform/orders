@@ -1,0 +1,7 @@
+:folio: 0016
+:page: p. 8
+:unit: front_matter/preface
+:title: Preface (Amherst College Library, June 10, 1876)
+:language: en
+
+**Preface (p. 8) — Exclusive Arabic Numerals & Permanence Across Relocations:** Roman numerals and mixed alphabets are discarded in favor of pure Arabic numerals, which show simultaneously *where* a book stands and *what* it treats. Unlike fixed-location libraries, call numbers remain permanent across new buildings, rooms, and expansions.

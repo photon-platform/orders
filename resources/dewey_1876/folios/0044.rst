@@ -1,0 +1,9 @@
+:folio: 0044
+:page: p. 36
+:unit: subject_index/index_m_z
+:title: Relative Subject Index (M–Z)
+:language: en
+
+.. rubric:: Subject Index — p. 36 (Proportional — Science)
+
+Covers ``Psychology 140–150``, ``Quaternions 518``, ``Railroads 385, 625``, ``Religion 200``, ``Rhetoric 815``, ``Science 500``.

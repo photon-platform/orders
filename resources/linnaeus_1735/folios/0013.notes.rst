@@ -1,0 +1,4 @@
+:folio: 0013
+:page: f. 6v (Right)
+
+Right sheet of *Regnum Animale* (``0013.png``): note whales (*Plagiuri*) still placed under *Pisces* in 1735 (moved to *Mammalia* in the 10th edition, 1758) and *Nautilus* under *Testacea*.

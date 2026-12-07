@@ -1,0 +1,9 @@
+:folio: 0047
+:page: p. 39
+:unit: subject_index/index_m_z
+:title: Relative Subject Index (M–Z)
+:language: en
+
+.. rubric:: Subject Index — p. 39 (Texts, comparative (418) — Water works (628))
+
+Verified directly from scan `0047.png`: ``Theology 200``, ``Trigonometry 514``, ``Typography 655``, ``Understanding 153``, ``Universal History 909``, ``Useful arts 600``, ``Ventilation 697``, ``Villas 728``, ``Violin 787``, ``Water works 628``.

@@ -1,0 +1,18 @@
+:folio: 0019
+:page: p. 11
+:unit: schedules/classes_and_divisions
+:title: Main Classes & One Hundred Divisions
+:language: en
+
+.. rubric:: CLASSES (p. 11)
+
+- ``0`` — *(General Works / Unlabeled Class 0)*
+- ``100`` — **PHILOSOPHY.**
+- ``200`` — **THEOLOGY.**
+- ``300`` — **SOCIOLOGY.**
+- ``400`` — **PHILOLOGY.**
+- ``500`` — **NATURAL SCIENCE.**
+- ``600`` — **USEFUL ARTS.**
+- ``700`` — **FINE ARTS.**
+- ``800`` — **LITERATURE.**
+- ``900`` — **HISTORY.**

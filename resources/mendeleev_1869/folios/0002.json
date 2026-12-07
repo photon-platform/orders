@@ -1,0 +1,19 @@
+{
+  "folio": "0002",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0002.g1.png",
+      "type": "plate",
+      "bbox": [
+        0,
+        4,
+        428,
+        252
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "1871 Annalen der Chemie \u2014 Tabelle II (Eight-Group Periodic Law) (Mendeleev, Tabelle II (1871))"
+    }
+  ]
+}

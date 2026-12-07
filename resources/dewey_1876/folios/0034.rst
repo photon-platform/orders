@@ -1,0 +1,9 @@
+:folio: 0034
+:page: p. 26
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 26 (Chemistry — Customs)
+
+Covers ``Chromolithography 764``, ``Church architecture 726``, ``Classification 19``, ``Conic sections 515``, ``Crystallography 548``.

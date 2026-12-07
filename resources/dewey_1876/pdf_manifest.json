@@ -1,0 +1,12 @@
+{
+  "edition": "dewey_1876",
+  "source_pdf": "resources/dewey_1876/pdfs/classificationan00dewerich.pdf",
+  "total_pages": 90,
+  "dpi": 300,
+  "preserve_color": false,
+  "folio_png_count": 90,
+  "rendered_new_count": 90,
+  "extracted_text_pages": 46,
+  "extracted_graphics_count": 0,
+  "extracted_graphics": []
+}

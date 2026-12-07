@@ -1,0 +1,11 @@
+:folio: 0011
+:page: f. 5v
+:unit: 03_regnum_animale/observationes_animale
+:title: Observationes in Regnum Animale (10 Aphorisms)
+:language: la
+
+.. rubric:: OBSERVATIONES IN REGNUM ANIMALE (Aphorismi 1–10)
+
+1–4. *Zoologia* nobilissima pars Historiae Naturalis; in *Tetrapodologia* ordines a Dentibus, in *Ornithologia* a figura Rostri, in *Entomologia* ab Antennis & Alis desumpti. In *Ichthyologia* methodum communicavit summus nostri temporis Ichthyologus **Cl. D. Petr. Artedi, Suecus**.
+
+5–10. Utilitas, noxa & proprietates Insectorum (ex itineribus Lapponico et Dalekarlico 1734); metamorphosis triplex (*Eruca, Propolis, Insectum perfectum*); vermes intestinales (*Lumbrici, Ascarides, Taeniae*).

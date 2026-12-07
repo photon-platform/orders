@@ -24,6 +24,7 @@ version = module.__version__
 
 org = "photon-platform"
 org_name = "PHOTON"
+folio_github_org = "photon-platform"
 
 repo = "orders"
 repo_name = "orders"

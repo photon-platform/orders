@@ -1,0 +1,19 @@
+{
+  "folio": "0003",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0003.g1.png",
+      "type": "plate",
+      "bbox": [
+        5,
+        1,
+        701,
+        325
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "1871 Tabelle II \u2014 High-Contrast Valence & Vacancy Study (Mendeleev, Tabelle II Detail (1871))"
+    }
+  ]
+}

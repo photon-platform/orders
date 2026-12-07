@@ -1,0 +1,7 @@
+:folio: 0018
+:page: p. 10
+:unit: front_matter/preface
+:title: Preface (Amherst College Library, June 10, 1876)
+:language: en
+
+**Preface (p. 10) — Acknowledgments & Intellectual Lineage (June 10, 1876):** Thanks **C. A. Cutter** (Boston Athenæum) and **Prof. John Fiske** (Harvard), credits **Natale Battezzati** of Milan (*Nuovo Sistema di Catalogo Bibliografico Generale*, 1871) as the most fruitful source of ideas, and acknowledges following the **inverted Baconian arrangement** of the St. Louis Public School Library (W. T. Harris). Signed *Amherst College Library, June 10th, 1876.*

@@ -1,0 +1,7 @@
+:folio: 0012
+:page: p. 4
+:unit: front_matter/preface
+:title: Preface (Amherst College Library, June 10, 1876)
+:language: en
+
+**Preface (p. 4) — Form Distinctions & Practicality over Abstract Theory:** General treatises ending in ``0`` use digits ``1``–``9`` for form divisions (Philosophy, Compends, Dictionaries, Essays, Periodicals, Societies, Education, History). Dewey candidly writes that philosophical symmetry yields everywhere to practical library utility — acknowledging that dividing every topic into nine parts is theoretically artificial yet supremely workable in practice.

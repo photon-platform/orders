@@ -1,0 +1,7 @@
+:folio: 0013
+:page: p. 5
+:unit: front_matter/preface
+:title: Preface (Amherst College Library, June 10, 1876)
+:language: en
+
+**Preface (p. 5) — Indefinite Decimal Expansion & Mnemonic Memory Aids:** Adding a fourth or fifth decimal digit expands any subject tenfold without limit. Geographic and language digits repeat mnemonically across classes (e.g., Italian = ``5`` in ``35``, ``55``, ``450``, ``755``, ``850``, ``945``; ``5578`` = *5* Science · *5* Geology · *7* North America · *8* Mexico).

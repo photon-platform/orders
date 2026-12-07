@@ -1,0 +1,1 @@
+Mendeleev's first printed 1869 Russian broadside (*Опытъ системы элементовъ*) introducing periodic recurrence by atomic weight and marking explicit numerical vacancies ``? = 45``, ``? = 68``, ``? = 70``, and ``? = 180``.

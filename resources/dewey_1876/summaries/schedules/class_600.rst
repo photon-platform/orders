@@ -1,0 +1,1 @@
+Complete 1876 Amherst schedule for Class Useful Arts (600–699) (99 assigned headings and 1 blank reserved slots), vision-verified from folio ``0027`` and queryable via ``photon_platform.orders.models.dewey_1876``.

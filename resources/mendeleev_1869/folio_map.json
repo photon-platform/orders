@@ -1,0 +1,14 @@
+{
+  "0001": {
+    "scan": "resources/mendeleev_1869/folios/0001.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_1869_periodic_table.png"
+  },
+  "0002": {
+    "scan": "resources/mendeleev_1869/folios/0002.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_1871_periodic_table.jpg"
+  },
+  "0003": {
+    "scan": "resources/mendeleev_1869/folios/0003.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Periodensystem_Mendelejews.jpg"
+  }
+}

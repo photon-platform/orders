@@ -1,0 +1,1 @@
+Rare bound printed circular summoning American librarians to Philadelphia on October 4–6, 1876 — the founding meeting of the American Library Association signed by Winsor, Cutter, Poole, Fiske, and Dewey.

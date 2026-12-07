@@ -1,0 +1,19 @@
+{
+  "folio": "0011",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0011.g1.png",
+      "type": "plate",
+      "bbox": [
+        0,
+        0,
+        2141,
+        2732
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Observationes in Regnum Animale (10 Aphorisms) (Linnaeus, Leiden, 1735 \u2014 f. 5v)"
+    }
+  ]
+}

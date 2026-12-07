@@ -1,0 +1,4 @@
+:folio: 0004
+:page: f. 2r (Left)
+
+Left half of the *Regnum Lapideum* broadsheet (``0004.png``). Note explicit crystal polyhedral geometry in *Salia* (hexahedra, octahedra, rhombic dodecahedra) and alchemical metal symbols.

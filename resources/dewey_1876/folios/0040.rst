@@ -1,0 +1,9 @@
+:folio: 0040
+:page: p. 32
+:unit: subject_index/index_m_z
+:title: Relative Subject Index (M–Z)
+:language: en
+
+.. rubric:: Subject Index — p. 32 (Libraries — Mathematics)
+
+Covers ``Libraries / Library economy 19``, ``Literature 800``, ``Logic 160``, ``Magnetism 538``, ``Manuscripts 13, 21``, ``Mathematics 510``.

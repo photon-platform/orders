@@ -1,0 +1,19 @@
+{
+  "folio": "0009",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0009.g1.png",
+      "type": "plate",
+      "bbox": [
+        0,
+        0,
+        2216,
+        2743
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Regnum Vegetabile \u2014 Broadsheet Table (Right Sheet) (Linnaeus, Leiden, 1735 \u2014 f. 4v (Right))"
+    }
+  ]
+}

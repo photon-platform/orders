@@ -1,0 +1,4 @@
+:folio: 0021
+:page: p. 13
+
+Folio `0021.png` (p. 13): Note `0`–`9` and `70`–`99` intentionally blank; `19` holds *Library Economy and Reports* and `20` holds *Book Rarities* (prior to 2nd-edition reassignment of `020` to Library Science).

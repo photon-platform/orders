@@ -2,13 +2,28 @@
 
 .. container:: author-overline
 
-   PHOTON Platform • library classification systems, knowledge trees & parametric taxonomies
+   PHOTON Platform • library classification, natural taxonomies & the periodic table
 
 ==================
 Information Orders
 ==================
 
 .. include:: intro.rst
+
+Captured Primary Codices (Multi-Book Scriptorium)
+-------------------------------------------------
+
+.. card:: dewey_1876/index
+   :layout: hero
+
+.. card:: linnaeus_1735/index
+   :layout: hero
+
+.. card:: mendeleev_1869/index
+   :layout: hero
+
+Structural Morphologies & Paired Models
+---------------------------------------
 
 .. figure:: _static/images/information_orders_morphologies.svg
    :alt: Three Structural Morphologies of Information and Library Orders
@@ -19,19 +34,22 @@ Information Orders
 Core Pillars & Cross-Org Links
 ------------------------------
 
-- **Gathering & Diagram-Capture Process** (:doc:`process/index`) — Our shared 6-stage Digital Scriptorium pipeline capturing fold-out knowledge trees, library schedules, and visual documentation plates alongside executable models.
-- **Seed Canon & Diagram Registry** (:doc:`canon/index`) — 24 foundational works across four pillars (*Library Systems*, *Knowledge Trees*, *Systems & Hypertext*, *Formal Prescriptions*) tracking 25 visual plates.
-- **Library Systems & Mount Angel LCC Study** (:doc:`studies/index`) — Complete 21-class **Library of Congress Classification (LCC)** schedule, **Mount Angel Abbey Library** spatial stack mapping, **Dewey 1876** ten-class table, **Ranganathan PMEST** facet notation, and six-order concordance + W3C SKOS JSON-LD export.
-- **Cross-Org Orders Network** — Bridges directly to `phiarchitect/orders <https://phiarchitect.github.io/orders>`_ (Classical Architectural Orders, SfB/MasterFormat/OmniClass/IFC) and `geometor/orders <https://geometor.github.io/orders>`_ (Exact Symbolic Geometric, Polyhedral & Symmetry Orders).
+- **Canon of Information, Natural & Periodic Orders** (:doc:`canon/index`) — 30 foundational works across six pillars (*Library Systems*, *Knowledge Trees*, *Classification of Nature*, *Periodic & Quantum Orders*, *Systems & Hypertext*, *Formal Prescriptions*).
+- **Executable Studies & Parametric Models** (:doc:`studies/index`) — Complete 21-class **LCC** + **Mount Angel Abbey Library** spatial stack map, **1,000-class Dewey 1876** model, **Linnaeus 1735 vs. Woese Three-Domain** taxonomy tree, and **118-element Mendeleev / IUPAC / Charles Janet Left-Step** quantum periodic tables + 3D *Vis Tellurique* helix.
+- **Archival Sources & Live Assembly Metrics** (:doc:`sources/index`) — Provenance and live folio/plate/unit counters for every captured codex.
+- **Cross-Org Orders Network** — Bridges directly to `phiarchitect/orders <https://phiarchitect.github.io/orders>`_, `phiarchitect/vignola <https://phiarchitect.github.io/vignola>`_, `geometor/orders <https://geometor.github.io/orders>`_, `harmonic-resonance/orders <https://harmonic-resonance.github.io/orders>`_, and `phi-WORKS/orders <https://phi-works.github.io/orders>`_.
 
 .. toctree::
    :hidden:
    :maxdepth: 2
 
+   dewey_1876/index
+   linnaeus_1735/index
+   mendeleev_1869/index
    about/index
-   process/index
    canon/index
    studies/index
+   sources/index
    usage/index
    demos/index
    log/index

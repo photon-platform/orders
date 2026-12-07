@@ -1,0 +1,7 @@
+:folio: 0014
+:page: p. 6
+:unit: front_matter/preface
+:title: Preface (Amherst College Library, June 10, 1876)
+:language: en
+
+**Preface (p. 6) — Subject Over Form & Role of the Alphabetical Subject Index:** Books are classified by true subject content rather than accidental title wording (a *History of Mathematics* stands under Mathematics, not History). The Alphabetical Subject Index serves both classifier and reader, resolving any topic to its decimal class without duplicating a dictionary or gazetteer.

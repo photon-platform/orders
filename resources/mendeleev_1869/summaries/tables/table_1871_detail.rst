@@ -1,0 +1,1 @@
+High-contrast detail witness of 1871 ``Tabelle II`` isolating the eight valence headers, transition triads, and four predicted element vacancies verified programmatically in ``photon_platform.orders.models.periodic``.

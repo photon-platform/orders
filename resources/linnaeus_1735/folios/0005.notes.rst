@@ -1,0 +1,4 @@
+:folio: 0005
+:page: f. 2v (Right)
+
+Right half of the *Regnum Lapideum* broadsheet (``0005.png``), completing *Minerae* species with Swedish vernacular names (*Nom. Svecica*) and classifying *Fossilia*.

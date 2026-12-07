@@ -1,0 +1,9 @@
+:folio: 0046
+:page: p. 38
+:unit: subject_index/index_m_z
+:title: Relative Subject Index (M–Z)
+:language: en
+
+.. rubric:: Subject Index — p. 38 (Statues — Texts)
+
+Covers ``Steam engineering 621``, ``Stoic philosophy 188``, ``Surgery 617``, ``Taxation 336``, ``Telegraphy 384, 654``.

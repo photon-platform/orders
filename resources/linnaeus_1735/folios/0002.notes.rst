@@ -1,0 +1,4 @@
+:folio: 0002
+:page: Title Page
+
+Title page of the 1735 Leiden *editio princeps* (Missouri Botanical Garden copy, pencil shelfmark ``LINNEANA FOLIO QK91 .C39 1735`` and Soulsby 39 note).

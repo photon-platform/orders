@@ -1,0 +1,9 @@
+:folio: 0043
+:page: p. 35
+:unit: subject_index/index_m_z
+:title: Relative Subject Index (M–Z)
+:language: en
+
+.. rubric:: Subject Index — p. 35 (Philosophy, ancient (180) — Property (331))
+
+Verified directly from scan `0043.png`: ``Philosophy 100``, ``Photography 770``, ``Physics 530``, ``Piano-forte 786``, ``Plans for building 692``, ``Platonic philosophy 184``, ``Poetry 811``, ``Printing 655``, ``Probabilities 519``, ``Projection 744``.

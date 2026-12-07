@@ -1,0 +1,14 @@
+:folio: 0003
+:page: Tabelle II Detail (1871)
+:unit: tables/table_1871_detail
+:title: 1871 Tabelle II — High-Contrast Valence & Vacancy Study
+:language: de
+
+.. rubric:: Tabelle II — Detailstudie der Gruppen I–VIII und Reihen 1–12
+
+Hochkontrast-Ausschnitt der achtgruppigen periodischen Tafel (1871) mit den vier vorhergesagten Lücken:
+
+- **Reihe 4, Gruppe III** — ``— = 44`` (Ekaboron → Scandium, entdeckt 1879, Atomgewicht ``44,96``)
+- **Reihe 5, Gruppe III** — ``— = 68`` (Ekaaluminium → Gallium, entdeckt 1875, Atomgewicht ``69,72``)
+- **Reihe 5, Gruppe IV** — ``— = 72`` (Ekasilicium → Germanium, entdeckt 1886, Atomgewicht ``72,63``)
+- **Reihe 6, Gruppe VII** — ``— = 100`` (Ekamangan → Technetium, synthetisiert 1937, Massenzahl ``98``)

@@ -1,0 +1,207 @@
+{
+  "schema": "geometor.scriptorium.structure_map.v1",
+  "edition": "linnaeus_1735",
+  "book_docsrc": "linnaeus_1735",
+  "witness": "Missouri Botanical Garden / Internet Archive mobot31753002972252 \u2014 Leiden, 1735 (Editio Princeps)",
+  "total_folios": 13,
+  "collections": [
+    {
+      "path": "",
+      "type": "book",
+      "navigation": "header",
+      "title": "Systema Naturae \u2014 Editio Princeps (Leiden, 1735)",
+      "book_title": "Systema Naturae (1735)",
+      "book_subtitle": "Sive Regna Tria Naturae Systematice Proposita per Classes, Ordines, Genera, & Species",
+      "author": "Carl Linnaeus (Carolus Linnaeus)",
+      "year": "1735",
+      "year_label": "Leiden, 1735",
+      "languages": "English \u00b7 Latin",
+      "tracks": "English: index | Summary: summary",
+      "nav_title": "Linnaeus (1735)",
+      "breadcrumb_title": "Linnaeus (1735)",
+      "order": 2,
+      "kicker": "Natural Taxonomy \u00b7 1735",
+      "excerpt": "Carl Linnaeus's landmark 1735 Leiden imperial-folio broadsheet codifying the ranked classification of Nature (Kingdom \u2192 Class \u2192 Order \u2192 Genus \u2192 Species) across the Mineral, Vegetable, and Animal realms.",
+      "card_image": "02_regnum_vegetabile/clavis_sexualis/0007.g1.png",
+      "media_style": "dark-plate",
+      "featured": "true",
+      "title_page_lines": [
+        "**CAROLI LINN\u00c6I, SVECI, DOCTORIS MEDICIN\u00c6**",
+        "**SYSTEMA NATUR\u00c6**",
+        "SIVE REGNA TRIA NATUR\u00c6 SYSTEMATICE PROPOSITA PER CLASSES, ORDINES, GENERA, & SPECIES",
+        "|",
+        "Lugduni Batavorum, Apud Theodorum Haak, MDCCXXXV"
+      ],
+      "intro": [
+        "Published in Leiden on 23 July 1735 in just twelve imperial folio pages, Carl Linnaeus's *Systema Naturae* established the nested taxonomic hierarchy (**Regnum \u2192 Classis \u2192 Ordo \u2192 Genus \u2192 Species**) that organized all natural history.",
+        "Every broadsheet table and Latin *Observationes* leaf from the Missouri Botanical Garden exemplar (``mobot31753002972252``) is preserved below and modeled programmatically alongside Woese's modern Three-Domain cladistic tree in :doc:`/studies/index`."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "front_matter",
+      "title": "Title Page & General Observations on the Three Kingdoms",
+      "nav_title": "Front Matter",
+      "order": 1,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "The 1735 Leiden title page with Psalm CIV.24 epigraph and Linnaeus's 20 foundational aphorisms defining Division, Denomination, and the boundaries of Stones, Plants, and Animals.",
+      "intro": "Linnaeus opens the *editio princeps* with twenty numbered Latin aphorisms defining the epistemological foundation of natural taxonomy.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "01_regnum_lapideum",
+      "title": "I. Regnum Lapideum (The Mineral Kingdom)",
+      "nav_title": "I. Mineral Kingdom",
+      "order": 2,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Double-page broadsheet classifying Rocks (Petrae), Ores & Salts (Minerae, with geometric crystal polyhedra), and Fossils/Aggregates (Fossilia), followed by 14 mineralogical observations.",
+      "intro": "*Lapides crescunt* \u2014 Stones grow by external accretion: Rocks, Minerals, and Fossils arranged in three classes.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "02_regnum_vegetabile",
+      "title": "II. Regnum Vegetabile (The Plant Kingdom & Sexual System)",
+      "nav_title": "II. Plant Kingdom",
+      "order": 3,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "The iconic dichotomous Clavis Systematis Sexualis ('Sic planta propagat!'), the 24-class Botanical Broadsheet (Monandria A through Cryptogamia Z), and 20 botanical observations.",
+      "intro": "*Vegetabilia crescunt & vivunt* \u2014 Plants grow and live: classified cleanly by stamen count and arrangement across 24 classes.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "03_regnum_animale",
+      "title": "III. Regnum Animale (The Animal Kingdom & Paradoxa)",
+      "nav_title": "III. Animal Kingdom",
+      "order": 4,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Ten zoological observations and the double-page six-class Animal Broadsheet (Quadrupedia opening with 'Homo \u2014 Nosce te ipsum', Aves, Amphibia, Pisces, Insecta, Vermes) plus the celebrated Paradoxa debunking mythical monsters.",
+      "intro": "*Animalia crescunt, vivunt & sentiunt* \u2014 Animals grow, live, and sense: six zoological classes anchored by Peter Artedi's ichthyology and critical dismissal of the Hydra, Phoenix, and Unicorn.",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "page": "Front Cover",
+      "title": "Marbled Front Binding Board"
+    },
+    "0002": {
+      "kind": "frontmatter",
+      "page": "Title Page",
+      "unit": "front_matter/title_page",
+      "order": 1,
+      "title": "Title Page \u2014 Systema Naturae (Leiden, 1735)",
+      "orig_title": "Caroli Linnaei Systema Naturae (MDCCXXXV)",
+      "language": "la"
+    },
+    "0003": {
+      "kind": "frontmatter",
+      "page": "f. 1v",
+      "unit": "front_matter/observationes",
+      "order": 2,
+      "title": "Observationes in Regna III. Naturae (20 Aphorisms)",
+      "orig_title": "Observationes in Regna III. Naturae",
+      "language": "la"
+    },
+    "0004": {
+      "kind": "body",
+      "page": "f. 2r (Left)",
+      "unit": "01_regnum_lapideum/table_lapideum",
+      "order": 1,
+      "title": "Regnum Lapideum \u2014 Broadsheet Table (Petrae, Minerae, Fossilia)",
+      "orig_title": "Caroli Linnaei Regnum Lapideum",
+      "language": "la"
+    },
+    "0005": {
+      "kind": "body",
+      "page": "f. 2v (Right)",
+      "unit": "01_regnum_lapideum/table_lapideum",
+      "order": 1,
+      "title": "Regnum Lapideum \u2014 Broadsheet Table (Right Sheet)",
+      "orig_title": "Caroli Linnaei Regnum Lapideum",
+      "language": "la"
+    },
+    "0006": {
+      "kind": "body",
+      "page": "f. 3r",
+      "unit": "01_regnum_lapideum/observationes_lapideum",
+      "order": 2,
+      "title": "Observationes in Regnum Lapideum (14 Aphorisms)",
+      "orig_title": "Observationes in Regnum Lapideum",
+      "language": "la"
+    },
+    "0007": {
+      "kind": "body",
+      "page": "f. 3v",
+      "unit": "02_regnum_vegetabile/clavis_sexualis",
+      "order": 1,
+      "title": "Clavis Systematis Sexualis (Key to the 24 Plant Classes)",
+      "orig_title": "Clavis Systematis Sexualis",
+      "language": "la"
+    },
+    "0008": {
+      "kind": "body",
+      "page": "f. 4r (Left)",
+      "unit": "02_regnum_vegetabile/table_vegetabile",
+      "order": 2,
+      "title": "Regnum Vegetabile \u2014 Broadsheet Table (Classes A\u2013Z)",
+      "orig_title": "Caroli Linnaei Regnum Vegetabile",
+      "language": "la"
+    },
+    "0009": {
+      "kind": "body",
+      "page": "f. 4v (Right)",
+      "unit": "02_regnum_vegetabile/table_vegetabile",
+      "order": 2,
+      "title": "Regnum Vegetabile \u2014 Broadsheet Table (Right Sheet)",
+      "orig_title": "Caroli Linnaei Regnum Vegetabile",
+      "language": "la"
+    },
+    "0010": {
+      "kind": "body",
+      "page": "f. 5r",
+      "unit": "02_regnum_vegetabile/observationes_vegetabile",
+      "order": 3,
+      "title": "Observationes in Regnum Vegetabile (20 Aphorisms)",
+      "orig_title": "Observationes in Regnum Vegetabile",
+      "language": "la"
+    },
+    "0011": {
+      "kind": "body",
+      "page": "f. 5v",
+      "unit": "03_regnum_animale/observationes_animale",
+      "order": 1,
+      "title": "Observationes in Regnum Animale (10 Aphorisms)",
+      "orig_title": "Observationes in Regnum Animale",
+      "language": "la"
+    },
+    "0012": {
+      "kind": "body",
+      "page": "f. 6r (Left)",
+      "unit": "03_regnum_animale/table_animale",
+      "order": 2,
+      "title": "Regnum Animale \u2014 Broadsheet Table & Paradoxa",
+      "orig_title": "Caroli Linnaei Regnum Animale",
+      "language": "la"
+    },
+    "0013": {
+      "kind": "body",
+      "page": "f. 6v (Right)",
+      "unit": "03_regnum_animale/table_animale",
+      "order": 2,
+      "title": "Regnum Animale \u2014 Broadsheet Table (Right Sheet)",
+      "orig_title": "Caroli Linnaei Regnum Animale",
+      "language": "la"
+    }
+  }
+}

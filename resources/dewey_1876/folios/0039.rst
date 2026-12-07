@@ -1,0 +1,9 @@
+:folio: 0039
+:page: p. 31
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 31 (Indian language (494) — Lexicons (413, 423, 433))
+
+Verified directly from scan `0039.png`: ``Inductive logic 161``, ``Inorganic chemistry 546``, ``Instrumental music 785``, ``Integral calculus 517``, ``Kant's philosophy 193, 142``, ``Landscape gardening 710``, ``Language 400``, ``Law 340``.

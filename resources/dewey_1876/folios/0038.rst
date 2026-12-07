@@ -1,0 +1,9 @@
+:folio: 0038
+:page: p. 30
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 30 (Grammar — India)
+
+Covers ``Greek architecture 722``, ``Greek philosophy 180``, ``Harmonics/Acoustics 535``, ``History 900``, ``Hydrostatics 532``.

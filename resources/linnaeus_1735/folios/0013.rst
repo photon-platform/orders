@@ -1,0 +1,11 @@
+:folio: 0013
+:page: f. 6v (Right)
+:unit: 03_regnum_animale/table_animale
+:title: Regnum Animale — Broadsheet Table (Right Sheet)
+:language: la
+
+.. rubric:: REGNUM ANIMALE (Classes IV–VI)
+
+- **IV. PISCES** (*Methodus Petri Artedi*): *Plagiuri* (cetacea in 1735: *Trichechus, Catodon, Monodon, Balaena, Delphinus*), *Chondropterygii*, *Branchiostegi*, *Acanthopterygii*, *Malacopterygii*.
+- **V. INSECTA**: *Coleoptera*, *Angioptera*, *Hemiptera*, *Aptera* (includens *Araneus, Cancer, Oniscus, Scolopendra*).
+- **VI. VERMES**: *Reptilia*, *Testacea* (*Cochlea, Nautilus, Cypraea, Haliotis, Patella, Dentalium, Concha, Lepas*), *Zoophyta* (*Tethys, Echinus, Asterias, Medusa, Sepia, Microcosmus*).

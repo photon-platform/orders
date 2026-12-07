@@ -1,0 +1,19 @@
+{
+  "folio": "0020",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0020.g1.png",
+      "type": "plate",
+      "bbox": [
+        109,
+        105,
+        1636,
+        2410
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Dewey 1876 One Hundred Divisions Table (p. 12, f. 0020)"
+    }
+  ]
+}

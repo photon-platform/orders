@@ -1,0 +1,13 @@
+:folio: 0007
+:page: Proof Cover
+:unit: front_matter/proof_and_title
+:title: Proof Wrapper & Title Page (Amherst, 1876)
+:language: en
+
+.. rubric:: Proof Wrapper (UC Berkeley Copy — J. C. Rowell)
+
+**A CLASSIFICATION AND SUBJECT INDEX** for Cataloguing and Arranging the Books and Pamphlets of a Library.
+
+*PROOF.—Please examine this as soon as practicable, and send any corrections, additions, or criticisms to the Librarian of Amherst College, Amherst, Mass.*
+
+*Manuscript ownership & marginalia:* Signed ``J. C. Rowell`` at upper right; pencil cross-reference ``See Cutter's modification, Lib. Jour. 3:248``.

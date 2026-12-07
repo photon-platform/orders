@@ -1,0 +1,9 @@
+:folio: 0009
+:page: f. 4v (Right)
+:unit: 02_regnum_vegetabile/table_vegetabile
+:title: Regnum Vegetabile — Broadsheet Table (Right Sheet)
+:language: la
+
+.. rubric:: REGNUM VEGETABILE (Classes N–Z)
+
+Classes N–Z: ``N. POLYANDRIA`` · ``O. DIDYNAMIA`` (*Gymnospermia, Angiospermia*) · ``P. TETRADYNAMIA`` (*Siliculosa, Siliquosa*) · ``Q. MONADELPHIA`` · ``R. DIADELPHIA`` · ``S. POLYADELPHIA`` · ``T. SYNGENESIA`` · ``U. GYNANDRIA`` · ``V. MONOECIA`` · ``X. DIOECIA`` · ``Y. POLYGAMIA`` · ``Z. CRYPTOGAMIA`` (*Arbores/Ficus, Filices, Musci, Algae, Fungi, Lithophyta*).

@@ -1,0 +1,12 @@
+:folio: 0005
+:page: f. 2v (Right)
+:unit: 01_regnum_lapideum/table_lapideum
+:title: Regnum Lapideum — Broadsheet Table (Right Sheet)
+:language: la
+
+.. rubric:: REGNUM LAPIDEUM (Pars II: Minerarum species & III. FOSSILIA)
+
+- **Classis III. FOSSILIA** (*Lapides aggregati*, *Grusarter*):
+  1. *Terrae* (*Glarea, Argilla, Humus, Arena, Ochra, Marga*)
+  2. *Concreta* (*Pumex, Stalactites, Tophus, Saxum, Aetites, Tartarus, Calculus*)
+  3. *Petrificata* (*Graptolithus, Phytolithus, Helmintholithus, Entomolithus, Ichthyolithus, Amphibiolithus, Ornitholithus, Zoolithus*)

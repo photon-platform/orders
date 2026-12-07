@@ -1,0 +1,19 @@
+{
+  "folio": "0002",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0002.g1.png",
+      "type": "title_page",
+      "bbox": [
+        0,
+        0,
+        2196,
+        2843
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Title Page \u2014 Systema Naturae (Leiden, 1735) (Linnaeus, Leiden, 1735 \u2014 Title Page)"
+    }
+  ]
+}

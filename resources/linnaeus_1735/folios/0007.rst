@@ -1,0 +1,18 @@
+:folio: 0007
+:page: f. 3v
+:unit: 02_regnum_vegetabile/clavis_sexualis
+:title: Clavis Systematis Sexualis (Key to the 24 Plant Classes)
+:language: la
+
+.. rubric:: CLAVIS SYSTEMATIS SEXUALIS
+
+*Flos est plantarum gaudium. — Sic planta propagat!*
+
+Divisio dichotoma *Nuptiarum Plantarum* in XXIV Classes (I. *Monandria* – XXIV. *Cryptogamia*):
+
+- **PUBLICÆ** (flores visibiles):
+  - *MONOCLINIA* (flores hermaphroditi): *Diffinitas* → *Indifferentismus* (**I. Monandria** – **XIII. Polyandria**) & *Subordinatio* (**XIV. Didynamia**, **XV. Tetradynamia**); *Affinitas* → **XVI. Monadelphia**, **XVII. Diadelphia**, **XVIII. Polyadelphia**, **XIX. Syngenesia**, **XX. Gynandria**.
+  - *DICLINIA* (flores masculini vel feminini distincti): **XXI. Monoecia**, **XXII. Dioecia**, **XXIII. Polygamia**.
+- **CLANDESTINÆ** (nuptiae clam): **XXIV. Cryptogamia** (filices, musci, algae, fungi).
+
+*Ordines* a Feminis seu pistillis desumuntur (*Monogynia, Digynia, Trigynia, Tetragynia...*).

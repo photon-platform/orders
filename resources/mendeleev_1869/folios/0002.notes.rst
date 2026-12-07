@@ -1,0 +1,4 @@
+:folio: 0002
+:page: Tabelle II (1871)
+
+Full leaf scan ``0002.png`` preserving the heading ``Tabelle II.`` and right-margin running title ``der chemischen Elemente.`` Note Mendeleev's daring correction ``Te = 125`` (ahead of ``J = 127``), later explained by Henry Moseley's 1913 atomic-number law (``Z = 52 < 53``).

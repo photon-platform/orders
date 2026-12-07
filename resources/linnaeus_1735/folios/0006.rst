@@ -1,0 +1,13 @@
+:folio: 0006
+:page: f. 3r
+:unit: 01_regnum_lapideum/observationes_lapideum
+:title: Observationes in Regnum Lapideum (14 Aphorisms)
+:language: la
+
+.. rubric:: OBSERVATIONES IN REGNUM LAPIDEUM (Aphorismi 1–14)
+
+1–4. Primogenitas Terras *Glaream* & *Argillam* nominamus; generatio Lapidum fit per appositionem externam (nulla ex ovo, nulla humorum circulatio).
+
+5–8. *Saxa* & *Quartzum* (citato Henckel: *O Silex! Silex! quis te generavit?*): *Gemmae* pretiosae ut variationes Nitri Quartzi colore tantum differunt.
+
+9–14. *Humus* ex vegetabili vel animali destructo oritur; *Lithophyta* ad Regnum Vegetabile non Lapideum pertinent; lapides artificiales excluduntur; *Apyri* igni maxime resistunt.

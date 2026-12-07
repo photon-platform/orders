@@ -1,0 +1,9 @@
+:folio: 0042
+:page: p. 34
+:unit: subject_index/index_m_z
+:title: Relative Subject Index (M–Z)
+:language: en
+
+.. rubric:: Subject Index — p. 34 (Natural history — Philosophy)
+
+Covers ``Natural science 500``, ``Navigation 527, 656``, ``Numismatics 737``, ``Optics 536``, ``Organic chemistry 547``, ``Painting 750``, ``Paleontology 560``, ``Perspective 742``.

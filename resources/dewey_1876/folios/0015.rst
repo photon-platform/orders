@@ -1,0 +1,7 @@
+:folio: 0015
+:page: p. 7
+:unit: front_matter/preface
+:title: Preface (Amherst College Library, June 10, 1876)
+:language: en
+
+**Preface (p. 7) — Abandoning Fixed Alcoves for Relative Location & Metric Sizing:** Absolute location by alcove, range, and shelf is wholly abandoned. Call number ``513.11`` denotes the 11th Geometry book belonging to the library rather than shelf 513. Oversized books taller than 2.5 decimeters carry a metric decimeter height prefix (``3``, ``4``, ``5``) to maximize shelf economy.

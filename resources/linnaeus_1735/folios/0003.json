@@ -1,0 +1,19 @@
+{
+  "folio": "0003",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0003.g1.png",
+      "type": "plate",
+      "bbox": [
+        0,
+        3,
+        2130,
+        2798
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Observationes in Regna III. Naturae (20 Aphorisms) (Linnaeus, Leiden, 1735 \u2014 f. 1v)"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+:folio: 0084
+:page: Circular [1]
+:unit: appendix/library_conference_1876
+:title: 1876 Call for a Library Conference (Founding of the ALA)
+:language: en
+
+.. rubric:: CALL FOR A LIBRARY CONFERENCE (1876)
+
+*Manuscript header note:* "The Com. of Arrangements (underscored below) report that the Conference will probably be in the Mercantile Library Hall Oct. 4, 5, & 6 — the majority preferring this later date."
+
+The undersigned, connected with the library interest of this country, believing that efficiency and economy in library work would be promoted by a conference of librarians, issue this preliminary call inviting librarians and all interested in library and bibliographical work to meet at **Philadelphia** (originally proposed for August 15th; convened October 4–6, 1876 during the Centennial Exhibition), directing replies to **Melvil Dewey**, care of *The Publishers' Weekly*, 37 Park Row, New York.

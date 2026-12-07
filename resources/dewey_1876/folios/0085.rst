@@ -1,0 +1,9 @@
+:folio: 0085
+:page: Circular [2]
+:unit: appendix/library_conference_1876
+:title: 1876 Call for a Library Conference (Signatories)
+:language: en
+
+.. rubric:: Founding Signatories of the 1876 Call for a Library Conference
+
+27 founding American librarians signing the Philadelphia call (including **Justin Winsor**, Boston Public Library; **C. A. Cutter**, Boston Athenæum; **John Langdon Sibley**, Harvard; **John Fiske**, Harvard; **Ezra Abbot**, Harvard; **Addison Van Name**, Yale; **Franklin B. Dexter**, Yale; **Melvil Dewey**, Amherst College Library; **Lloyd P. Smith**, Library Company of Philadelphia; **Wm. F. Poole**, Chicago Public Library; **Chas. Evans**, Indianapolis Public Library; and **John Eaton**, U.S. Bureau of Education).

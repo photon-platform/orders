@@ -1,0 +1,19 @@
+{
+  "folio": "0006",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0006.g1.png",
+      "type": "plate",
+      "bbox": [
+        1,
+        5,
+        2151,
+        2808
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Observationes in Regnum Lapideum (14 Aphorisms) (Linnaeus, Leiden, 1735 \u2014 f. 3r)"
+    }
+  ]
+}

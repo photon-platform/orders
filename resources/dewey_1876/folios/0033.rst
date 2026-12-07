@@ -1,0 +1,9 @@
+:folio: 0033
+:page: p. 25
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 25 (Biblical — Chemistry)
+
+Covers ``Biography 920``, ``Biology 570``, ``Botany 580``, ``Building 690``, ``Calculus 517``, ``Catalogues 17–18``, and ``Chemistry 540``.

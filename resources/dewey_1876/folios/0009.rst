@@ -1,0 +1,13 @@
+:folio: 0009
+:page: p. [1] Title
+:unit: front_matter/proof_and_title
+:title: Title Page — Amherst, 1876
+:language: en
+
+.. rubric:: Title Page (Amherst, Mass., 1876)
+
+**A CLASSIFICATION AND SUBJECT INDEX**
+
+FOR CATALOGUING AND ARRANGING THE BOOKS AND PAMPHLETS OF A LIBRARY.
+
+*Amherst, Mass., 1876.*

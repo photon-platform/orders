@@ -9,6 +9,14 @@ from pathlib import Path
 
 from .catalog import load_shelf
 from .harvester import plan_harvest
+from .models import (
+    LINNAEUS_1735_KINGDOMS,
+    compare_1876_to_modern,
+    electron_configuration,
+    export_propagate_taxonomy,
+    janet_period_lengths,
+    search_dewey_1876,
+)
 from .parametric import (
     KNOWLEDGE_CONCORDANCE,
     LCC_MAIN_CLASSES,
@@ -69,6 +77,19 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_svg = sub.add_parser("render-svg", help="Render the Information Orders morphology SVG.")
     p_svg.add_argument("--out", type=Path, required=True, help="Output SVG file path.")
+
+    p_dewey = sub.add_parser("dewey", help="Query the vision-verified 1,000-class Dewey 1876 data.")
+    p_dewey.add_argument("--code", default=None, help="Look up a 3-digit 1876 code (e.g. 513).")
+    p_dewey.add_argument("--search", default=None, help="Search 1876 headings by keyword.")
+    p_dewey.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output.")
+
+    p_nat = sub.add_parser("nature", help="Inspect Linnaeus 1735 vs. Woese Three-Domain models.")
+    p_nat.add_argument("--propagate", action="store_true", help="Emit phi-WORKS/propagate export.")
+    p_nat.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output.")
+
+    p_per = sub.add_parser("periodic", help="Query 118-element Madelung/Janet quantum table.")
+    p_per.add_argument("--z", type=int, default=None, help="Atomic number Z (1..118).")
+    p_per.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON output.")
 
     return parser
 
@@ -174,6 +195,54 @@ def run(argv: list[str] | None = None) -> int:
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(svg_text, encoding="utf-8")
         print(f"Wrote {args.out}")
+        return 0
+
+    if command == "dewey":
+        if args.code:
+            diff = compare_1876_to_modern(args.code)
+            out = (
+                json.dumps(diff, indent=2)
+                if args.as_json
+                else f"{diff['code']}: {diff['dewey_1876_label']}"
+            )
+            print(out)
+            return 0
+        hits = search_dewey_1876(args.search or "Geometry")
+        payload = [asdict(h) for h in hits]
+        if args.as_json:
+            print(json.dumps(payload, indent=2))
+        else:
+            for h in hits:
+                print(f"{h.code} — {h.label} ({h.folio})")
+        return 0
+
+    if command == "nature":
+        if args.propagate:
+            print(json.dumps(export_propagate_taxonomy(), indent=2))
+        elif args.as_json:
+            print(json.dumps([asdict(k) for k in LINNAEUS_1735_KINGDOMS], indent=2))
+        else:
+            for k in LINNAEUS_1735_KINGDOMS:
+                print(f"{k.latin_name} ({k.english_name}): {k.diagnostic_aphorism}")
+        return 0
+
+    if command == "periodic":
+        if args.z is not None:
+            cfg = electron_configuration(args.z)
+            out = (
+                json.dumps({"z": args.z, "configuration": cfg})
+                if args.as_json
+                else f"Z={args.z}: {cfg}"
+            )
+            print(out)
+        else:
+            lengths = janet_period_lengths()
+            out = (
+                json.dumps({"janet_period_lengths": list(lengths)})
+                if args.as_json
+                else f"Janet 2k^2 periods: {lengths}"
+            )
+            print(out)
         return 0
 
     return 1

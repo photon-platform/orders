@@ -1,0 +1,9 @@
+:folio: 0036
+:page: p. 28
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 28 (Education — Fine arts)
+
+Covers ``Electricity 537``, ``Engineering 620``, ``Engraving 760``, ``Ethics 170``, ``Evolution 575``, ``Fine arts 700``.

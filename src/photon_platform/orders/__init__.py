@@ -1,7 +1,8 @@
-"""Classic information orders, library systems (LCC, Dewey, PMEST), and knowledge models."""
+"""Classic information, natural, and periodic orders with multi-book codices and models."""
 
 from __future__ import annotations
 
+from .assemble import EDITIONS, assemble_edition
 from .catalog import (
     DEFAULT_SHELF_PATH,
     DrawingPlateSpec,
@@ -12,6 +13,32 @@ from .catalog import (
     load_shelf,
 )
 from .harvester import MirrorRecord, harvest_work, load_provenance, plan_harvest
+from .models import (
+    ELEMENTS_118,
+    LINNAEUS_1735_KINGDOMS,
+    MENDELEEV_PREDICTIONS,
+    TAXONOMIC_RANKS,
+    WOESE_DOMAINS,
+    Dewey1876Entry,
+    ElementSpec,
+    JanetCell,
+    KingdomSpec,
+    MendeleevPrediction,
+    TaxonNode,
+    compare_1876_to_modern,
+    electron_configuration,
+    export_propagate_taxonomy,
+    janet_coordinates,
+    janet_period_lengths,
+    load_dewey_1876,
+    lookup_dewey_1876,
+    madelung_subshells,
+    render_iupac_periodic_svg,
+    render_janet_periodic_svg,
+    render_nature_taxonomy_svg,
+    search_dewey_1876,
+    telluric_helix_point,
+)
 from .parametric import (
     DEWEY_1876_CLASSES,
     KNOWLEDGE_CONCORDANCE,
@@ -28,32 +55,58 @@ from .parametric import (
     render_information_orders_svg,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
     "DEFAULT_SHELF_PATH",
     "DEWEY_1876_CLASSES",
+    "EDITIONS",
+    "ELEMENTS_118",
     "KNOWLEDGE_CONCORDANCE",
     "LCC_MAIN_CLASSES",
     "LCC_SUBCLASSES",
+    "LINNAEUS_1735_KINGDOMS",
+    "MENDELEEV_PREDICTIONS",
     "MOUNT_ANGEL_SHELF_MAP",
+    "TAXONOMIC_RANKS",
+    "WOESE_DOMAINS",
     "ConcordanceRow",
+    "Dewey1876Entry",
     "DrawingPlateSpec",
+    "ElementSpec",
     "ImprintMeta",
+    "JanetCell",
+    "KingdomSpec",
     "LCCCallNumber",
     "LCCClassSpec",
+    "MendeleevPrediction",
     "MirrorRecord",
     "MountAngelShelfZone",
     "OrderWork",
     "PMESTFacetFormula",
     "PillarSpec",
     "ShelfCatalog",
+    "TaxonNode",
     "__version__",
+    "assemble_edition",
+    "compare_1876_to_modern",
+    "electron_configuration",
+    "export_propagate_taxonomy",
     "export_skos_jsonld",
     "harvest_work",
+    "janet_coordinates",
+    "janet_period_lengths",
+    "load_dewey_1876",
     "load_provenance",
     "load_shelf",
+    "lookup_dewey_1876",
+    "madelung_subshells",
     "parse_lcc_call_number",
     "plan_harvest",
     "render_information_orders_svg",
+    "render_iupac_periodic_svg",
+    "render_janet_periodic_svg",
+    "render_nature_taxonomy_svg",
+    "search_dewey_1876",
+    "telluric_helix_point",
 ]

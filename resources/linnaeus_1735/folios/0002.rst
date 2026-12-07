@@ -1,0 +1,13 @@
+:folio: 0002
+:page: Title Page
+:unit: front_matter/title_page
+:title: Title Page — Systema Naturae (Leiden, 1735)
+:language: la
+
+.. rubric:: Titulus (Lugduni Batavorum, MDCCXXXV)
+
+CAROLI LINNÆI, SVECI, DOCTORIS MEDICINÆ, **SYSTEMA NATURÆ**, SIVE REGNA TRIA NATURÆ SYSTEMATICE PROPOSITA PER CLASSES, ORDINES, GENERA, & SPECIES.
+
+*O JEHOVA! Quam ampla sunt opera Tua! Quam ea omnia sapienter fecisti! Quam plena est terra possessione tua!* — Psalm. CIV. 24.
+
+Lugduni Batavorum, Apud Theodorum Haak, MDCCXXXV. Ex Typographia Joannis Wilhelmi de Groot.

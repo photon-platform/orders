@@ -3,7 +3,7 @@
     "org": "photon-platform",
     "repo": "orders",
     "title": "Information Orders",
-    "subtitle": "Library Classification Systems, Knowledge Trees, Faceted Ontologies & Formal Prescriptions",
+    "subtitle": "Library Systems, Knowledge Trees, Classification of Nature & The Periodic Table",
     "domain": "information",
     "protocol_version": "1.0"
   },
@@ -27,6 +27,16 @@
       "title": "Formal Grammars, Rules & Semantic Standards",
       "subtitle": "Generative rule prescriptions, shape grammars, and open knowledge-organization standards (SKOS, RDF, ISO 25964)",
       "accent": "#8b3a3a"
+    },
+    "natural-taxonomies": {
+      "title": "Classification of Nature & Biological Taxonomies",
+      "subtitle": "Ranked Linnaean kingdoms, evolutionary trees, cladistics, and Woese's Three Domains of Life",
+      "accent": "#2d7a4d"
+    },
+    "periodic-chemical-orders": {
+      "title": "The Periodic Table & Quantum Orders of Matter",
+      "subtitle": "From Lavoisier and Chancourtois's 3D Telluric Helix to Mendeleev's Periodic Law and Charles Janet's Left-Step quantum lattice",
+      "accent": "#8f4f9e"
     }
   },
   "stages": [
@@ -48,7 +58,9 @@
       "order_kind": "library_classification",
       "rights_status": "public_domain",
       "stage": "stage_5_parametric_modeled",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [
         "https://www.loc.gov/catdir/cpso/lcco/",
         "https://www.loc.gov/aba/publications/FreeLCC/freelcc.html"
@@ -68,7 +80,11 @@
         }
       ],
       "parametric_target": "Full 21-class LCC model, call-number parser, canonical shelf-order sort key, and Mount Angel Abbey Library spatial stack map.",
-      "cross_org_refs": ["phiarchitect/mountangel", "phiarchitect/orders", "geometor/orders"],
+      "cross_org_refs": [
+        "phiarchitect/mountangel",
+        "phiarchitect/orders",
+        "geometor/orders"
+      ],
       "notes": "US federal public-domain classification schedules governing Mount Angel Abbey Library and major research libraries."
     },
     {
@@ -81,9 +97,11 @@
       "order_kind": "library_classification",
       "rights_status": "public_domain",
       "stage": "stage_5_parametric_modeled",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [
-        "https://archive.org/details/aclassification00dewegoog",
+        "https://archive.org/details/classificationan00dewerich",
         "https://www.gutenberg.org/ebooks/12513"
       ],
       "drawing_plates": [
@@ -95,7 +113,9 @@
         }
       ],
       "parametric_target": "Executable 1876 ten-class decimal tree resolver and concordance to LCC/UDC/PMEST.",
-      "cross_org_refs": ["phiarchitect/orders"],
+      "cross_org_refs": [
+        "phiarchitect/orders"
+      ],
       "notes": "Replaced fixed physical shelf coordinates with relative decimal subject addressing."
     },
     {
@@ -108,7 +128,9 @@
       "order_kind": "faceted_ontology",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["French"],
+      "languages": [
+        "French"
+      ],
       "archive_urls": [
         "https://archive.org/details/manueldurpertoi00instgoog",
         "https://archive.org/details/OtletTraitDocumentationUgent"
@@ -122,7 +144,10 @@
         }
       ],
       "parametric_target": "UDC auxiliary-facet relation parser (: , + / = ()) bridging enumerative decimals to facet synthesis.",
-      "cross_org_refs": ["photon-platform/engelbart", "photon-platform/nelson"],
+      "cross_org_refs": [
+        "photon-platform/engelbart",
+        "photon-platform/nelson"
+      ],
       "notes": "Direct pre-digital ancestor of hypertext, semantic linking, and the PHOTON Platform."
     },
     {
@@ -135,7 +160,9 @@
       "order_kind": "faceted_ontology",
       "rights_status": "copyrighted_reference",
       "stage": "stage_5_parametric_modeled",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -146,7 +173,10 @@
         }
       ],
       "parametric_target": "Executable PMEST colon-notation synthesizer and SfB/OmniClass architectural facet bridge.",
-      "cross_org_refs": ["phiarchitect/orders", "phiarchitect/holonica"],
+      "cross_org_refs": [
+        "phiarchitect/orders",
+        "phiarchitect/holonica"
+      ],
       "notes": "Breakthrough analytico-synthetic theory: compose order dynamically from orthogonal facets rather than rigid trees."
     },
     {
@@ -159,7 +189,10 @@
       "order_kind": "library_classification",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["Greek", "English"],
+      "languages": [
+        "Greek",
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -170,7 +203,9 @@
         }
       ],
       "parametric_target": "Historical root record in the Library Classification Lineage table.",
-      "cross_org_refs": ["geometor/euclid"],
+      "cross_org_refs": [
+        "geometor/euclid"
+      ],
       "notes": "First known systematic library catalog in Western history (Library of Alexandria)."
     },
     {
@@ -183,7 +218,9 @@
       "order_kind": "library_classification",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["Latin"],
+      "languages": [
+        "Latin"
+      ],
       "archive_urls": [
         "https://www.e-rara.ch/zuz/content/titleinfo/1224605",
         "https://www.e-rara.ch/zuz/content/titleinfo/1224606"
@@ -197,7 +234,9 @@
         }
       ],
       "parametric_target": "21-class Renaissance knowledge hierarchy compared against Diderot and LCC.",
-      "cross_org_refs": ["geometor/press"],
+      "cross_org_refs": [
+        "geometor/press"
+      ],
       "notes": "Father of modern bibliography; paired alphabetical author catalog with thematic Pandectae."
     },
     {
@@ -210,7 +249,10 @@
       "order_kind": "library_classification",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["French", "English"],
+      "languages": [
+        "French",
+        "English"
+      ],
       "archive_urls": [
         "https://gallica.bnf.fr/ark:/12148/bpt6k5469412q",
         "https://archive.org/details/instructionsconc00naud"
@@ -224,7 +266,10 @@
         }
       ],
       "parametric_target": "Architectural-bibliographic requirements map linking Naudé to Mount Angel Abbey Library.",
-      "cross_org_refs": ["phiarchitect/mountangel", "phiarchitect/orders"],
+      "cross_org_refs": [
+        "phiarchitect/mountangel",
+        "phiarchitect/orders"
+      ],
       "notes": "Foundational treatise uniting library science with physical library architecture."
     },
     {
@@ -237,7 +282,9 @@
       "order_kind": "library_classification",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [
         "https://archive.org/details/rulesforadictio06cuttgoog",
         "https://archive.org/details/expansiveclassif01cutt"
@@ -251,7 +298,9 @@
         }
       ],
       "parametric_target": "Cutter-number alphanumeric author encoding integrated with LCC parser.",
-      "cross_org_refs": ["phiarchitect/mountangel"],
+      "cross_org_refs": [
+        "phiarchitect/mountangel"
+      ],
       "notes": "Directly shaped the Library of Congress A–Z notation and Cutter author numbers."
     },
     {
@@ -264,7 +313,9 @@
       "order_kind": "faceted_ontology",
       "rights_status": "copyrighted_reference",
       "stage": "stage_1_cataloged",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -275,7 +326,9 @@
         }
       ],
       "parametric_target": "Gradation-by-speciality dependency DAG.",
-      "cross_org_refs": ["geometor/orders"],
+      "cross_org_refs": [
+        "geometor/orders"
+      ],
       "notes": "BC2 became one of the purest modern faceted classification implementations."
     },
     {
@@ -288,7 +341,11 @@
       "order_kind": "knowledge_tree",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["Greek", "Latin", "English"],
+      "languages": [
+        "Greek",
+        "Latin",
+        "English"
+      ],
       "archive_urls": [
         "https://archive.org/details/organonorlogica01arisgoog"
       ],
@@ -301,7 +358,10 @@
         }
       ],
       "parametric_target": "Binary genus-differentia tree generator.",
-      "cross_org_refs": ["geometor/aristotle", "geometor/proclus"],
+      "cross_org_refs": [
+        "geometor/aristotle",
+        "geometor/proclus"
+      ],
       "notes": "Visualized Aristotle's Categories as a nested dichotomous tree diagram."
     },
     {
@@ -314,7 +374,11 @@
       "order_kind": "knowledge_tree",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["Latin", "Catalan", "English"],
+      "languages": [
+        "Latin",
+        "Catalan",
+        "English"
+      ],
       "archive_urls": [
         "https://www.e-rara.ch/bau_1/content/titleinfo/1289460"
       ],
@@ -327,7 +391,10 @@
         }
       ],
       "parametric_target": "Parametric Llullian concentric combinatorial wheel SVG generator.",
-      "cross_org_refs": ["geometor/orders", "geometor/cusa"],
+      "cross_org_refs": [
+        "geometor/orders",
+        "geometor/cusa"
+      ],
       "notes": "Precursor to faceted combinatorics, Leibniz's Characteristica, and computing."
     },
     {
@@ -340,7 +407,10 @@
       "order_kind": "knowledge_tree",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["French", "Latin"],
+      "languages": [
+        "French",
+        "Latin"
+      ],
       "archive_urls": [
         "https://gallica.bnf.fr/ark:/12148/bpt6k708750"
       ],
@@ -353,7 +423,9 @@
         }
       ],
       "parametric_target": "Horizontal Ramist brace-tree SVG layout engine.",
-      "cross_org_refs": ["photon-platform/engelbart"],
+      "cross_org_refs": [
+        "photon-platform/engelbart"
+      ],
       "notes": "Transformed print layout into a spatial hierarchy of nested brackets."
     },
     {
@@ -366,7 +438,10 @@
       "order_kind": "knowledge_tree",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["English", "Latin"],
+      "languages": [
+        "English",
+        "Latin"
+      ],
       "archive_urls": [
         "https://archive.org/details/advancementoflea00bacouoft"
       ],
@@ -379,7 +454,9 @@
         }
       ],
       "parametric_target": "Baconian tripartite root tree mapped to Diderot (1751) and Dewey (1876).",
-      "cross_org_refs": ["geometor/aristotle"],
+      "cross_org_refs": [
+        "geometor/aristotle"
+      ],
       "notes": "Anchored the modern scientific encyclopedia tradition."
     },
     {
@@ -392,7 +469,9 @@
       "order_kind": "faceted_ontology",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [
         "https://archive.org/details/essaytowardsreal00wilk"
       ],
@@ -405,7 +484,9 @@
         }
       ],
       "parametric_target": "Wilkins 40-genus ontology tree and geometric real-character glyph synthesizer.",
-      "cross_org_refs": ["geometor/orders"],
+      "cross_org_refs": [
+        "geometor/orders"
+      ],
       "notes": "Extraordinary 17th-century Royal Society attempt at a self-describing universal ontology."
     },
     {
@@ -418,7 +499,10 @@
       "order_kind": "knowledge_tree",
       "rights_status": "public_domain",
       "stage": "stage_1_cataloged",
-      "languages": ["French", "English"],
+      "languages": [
+        "French",
+        "English"
+      ],
       "archive_urls": [
         "https://gallica.bnf.fr/ark:/12148/bpt6k50533b"
       ],
@@ -431,7 +515,9 @@
         }
       ],
       "parametric_target": "Full JSON tree & interactive SVG reconstruction of the 1751 Système figuré.",
-      "cross_org_refs": ["photon-platform/nelson"],
+      "cross_org_refs": [
+        "photon-platform/nelson"
+      ],
       "notes": "Paired Baconian tree taxonomy with non-hierarchical hypertextual cross-references (renvois)."
     },
     {
@@ -440,13 +526,15 @@
       "native_title": "Systema Naturae per Regna Tria Naturae",
       "author": "Carl Linnaeus",
       "year": "1735 / 1758",
-      "pillar": "knowledge-trees",
+      "pillar": "natural-taxonomies",
       "order_kind": "knowledge_tree",
       "rights_status": "public_domain",
-      "stage": "stage_1_cataloged",
-      "languages": ["Latin"],
+      "stage": "stage_5_parametric_modeled",
+      "languages": [
+        "Latin"
+      ],
       "archive_urls": [
-        "https://archive.org/details/mobot31753000798865"
+        "https://archive.org/details/mobot31753002972252"
       ],
       "drawing_plates": [
         {
@@ -457,7 +545,11 @@
         }
       ],
       "parametric_target": "Strict ranked-tree schema comparator (Kingdom–Species vs. IFC Spatial Containment).",
-      "cross_org_refs": ["geometor/thompson", "phiarchitect/holonica"],
+      "cross_org_refs": [
+        "geometor/orders",
+        "phi-WORKS/propagate",
+        "phi-WORKS/orders"
+      ],
       "notes": "Definitive archetype of ranked nested classification and standardized nomenclature."
     },
     {
@@ -470,7 +562,9 @@
       "order_kind": "systems_hierarchy",
       "rights_status": "copyrighted_reference",
       "stage": "stage_1_cataloged",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -481,7 +575,10 @@
         }
       ],
       "parametric_target": "Associative trail graph primitive contrasted with strict trees.",
-      "cross_org_refs": ["photon-platform/engelbart", "photon-platform/nelson"],
+      "cross_org_refs": [
+        "photon-platform/engelbart",
+        "photon-platform/nelson"
+      ],
       "notes": "Sparked the shift from static hierarchical filing to augmented associative trails."
     },
     {
@@ -494,7 +591,9 @@
       "order_kind": "systems_hierarchy",
       "rights_status": "copyrighted_reference",
       "stage": "stage_1_cataloged",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -505,7 +604,10 @@
         }
       ],
       "parametric_target": "Block-diagonal nearly-decomposable coupling matrix model.",
-      "cross_org_refs": ["phiarchitect/holonica", "phiarchitect/orders"],
+      "cross_org_refs": [
+        "phiarchitect/holonica",
+        "phiarchitect/orders"
+      ],
       "notes": "Foundational theoretical bridge connecting architectural modularity, biology, and information systems."
     },
     {
@@ -518,7 +620,9 @@
       "order_kind": "systems_hierarchy",
       "rights_status": "copyrighted_reference",
       "stage": "stage_1_cataloged",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -529,7 +633,9 @@
         }
       ],
       "parametric_target": "Holarchic bidirectional whole-part interface specification.",
-      "cross_org_refs": ["phiarchitect/holonica"],
+      "cross_org_refs": [
+        "phiarchitect/holonica"
+      ],
       "notes": "Resolves the false tension between rigid top-down hierarchy and autonomous components."
     },
     {
@@ -542,7 +648,9 @@
       "order_kind": "systems_hierarchy",
       "rights_status": "open_standard",
       "stage": "stage_5_parametric_modeled",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [
         "https://photon-platform.github.io/engelbart/",
         "https://photon-platform.github.io/nelson/"
@@ -556,7 +664,10 @@
         }
       ],
       "parametric_target": "Structural transform linking Purple Number outline paths, PMEST facets, and zzstructure cells.",
-      "cross_org_refs": ["photon-platform/engelbart", "photon-platform/nelson"],
+      "cross_org_refs": [
+        "photon-platform/engelbart",
+        "photon-platform/nelson"
+      ],
       "notes": "Live InterSphinx anchors already built inside photon-platform."
     },
     {
@@ -569,7 +680,9 @@
       "order_kind": "formal_grammar",
       "rights_status": "copyrighted_reference",
       "stage": "stage_1_cataloged",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -580,7 +693,9 @@
         }
       ],
       "parametric_target": "Relational vs. hierarchical schema comparison in the Structural Morphisms study.",
-      "cross_org_refs": ["geometor/orders"],
+      "cross_org_refs": [
+        "geometor/orders"
+      ],
       "notes": "Mathematical foundation of modern structured data organization."
     },
     {
@@ -593,7 +708,9 @@
       "order_kind": "faceted_ontology",
       "rights_status": "copyrighted_reference",
       "stage": "stage_5_parametric_modeled",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -604,7 +721,9 @@
         }
       ],
       "parametric_target": "LATCH organizing-axis tags integrated into the Cross-System Concordance.",
-      "cross_org_refs": ["phiarchitect/orders"],
+      "cross_org_refs": [
+        "phiarchitect/orders"
+      ],
       "notes": "Architect-turned-information-designer proving architecture and information share one organizing grammar."
     },
     {
@@ -617,7 +736,9 @@
       "order_kind": "formal_grammar",
       "rights_status": "copyrighted_reference",
       "stage": "stage_1_cataloged",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [],
       "drawing_plates": [
         {
@@ -628,7 +749,10 @@
         }
       ],
       "parametric_target": "Rule-production grammar spec bridging photon-platform/orders and phiarchitect/orders.",
-      "cross_org_refs": ["phiarchitect/orders", "geometor/orders"],
+      "cross_org_refs": [
+        "phiarchitect/orders",
+        "geometor/orders"
+      ],
       "notes": "Formalizes architectural drawing canons as generative production systems."
     },
     {
@@ -641,7 +765,9 @@
       "order_kind": "formal_grammar",
       "rights_status": "open_standard",
       "stage": "stage_5_parametric_modeled",
-      "languages": ["English"],
+      "languages": [
+        "English"
+      ],
       "archive_urls": [
         "https://www.w3.org/TR/skos-reference/"
       ],
@@ -654,8 +780,201 @@
         }
       ],
       "parametric_target": "SKOS JSON-LD exporter for LCC, Dewey, PMEST, and cross-org shelf concepts.",
-      "cross_org_refs": ["photon-platform/publish", "photon-platform/clerk"],
+      "cross_org_refs": [
+        "photon-platform/publish",
+        "photon-platform/clerk"
+      ],
       "notes": "Open web standard for machine-readable vocabularies and cross-classification mappings."
+    },
+    {
+      "slug": "haeckel-generelle-morphologie-kunstformen",
+      "title": "Tree of Life & Art Forms in Nature",
+      "native_title": "Generelle Morphologie (1866) / Kunstformen der Natur (1904)",
+      "author": "Ernst Haeckel",
+      "year": "1866 / 1904",
+      "pillar": "natural-taxonomies",
+      "order_kind": "knowledge_tree",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": [
+        "German"
+      ],
+      "archive_urls": [
+        "https://archive.org/details/kunstformenderna00haec"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "haeckel-monophyletic-tree-1866",
+          "title": "Monophyletischer Stammbaum der Organismen & Radiolaria Polyhedral Plates",
+          "capture_mode": "archival_plate",
+          "notes": "Bridges evolutionary phylogenetics directly to GEOMETOR icosahedral/radiolarian symmetry."
+        }
+      ],
+      "parametric_target": "Evolutionary tree node mapping bridging Linnaeus and Woese.",
+      "cross_org_refs": [
+        "geometor/orders",
+        "geometor/thompson"
+      ],
+      "notes": "Introduced the third kingdom Protista and iconic geometric plates of natural symmetry."
+    },
+    {
+      "slug": "woese-three-domains-cladistics",
+      "title": "Towards a Natural System of Organisms: Proposal for the Domains Archaea, Bacteria, and Eucarya",
+      "native_title": "PNAS Vol. 87 (1990) & Willi Hennig Phylogenetic Systematics (1950)",
+      "author": "Carl R. Woese, Otto Kandler & Mark L. Wheelis (with Willi Hennig)",
+      "year": "1950 / 1977 / 1990",
+      "pillar": "natural-taxonomies",
+      "order_kind": "knowledge_tree",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": [
+        "English"
+      ],
+      "archive_urls": [
+        "https://doi.org/10.1073/pnas.87.12.4576"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "woese-three-domain-tree",
+          "title": "Universal Ribosomal RNA Three-Domain Tree (Bacteria, Archaea, Eukarya)",
+          "capture_mode": "euclid_svg",
+          "notes": "Modeled side-by-side with Linnaeus 1735 in photon_platform.orders.models.nature."
+        }
+      ],
+      "parametric_target": "Executable 3-Domain cladistic tree & Linnaean comparator in models/nature.py.",
+      "cross_org_refs": [
+        "phi-WORKS/propagate",
+        "phi-WORKS/orders"
+      ],
+      "notes": "Replaced macroscopic three-kingdom intuition with universal molecular phylogeny."
+    },
+    {
+      "slug": "lavoisier-traite-elementaire-1789",
+      "title": "Elementary Treatise of Chemistry (Table of 33 Simple Substances)",
+      "native_title": "Traité Élémentaire de Chimie — Tableau des Substances Simples",
+      "author": "Antoine-Laurent de Lavoisier",
+      "year": "1789",
+      "pillar": "periodic-chemical-orders",
+      "order_kind": "formal_grammar",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": [
+        "French",
+        "English"
+      ],
+      "archive_urls": [
+        "https://archive.org/details/traitlmentaire01lavo"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "lavoisier-33-elements-table",
+          "title": "Four-Group Table of 33 Simple Substances (Gases, Non-Metals, Metals, Earths)",
+          "capture_mode": "archival_plate",
+          "notes": "First modern empirical list of chemical elements replacing the four classical elements."
+        }
+      ],
+      "parametric_target": "Historical precursor dataset to Mendeleev's 63-element 1869 table.",
+      "cross_org_refs": [
+        "geometor/orders"
+      ],
+      "notes": "Established operational element definition and systematic chemical nomenclature."
+    },
+    {
+      "slug": "chancourtois-vis-tellurique-1862",
+      "title": "Telluric Screw (3D Cylindrical Helical Order of Elements) & Newlands Law of Octaves",
+      "native_title": "Vis Tellurique (1862) / Law of Octaves (John Newlands, 1865)",
+      "author": "Alexandre-Émile Béguyer de Chancourtois & John A. R. Newlands",
+      "year": "1862 / 1865",
+      "pillar": "periodic-chemical-orders",
+      "order_kind": "systems_hierarchy",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": [
+        "French",
+        "English"
+      ],
+      "archive_urls": [
+        "https://gallica.bnf.fr/ark:/12148/bpt6k30114"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "vis-tellurique-3d-helix",
+          "title": "45-Degree Cylindrical Telluric Helix (Circumference 16 = Oxygen)",
+          "capture_mode": "euclid_svg",
+          "notes": "First true geometric/3D periodic plot; Newlands (1865) linked periodicity directly to musical octaves."
+        }
+      ],
+      "parametric_target": "Exact 3D helical coordinates telluric_helix_point() + SymPy bridge in geometor/orders.",
+      "cross_org_refs": [
+        "geometor/orders",
+        "harmonic-resonance/orders"
+      ],
+      "notes": "Directly links geometric helix symmetry and musical octave intervals to chemical periodicity."
+    },
+    {
+      "slug": "mendeleev-periodic-law",
+      "title": "The Periodic Law & Original Periodic Tables (1869 & 1871)",
+      "native_title": "Опытъ системы элементовъ (1869) / Die periodische Gesetzmässigkeit (1871)",
+      "author": "Dmitri Ivanovich Mendeleev",
+      "year": "1869 / 1871",
+      "pillar": "periodic-chemical-orders",
+      "order_kind": "formal_grammar",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": [
+        "Russian",
+        "German",
+        "English"
+      ],
+      "archive_urls": [
+        "https://archive.org/details/principlesofchem01menduoft",
+        "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_1869_periodic_table.png"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "mendeleev-1869-broadsheet",
+          "title": "1869 Russian Broadside & 1871 Annalen Tabelle II with Eka-Element Predictions",
+          "capture_mode": "archival_plate",
+          "notes": "Captured as live multi-book codex under docsrc/mendeleev_1869/."
+        }
+      ],
+      "parametric_target": "118-element IUPAC + Mendeleev prediction verifier in models/periodic.py.",
+      "cross_org_refs": [
+        "geometor/orders",
+        "harmonic-resonance/orders"
+      ],
+      "notes": "Turned element classification into a quantitative predictive law forecasting Sc, Ga, and Ge."
+    },
+    {
+      "slug": "janet-left-step-periodic-1928",
+      "title": "Left-Step Quantum Periodic Table & Madelung (n + l, n) Shell Order",
+      "native_title": "La classification hélicoïdale des éléments chimiques (1928)",
+      "author": "Charles Janet (with Henry Moseley 1913 & Erwin Madelung 1936)",
+      "year": "1913 / 1928 / 1936",
+      "pillar": "periodic-chemical-orders",
+      "order_kind": "formal_grammar",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": [
+        "French",
+        "English"
+      ],
+      "archive_urls": [
+        "https://archive.org/details/charles-janet-periodic-1928"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "janet-left-step-quantum-svg",
+          "title": "Left-Step 8-Period Quantum Table (2, 2, 8, 8, 18, 18, 32, 32 = 2k^2)",
+          "capture_mode": "euclid_svg",
+          "notes": "Reveals exact 2k^2 doubling symmetry across f, d, p, s blocks (He placed over Be)."
+        }
+      ],
+      "parametric_target": "Exact Madelung (n+l, n) subshell & Janet Left-Step SVG generator in models/periodic.py.",
+      "cross_org_refs": [
+        "geometor/orders"
+      ],
+      "notes": "Unifies atomic physics, tetrahedral numbers, and chemical periodicity in one symmetrical lattice."
     }
   ]
 }

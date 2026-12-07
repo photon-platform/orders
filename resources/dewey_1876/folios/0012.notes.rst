@@ -1,0 +1,4 @@
+:folio: 0012
+:page: p. 4
+
+Preface p. 4 (`0012.png`); notes omission of leading zeros in print (`31` for `031`) and the rule of most specific heading.

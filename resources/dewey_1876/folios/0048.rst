@@ -1,0 +1,9 @@
+:folio: 0048
+:page: p. 40
+:unit: subject_index/index_m_z
+:title: Relative Subject Index (M–Z)
+:language: en
+
+.. rubric:: Subject Index — p. 40 (Watering-places (613) — Zoroaster (295))
+
+Verified directly from scan `0048.png`: final page of the Subject Index ending cleanly with ``Weights and measures 389``, ``Wood engraving 761``, ``Writing 651``, ``Xylography 655``, ``Zodiac 521``, ``Zoology 590``, ``Zoroaster 295``.

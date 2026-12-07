@@ -1,0 +1,19 @@
+{
+  "folio": "0001",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0001.g1.png",
+      "type": "plate",
+      "bbox": [
+        26,
+        35,
+        1037,
+        1299
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "1869 Broadsheet \u2014 An Attempt at a System of Elements (Mendeleev, Table 1869)"
+    }
+  ]
+}

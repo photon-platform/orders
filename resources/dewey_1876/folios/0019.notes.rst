@@ -1,0 +1,4 @@
+:folio: 0019
+:page: p. 11
+
+Folio `0019.png` (p. 11) displaying Dewey's nine named classes (100–900); Class 0 is reserved implicitly for General Works.

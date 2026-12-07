@@ -19,7 +19,18 @@ Classic information orders, library classification systems (**Library of Congres
 - `src/photon_platform/orders/catalog.py` — Typed `ShelfCatalog`, `OrderWork`, and `DrawingPlateSpec` JSON loader and validator.
 - `src/photon_platform/orders/harvester.py` — Polite SHA-256 archival downloader writing raw public-domain / open-standard files into git-ignored `resources/mirror/` and tracked `resources/provenance.json`.
 - `src/photon_platform/orders/parametric.py` — Executable **Library of Congress Classification (LCC)** 21-class model, call-number parser & shelf-order sort key, **Mount Angel Abbey Library** architectural-to-LCC stack map (`MOUNT_ANGEL_SHELF_MAP`), **Dewey 1876** ten-class table, **Ranganathan PMEST** facet synthesizer, six-order concordance, W3C **SKOS JSON-LD** exporter, and SVG morphology diagram generator.
-- `docsrc/` — Sphinx Foundation portal documenting the 6-stage process (`docsrc/process/`), 24-work canon (`docsrc/canon/`), and LCC / Mount Angel / PMEST / concordance studies (`docsrc/studies/`).
+- `docsrc/` — Sphinx Foundation portal documenting the 24-work canon (`docsrc/canon/`), LCC / Mount Angel / PMEST / concordance studies (`docsrc/studies/`), usage, and demos.
+
+### Six-Stage Orders Protocol v1.0 (Internal Workflow)
+
+| Stage | Status Tag | Tooling | Gate |
+| :--- | :--- | :--- | :--- |
+| 0. Discovery & Shelf Entry | `stage_1_cataloged` | `resources/shelf.json` + `catalog.py` | Record metadata, pillar, `order_kind`, `rights_status`, archival URLs, plates, and parametric target. |
+| 1. Archival Mirroring | `stage_2_mirrored` | `harvester.py` / `clerk gather url` | Mirror PD & open-standard sources into git-ignored `resources/mirror/<slug>/` with SHA-256 ledger in `resources/provenance.json`. |
+| 2. Folio Ingestion | `stage_2_mirrored` | `publish folio-ingest` + `publish folio-links --optimize-scans` | Render 300-DPI `<NNNN>.png` scans and classify folios/charts in `structure_map.json`. |
+| 3. Vision Transcription & Diagrams | `stage_3_folios_vetted` | Multimodal vision + `publish folio` | Never rely on PDF OCR; capture trees and charts as calibrated `.euclid-graphic` SVGs. |
+| 4. Codex Compilation | `stage_4_codex_live` | `publish assemble` + `publish build` | Compile multi-track `:layout: book` codices where warranted. |
+| 5. Parametric Modeling & SKOS | `stage_5_parametric_modeled` | `src/photon_platform/orders/parametric.py` | Compile schedules and facet grammars into Python parsers, concordances, and W3C SKOS JSON-LD. |
 
 ---
 

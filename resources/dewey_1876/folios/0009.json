@@ -1,0 +1,19 @@
+{
+  "folio": "0009",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0009.g1.png",
+      "type": "title_page",
+      "bbox": [
+        82,
+        62,
+        1648,
+        2534
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Title Page \u2014 A Classification and Subject Index, Amherst, Mass., 1876 (f. 0009)"
+    }
+  ]
+}

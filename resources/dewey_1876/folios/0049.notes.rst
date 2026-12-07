@@ -1,0 +1,4 @@
+:folio: 0049
+:page: p. 41
+
+Folio `0049.png` (p. 41, signature `6`): Dewey's concise cataloguing code introducing metric decimeter book heights.

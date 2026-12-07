@@ -1,0 +1,1 @@
+Complete 1876 Amherst schedule for Class Philosophy (100–199) (75 assigned headings and 25 blank reserved slots), vision-verified from folio ``0022`` and queryable via ``photon_platform.orders.models.dewey_1876``.

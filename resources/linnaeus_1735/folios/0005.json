@@ -1,0 +1,19 @@
+{
+  "folio": "0005",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0005.g1.png",
+      "type": "plate",
+      "bbox": [
+        0,
+        0,
+        2151,
+        2843
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Regnum Lapideum \u2014 Broadsheet Table (Right Sheet) (Linnaeus, Leiden, 1735 \u2014 f. 2v (Right))"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+:folio: 0008
+:page: f. 4r (Left)
+:unit: 02_regnum_vegetabile/table_vegetabile
+:title: Regnum Vegetabile — Broadsheet Table (Classes A–Z)
+:language: la
+
+.. rubric:: CAROLI LINNÆI — REGNUM VEGETABILE (Classes A–M)
+
+Classes A–M secundum numerum staminum (I–XIII): ``A. MONANDRIA`` (1) · ``B. DIANDRIA`` (2) · ``C. TRIANDRIA`` (3) · ``D. TETRANDRIA`` (4) · ``E. PENTANDRIA`` (5) · ``F. HEXANDRIA`` (6) · ``G. HEPTANDRIA`` (7) · ``H. OCTANDRIA`` (8) · ``I. ENNEANDRIA`` (9) · ``K. DECANDRIA`` (10) · ``L. DODECANDRIA`` (12) · ``M. ICOSANDRIA`` (20+ calyci adnata). Ad sinistram tabula *AUCTORES Systematici allegati* (Boerhaave, Caesalpinus, Dillenius, Gronovius, Ray, Tournefort, Vaillant).

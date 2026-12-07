@@ -1,0 +1,16 @@
+:folio: 0004
+:page: f. 2r (Left)
+:unit: 01_regnum_lapideum/table_lapideum
+:title: Regnum Lapideum — Broadsheet Table (Petrae, Minerae, Fossilia)
+:language: la
+
+.. rubric:: CAROLI LINNÆI — REGNUM LAPIDEUM (Pars I: I. PETRÆ & II. MINERÆ)
+
+- **Classis I. PETRÆ** (*Lapides simplices*, metallurgis *Bergarter*):
+  1. *Apyri* (*Asbestus, Amiantus, Ollaris, Talcum, Mica*)
+  2. *Calcarii* (*Schistus, Spatum, Marmor*)
+  3. *Vitrescentes* (*Cos, Silex, Quartzum*)
+- **Classis II. MINERÆ** (*Lapides compositi*, *Malmarter*):
+  1. *Salia* (*Nitrum* prismatica hexaedra, *Muria* tessulata hexaedra, *Alumen* octaedra, *Vitriolum* rhomboidea dodecaedra)
+  2. *Sulphura* (*Electrum, Bitumen, Pyrites, Arsenicum*)
+  3. *Mercurialia* / *Metalla* (*Hydrargyrum, Stibium, Zincum, Vismutum, Stannum, Plumbum, Ferrum, Cuprum, Argentum, Aurum*)

@@ -1,0 +1,7 @@
+:folio: 0011
+:page: p. 3
+:unit: front_matter/preface
+:title: Preface (Amherst College Library, June 10, 1876)
+:language: en
+
+**Preface (p. 3) — Decimal Division & Relative Location:** Explains the division of the library into nine numbered main classes (1–9) plus Class 0 for general works, each subdivided into nine divisions and nine sections to yield 1,000 three-digit subject addresses. Introduces ``513`` (*Geometry*: Class 5 Natural Science, Division 1 Mathematics, Section 3 Geometry) as the archetype of decimal classification.

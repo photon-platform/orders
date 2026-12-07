@@ -1,0 +1,9 @@
+:folio: 0032
+:page: p. 24
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 24 (Ancient art — Bible)
+
+Covers ``Architecture 720``, ``Arithmetic 511``, ``Astronomy 520``, ``Bibliography 10``, and ``Bible 220``.

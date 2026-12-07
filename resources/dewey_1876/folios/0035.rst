@@ -1,0 +1,9 @@
+:folio: 0035
+:page: p. 27
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 27 (Customs and duties (337) — Education, philology (407))
+
+Verified directly from scan `0035.png`: ``Daguerreotype 772``, ``Darwinism 575``, ``Decimal system 511``, ``Descriptive geometry 744``, ``Differential calculus 517``, ``Dynamics 531``, ``Education 370``.

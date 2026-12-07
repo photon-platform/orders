@@ -1,0 +1,7 @@
+:folio: 0017
+:page: p. 9
+:unit: front_matter/preface
+:title: Preface (Amherst College Library, June 10, 1876)
+:language: en
+
+**Preface (p. 9) — Pamphlets, Clippings & Three-Year Amherst Trial (1873–1876):** Extends decimal numbering directly to uncatalogued pamphlets, newspaper clipping envelopes, and personal *Index-Rerum* note slips. Reports three years of live trial at Amherst College Library since 1873 with continuous faculty consultation.

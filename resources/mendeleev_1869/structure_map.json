@@ -1,0 +1,84 @@
+{
+  "schema": "geometor.scriptorium.structure_map.v1",
+  "edition": "mendeleev_1869",
+  "book_docsrc": "mendeleev_1869",
+  "witness": "Dmitri Mendeleev, 1869 Russian Broadside & 1871 Annalen der Chemie Tabelle II (Public Domain)",
+  "total_folios": 3,
+  "collections": [
+    {
+      "path": "",
+      "type": "book",
+      "navigation": "header",
+      "title": "The Periodic Law of Chemical Elements (1869\u20131871)",
+      "book_title": "The Periodic Law of Chemical Elements",
+      "book_subtitle": "\u041e\u043f\u044b\u0442\u044a \u0441\u0438\u0441\u0442\u0435\u043c\u044b \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u043e\u0432\u044a (1869) & Die periodische Gesetzm\u00e4ssigkeit (1871)",
+      "author": "Dmitri Ivanovich Mendeleev",
+      "year": "1869",
+      "year_label": "St. Petersburg, 1869\u20131871",
+      "languages": "English \u00b7 Russian \u00b7 German",
+      "tracks": "English: index | Summary: summary",
+      "nav_title": "Mendeleev (1869)",
+      "breadcrumb_title": "Mendeleev (1869)",
+      "order": 3,
+      "kicker": "Chemical Order \u00b7 1869\u20131871",
+      "excerpt": "Dmitri Mendeleev's original 1869 Russian periodic broadside and 1871 German eight-group Annalen table predicting ekaboron (Sc), eka-aluminium (Ga), and ekasilicon (Ge), paired with an exact 118-element Madelung/Janet quantum model.",
+      "card_image": "tables/table_1869_russian/0001.g1.png",
+      "media_style": "dark-plate",
+      "featured": "true",
+      "title_page_lines": [
+        "**\u041e\u041f\u042b\u0422\u042a \u0421\u0418\u0421\u0422\u0415\u041c\u042b \u042d\u041b\u0415\u041c\u0415\u041d\u0422\u041e\u0412\u042a** (St. Petersburg, 17 February / 1 March 1869)",
+        "*Die periodische Gesetzm\u00e4ssigkeit der chemischen Elemente* (1871)",
+        "|",
+        "Dmitri Ivanovich Mendeleev (1834\u20131907)"
+      ],
+      "intro": [
+        "In February 1869 Dmitri Mendeleev arranged the 63 known chemical elements by atomic weight and chemical valence, leaving bold vacancies for undiscovered elements whose atomic weights and properties he predicted quantitatively.",
+        "This edition preserves both the original 1869 Russian vertical-period broadside and the mature 1871 eight-group horizontal table (``Tabelle II``), paired with our executable 118-element Madelung/Janet quantum engine and 3D *Vis Tellurique* helix in :doc:`/studies/index`."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "tables",
+      "title": "Primary Archival Periodic Tables (1869 & 1871)",
+      "nav_title": "Archival Tables",
+      "order": 1,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "The 1869 Russian prototype broadsheet (vertical periods) and the 1871 German Annalen eight-group synthesis with hydride/oxide valence headers.",
+      "intro": "Mendeleev's rapid two-year evolution from his 1869 St. Petersburg broadsheet to the canonical 1871 eight-group short-form periodic table.",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "folios": {
+    "0001": {
+      "kind": "body",
+      "page": "Table 1869",
+      "unit": "tables/table_1869_russian",
+      "order": 1,
+      "title": "1869 Broadsheet \u2014 An Attempt at a System of Elements",
+      "orig_title": "\u041e\u043f\u044b\u0442\u044a \u0441\u0438\u0441\u0442\u0435\u043c\u044b \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u043e\u0432\u044a (1869)",
+      "language": "ru"
+    },
+    "0002": {
+      "kind": "body",
+      "page": "Tabelle II (1871)",
+      "unit": "tables/table_1871_german",
+      "order": 2,
+      "title": "1871 Annalen der Chemie \u2014 Tabelle II (Eight-Group Periodic Law)",
+      "orig_title": "Tabelle II \u2014 Die periodische Gesetzm\u00e4ssigkeit (1871)",
+      "language": "de"
+    },
+    "0003": {
+      "kind": "body",
+      "page": "Tabelle II Detail (1871)",
+      "unit": "tables/table_1871_detail",
+      "order": 3,
+      "title": "1871 Tabelle II \u2014 High-Contrast Valence & Vacancy Study",
+      "orig_title": "Tabelle II \u2014 Gruppen I\u2013VIII und Reihen 1\u201312",
+      "language": "de"
+    }
+  }
+}

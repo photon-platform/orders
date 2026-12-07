@@ -25,6 +25,9 @@ docsrc/.doctrees/
 
 # Archival reference PDFs, mirrors & raster folio scans (never tracked in git)
 *.pdf
+resources/**/pdfs/
+resources/**/extracted_text/
+resources/**/extracted_graphics/
 resources/mirror/
 resources/**/scans/*.png
 resources/**/scans/*.jpg

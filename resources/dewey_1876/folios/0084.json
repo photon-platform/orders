@@ -1,0 +1,19 @@
+{
+  "folio": "0084",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0084.g1.png",
+      "type": "plate",
+      "bbox": [
+        52,
+        91,
+        1648,
+        2552
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "1876 Call for a Library Conference with handwritten October 4-6 note (f. 0084)"
+    }
+  ]
+}

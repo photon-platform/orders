@@ -1,0 +1,9 @@
+:folio: 0031
+:page: p. 23
+:unit: subject_index/index_a_l
+:title: Relative Subject Index (A–L)
+:language: en
+
+.. rubric:: Subject Index — p. 23 (Aborigines No. Am. (970) — Ancient architecture (722))
+
+Opens with Dewey's famous instruction: *Find the subject in this Alphabetical INDEX; The number following it is its Class Number.* Sample anchors: ``Acoustics 535``, ``Alchemy 540``, ``Algebra 512``, ``Amherst College 378``, ``Analytical geometry 516``, ``Ancient architecture 722``.

@@ -1,0 +1,19 @@
+{
+  "folio": "0004",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0004.g1.png",
+      "type": "plate",
+      "bbox": [
+        5,
+        0,
+        2196,
+        2843
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Regnum Lapideum \u2014 Broadsheet Table (Petrae, Minerae, Fossilia) (Linnaeus, Leiden, 1735 \u2014 f. 2r (Left))"
+    }
+  ]
+}

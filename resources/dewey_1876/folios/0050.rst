@@ -1,0 +1,11 @@
+:folio: 0050
+:page: p. 42
+:unit: subject_index/explanations
+:title: Explanations & Cataloguing Rules
+:language: en
+
+.. rubric:: EXPLANATIONS (p. 42)
+
+- **Anonymous Works, Commentaries & Bible:** Anonymous works and periodicals enter under first non-article word; commentaries with text under the original work; the Bible or any part under ``Bible``.
+- **Vernacular Names & Cross-References:** Vernacular surnames follow national prefix conventions; sovereigns, friars, and canonized persons enter under forename. Names in **full face type** denote ruling headings.
+- **Typographic Conventions:** Dashes mark omitted headings or inclusive ranges; ``?`` marks *probably*; brackets mark editorial additions; German umlauts ``ä, ö, ü`` render ``ae, oe, ue``; all dates and numbers use **Arabic numerals**.

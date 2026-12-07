@@ -1,0 +1,19 @@
+{
+  "folio": "0019",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0019.g1.png",
+      "type": "plate",
+      "bbox": [
+        62,
+        62,
+        1648,
+        2304
+      ],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Dewey 1876 Nine Main Classes Table (p. 11, f. 0019)"
+    }
+  ]
+}

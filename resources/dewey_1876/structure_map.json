@@ -1,0 +1,675 @@
+{
+  "schema": "geometor.scriptorium.structure_map.v1",
+  "edition": "dewey_1876",
+  "book_docsrc": "dewey_1876",
+  "witness": "Internet Archive classificationan00dewerich \u2014 UC Berkeley proof copy (J. C. Rowell) of Melvil Dewey, Amherst, 1876",
+  "total_folios": 90,
+  "collections": [
+    {
+      "path": "",
+      "type": "book",
+      "navigation": "header",
+      "title": "A Classification and Subject Index (Amherst, 1876)",
+      "book_title": "A Classification and Subject Index (1876)",
+      "book_subtitle": "For Cataloguing and Arranging the Books and Pamphlets of a Library",
+      "author": "Melvil Dewey",
+      "year": "1876",
+      "year_label": "Amherst, Mass., 1876",
+      "languages": "English",
+      "tracks": "English: index | Summary: summary",
+      "nav_title": "Dewey (1876)",
+      "breadcrumb_title": "Dewey (1876)",
+      "order": 1,
+      "kicker": "Library Classification \u00b7 1876",
+      "excerpt": "Melvil Dewey's landmark 42-page Amherst first edition (UC Berkeley proof copy) introducing relative decimal addressing across 1,000 three-digit sections (000\u2013999) plus the bound 1876 Call for a Library Conference.",
+      "card_image": "front_matter/proof_and_title/0009.g1.png",
+      "media_style": "dark-plate",
+      "featured": "true",
+      "title_page_lines": [
+        "**A CLASSIFICATION AND SUBJECT INDEX**",
+        "FOR CATALOGUING AND ARRANGING THE BOOKS AND PAMPHLETS OF A LIBRARY",
+        "|",
+        "Amherst, Mass. \u00b7 1876 (UC Berkeley Proof Witness ``classificationan00dewerich``)"
+      ],
+      "intro": [
+        "Published anonymously at Amherst College in June 1876, Melvil Dewey's 42-page pamphlet severed library shelf order from fixed physical alcoves and replaced it with relative decimal subject addressing.",
+        "This edition captures the UC Berkeley proof copy signed by Librarian J. C. Rowell \u2014 complete with all 1,000 vision-verified three-digit sections (``000``\u2013``999``), historic librarian marginalia, and the bound 1876 *Call for a Library Conference* founding the American Library Association \u2014 paired with the executable 1,000-class JSON/Python model in ``photon_platform.orders.models.dewey_1876``."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "front_matter",
+      "title": "Proof Wrapper, Title Page & Preface",
+      "nav_title": "Front Matter",
+      "order": 1,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Dewey's proof notice signed by J. C. Rowell, the anonymous 1876 Amherst title page, and the 8-page Preface explaining relative location (using Geometry 513.11) and mnemonic decimals.",
+      "intro": "Dewey's eight-page Preface lays out the theoretical and practical foundation of relative decimal location, acknowledging C. A. Cutter, John Fiske, Natale Battezzati, and W. T. Harris's inverted Baconian order.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "schedules",
+      "title": "The One Thousand Decimal Sections (000\u2013999)",
+      "nav_title": "Schedules (000\u2013999)",
+      "order": 2,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Complete vision-verified transcription of the 10 Main Classes, 100 Divisions, and all 1,000 three-digit sections (927 assigned + 73 blank reserved slots) from folios 0019\u20130030.",
+      "intro": "Every century of Dewey's 1876 schedule fits onto a single two-column page (pp. 13\u201322), transcribed faithfully from the 300-DPI scans and mirrored in ``classes_1876.json``.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "subject_index",
+      "title": "Relative Subject Index & Cataloguing Explanations",
+      "nav_title": "Subject Index",
+      "order": 3,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Dewey's alphabetical Relative Subject Index (pp. 23\u201340, A\u2013Z) resolving subjects directly to three-digit class numbers, followed by the two-page cataloguing rules and metric decimeter book-height scale (pp. 41\u201342).",
+      "intro": "Dewey regarded the alphabetical Subject Index \u2014 uniting every aspect of a topic under a single alphabet pointing directly to numeric classes \u2014 as the decisive practical breakthrough of the 1876 edition.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "appendix",
+      "title": "Bound Witness \u2014 1876 Call for a Library Conference",
+      "nav_title": "1876 ALA Call",
+      "order": 4,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Rare printed circular bound into the UC Berkeley proof copy summoning American librarians to Philadelphia in October 1876 (founding the American Library Association), signed by Justin Winsor, C. A. Cutter, Wm. F. Poole, and Melvil Dewey.",
+      "intro": "Bound into the rear leaves of the UC Berkeley witness (folios 0084\u20130085), this circular marks the birth of the American Library Association in October 1876.",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "page": "Binding 1",
+      "title": "Binding / Wrapper"
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "page": "Binding 2",
+      "title": "Binding / Wrapper"
+    },
+    "0003": {
+      "kind": "blank",
+      "page": "Blank 3",
+      "title": "Blank Leaf"
+    },
+    "0004": {
+      "kind": "blank",
+      "page": "Blank 4",
+      "title": "Blank Leaf"
+    },
+    "0005": {
+      "kind": "blank",
+      "page": "Blank 5",
+      "title": "Blank Leaf"
+    },
+    "0006": {
+      "kind": "blank",
+      "page": "Blank 6",
+      "title": "Blank Leaf"
+    },
+    "0007": {
+      "kind": "frontmatter",
+      "page": "Proof Cover",
+      "unit": "front_matter/proof_and_title",
+      "order": 1,
+      "title": "Proof Wrapper & Title Page (Amherst, 1876)",
+      "language": "en"
+    },
+    "0008": {
+      "kind": "blank",
+      "page": "Blank 8",
+      "title": "Blank Leaf"
+    },
+    "0009": {
+      "kind": "frontmatter",
+      "page": "p. [1] Title",
+      "unit": "front_matter/proof_and_title",
+      "order": 1,
+      "title": "Title Page \u2014 Amherst, 1876",
+      "language": "en"
+    },
+    "0010": {
+      "kind": "blank",
+      "page": "Blank 10",
+      "title": "Blank Leaf"
+    },
+    "0011": {
+      "kind": "frontmatter",
+      "page": "p. 3",
+      "unit": "front_matter/preface",
+      "order": 2,
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "language": "en"
+    },
+    "0012": {
+      "kind": "frontmatter",
+      "page": "p. 4",
+      "unit": "front_matter/preface",
+      "order": 2,
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "language": "en"
+    },
+    "0013": {
+      "kind": "frontmatter",
+      "page": "p. 5",
+      "unit": "front_matter/preface",
+      "order": 2,
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "language": "en"
+    },
+    "0014": {
+      "kind": "frontmatter",
+      "page": "p. 6",
+      "unit": "front_matter/preface",
+      "order": 2,
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "language": "en"
+    },
+    "0015": {
+      "kind": "frontmatter",
+      "page": "p. 7",
+      "unit": "front_matter/preface",
+      "order": 2,
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "language": "en"
+    },
+    "0016": {
+      "kind": "frontmatter",
+      "page": "p. 8",
+      "unit": "front_matter/preface",
+      "order": 2,
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "language": "en"
+    },
+    "0017": {
+      "kind": "frontmatter",
+      "page": "p. 9",
+      "unit": "front_matter/preface",
+      "order": 2,
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "language": "en"
+    },
+    "0018": {
+      "kind": "frontmatter",
+      "page": "p. 10",
+      "unit": "front_matter/preface",
+      "order": 2,
+      "title": "Preface (Amherst College Library, June 10, 1876)",
+      "language": "en"
+    },
+    "0019": {
+      "kind": "body",
+      "page": "p. 11",
+      "unit": "schedules/classes_and_divisions",
+      "order": 1,
+      "title": "Main Classes & One Hundred Divisions",
+      "language": "en"
+    },
+    "0020": {
+      "kind": "body",
+      "page": "p. 12",
+      "unit": "schedules/classes_and_divisions",
+      "order": 1,
+      "title": "One Hundred Divisions (000\u2013990)",
+      "language": "en"
+    },
+    "0021": {
+      "kind": "body",
+      "page": "p. 13",
+      "unit": "schedules/class_000",
+      "order": 2,
+      "title": "Class General Works (000\u2013099)",
+      "language": "en"
+    },
+    "0022": {
+      "kind": "body",
+      "page": "p. 14",
+      "unit": "schedules/class_100",
+      "order": 3,
+      "title": "Class Philosophy (100\u2013199)",
+      "language": "en"
+    },
+    "0023": {
+      "kind": "body",
+      "page": "p. 15",
+      "unit": "schedules/class_200",
+      "order": 4,
+      "title": "Class Theology (200\u2013299)",
+      "language": "en"
+    },
+    "0024": {
+      "kind": "body",
+      "page": "p. 16",
+      "unit": "schedules/class_300",
+      "order": 5,
+      "title": "Class Sociology (300\u2013399)",
+      "language": "en"
+    },
+    "0025": {
+      "kind": "body",
+      "page": "p. 17",
+      "unit": "schedules/class_400",
+      "order": 6,
+      "title": "Class Philology (400\u2013499)",
+      "language": "en"
+    },
+    "0026": {
+      "kind": "body",
+      "page": "p. 18",
+      "unit": "schedules/class_500",
+      "order": 7,
+      "title": "Class Natural Science (500\u2013599)",
+      "language": "en"
+    },
+    "0027": {
+      "kind": "body",
+      "page": "p. 19",
+      "unit": "schedules/class_600",
+      "order": 8,
+      "title": "Class Useful Arts (600\u2013699)",
+      "language": "en"
+    },
+    "0028": {
+      "kind": "body",
+      "page": "p. 20",
+      "unit": "schedules/class_700",
+      "order": 9,
+      "title": "Class Fine Arts (700\u2013799)",
+      "language": "en"
+    },
+    "0029": {
+      "kind": "body",
+      "page": "p. 21",
+      "unit": "schedules/class_800",
+      "order": 10,
+      "title": "Class Literature (800\u2013899)",
+      "language": "en"
+    },
+    "0030": {
+      "kind": "body",
+      "page": "p. 22",
+      "unit": "schedules/class_900",
+      "order": 11,
+      "title": "Class History (900\u2013999)",
+      "language": "en"
+    },
+    "0031": {
+      "kind": "body",
+      "page": "p. 23",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0032": {
+      "kind": "body",
+      "page": "p. 24",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0033": {
+      "kind": "body",
+      "page": "p. 25",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0034": {
+      "kind": "body",
+      "page": "p. 26",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0035": {
+      "kind": "body",
+      "page": "p. 27",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0036": {
+      "kind": "body",
+      "page": "p. 28",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0037": {
+      "kind": "body",
+      "page": "p. 29",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0038": {
+      "kind": "body",
+      "page": "p. 30",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0039": {
+      "kind": "body",
+      "page": "p. 31",
+      "unit": "subject_index/index_a_l",
+      "order": 1,
+      "title": "Relative Subject Index (A\u2013L)",
+      "language": "en"
+    },
+    "0040": {
+      "kind": "body",
+      "page": "p. 32",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0041": {
+      "kind": "body",
+      "page": "p. 33",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0042": {
+      "kind": "body",
+      "page": "p. 34",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "p. 35",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0044": {
+      "kind": "body",
+      "page": "p. 36",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0045": {
+      "kind": "body",
+      "page": "p. 37",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "p. 38",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0047": {
+      "kind": "body",
+      "page": "p. 39",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0048": {
+      "kind": "body",
+      "page": "p. 40",
+      "unit": "subject_index/index_m_z",
+      "order": 2,
+      "title": "Relative Subject Index (M\u2013Z)",
+      "language": "en"
+    },
+    "0049": {
+      "kind": "backmatter",
+      "page": "p. 41",
+      "unit": "subject_index/explanations",
+      "order": 3,
+      "title": "Explanations & Cataloguing Rules",
+      "language": "en"
+    },
+    "0050": {
+      "kind": "backmatter",
+      "page": "p. 42",
+      "unit": "subject_index/explanations",
+      "order": 3,
+      "title": "Explanations & Cataloguing Rules",
+      "language": "en"
+    },
+    "0051": {
+      "kind": "archive_boilerplate",
+      "page": "Binding 51",
+      "title": "Binding / Wrapper"
+    },
+    "0052": {
+      "kind": "archive_boilerplate",
+      "page": "Binding 52",
+      "title": "Binding / Wrapper"
+    },
+    "0053": {
+      "kind": "blank",
+      "page": "Blank 53",
+      "title": "Blank Leaf"
+    },
+    "0054": {
+      "kind": "blank",
+      "page": "Blank 54",
+      "title": "Blank Leaf"
+    },
+    "0055": {
+      "kind": "blank",
+      "page": "Blank 55",
+      "title": "Blank Leaf"
+    },
+    "0056": {
+      "kind": "blank",
+      "page": "Blank 56",
+      "title": "Blank Leaf"
+    },
+    "0057": {
+      "kind": "blank",
+      "page": "Blank 57",
+      "title": "Blank Leaf"
+    },
+    "0058": {
+      "kind": "blank",
+      "page": "Blank 58",
+      "title": "Blank Leaf"
+    },
+    "0059": {
+      "kind": "blank",
+      "page": "Blank 59",
+      "title": "Blank Leaf"
+    },
+    "0060": {
+      "kind": "blank",
+      "page": "Blank 60",
+      "title": "Blank Leaf"
+    },
+    "0061": {
+      "kind": "blank",
+      "page": "Blank 61",
+      "title": "Blank Leaf"
+    },
+    "0062": {
+      "kind": "blank",
+      "page": "Blank 62",
+      "title": "Blank Leaf"
+    },
+    "0063": {
+      "kind": "blank",
+      "page": "Blank 63",
+      "title": "Blank Leaf"
+    },
+    "0064": {
+      "kind": "blank",
+      "page": "Blank 64",
+      "title": "Blank Leaf"
+    },
+    "0065": {
+      "kind": "blank",
+      "page": "Blank 65",
+      "title": "Blank Leaf"
+    },
+    "0066": {
+      "kind": "blank",
+      "page": "Blank 66",
+      "title": "Blank Leaf"
+    },
+    "0067": {
+      "kind": "blank",
+      "page": "Blank 67",
+      "title": "Blank Leaf"
+    },
+    "0068": {
+      "kind": "blank",
+      "page": "Blank 68",
+      "title": "Blank Leaf"
+    },
+    "0069": {
+      "kind": "blank",
+      "page": "Blank 69",
+      "title": "Blank Leaf"
+    },
+    "0070": {
+      "kind": "blank",
+      "page": "Blank 70",
+      "title": "Blank Leaf"
+    },
+    "0071": {
+      "kind": "blank",
+      "page": "Blank 71",
+      "title": "Blank Leaf"
+    },
+    "0072": {
+      "kind": "blank",
+      "page": "Blank 72",
+      "title": "Blank Leaf"
+    },
+    "0073": {
+      "kind": "blank",
+      "page": "Blank 73",
+      "title": "Blank Leaf"
+    },
+    "0074": {
+      "kind": "blank",
+      "page": "Blank 74",
+      "title": "Blank Leaf"
+    },
+    "0075": {
+      "kind": "blank",
+      "page": "Blank 75",
+      "title": "Blank Leaf"
+    },
+    "0076": {
+      "kind": "blank",
+      "page": "Blank 76",
+      "title": "Blank Leaf"
+    },
+    "0077": {
+      "kind": "blank",
+      "page": "Blank 77",
+      "title": "Blank Leaf"
+    },
+    "0078": {
+      "kind": "blank",
+      "page": "Blank 78",
+      "title": "Blank Leaf"
+    },
+    "0079": {
+      "kind": "blank",
+      "page": "Blank 79",
+      "title": "Blank Leaf"
+    },
+    "0080": {
+      "kind": "blank",
+      "page": "Blank 80",
+      "title": "Blank Leaf"
+    },
+    "0081": {
+      "kind": "blank",
+      "page": "Blank 81",
+      "title": "Blank Leaf"
+    },
+    "0082": {
+      "kind": "blank",
+      "page": "Blank 82",
+      "title": "Blank Leaf"
+    },
+    "0083": {
+      "kind": "blank",
+      "page": "Blank 83",
+      "title": "Blank Leaf"
+    },
+    "0084": {
+      "kind": "backmatter",
+      "page": "Circular [1]",
+      "unit": "appendix/library_conference_1876",
+      "order": 1,
+      "title": "1876 Call for a Library Conference (Founding of the ALA)",
+      "language": "en"
+    },
+    "0085": {
+      "kind": "backmatter",
+      "page": "Circular [2]",
+      "unit": "appendix/library_conference_1876",
+      "order": 1,
+      "title": "1876 Call for a Library Conference (Signatories)",
+      "language": "en"
+    },
+    "0086": {
+      "kind": "blank",
+      "page": "Blank 86",
+      "title": "Blank Leaf"
+    },
+    "0087": {
+      "kind": "blank",
+      "page": "Blank 87",
+      "title": "Blank Leaf"
+    },
+    "0088": {
+      "kind": "blank",
+      "page": "Blank 88",
+      "title": "Blank Leaf"
+    },
+    "0089": {
+      "kind": "blank",
+      "page": "Blank 89",
+      "title": "Blank Leaf"
+    },
+    "0090": {
+      "kind": "archive_boilerplate",
+      "page": "Binding 90",
+      "title": "Binding / Wrapper"
+    }
+  }
+}

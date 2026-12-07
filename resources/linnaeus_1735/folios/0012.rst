@@ -1,0 +1,12 @@
+:folio: 0012
+:page: f. 6r (Left)
+:unit: 03_regnum_animale/table_animale
+:title: Regnum Animale — Broadsheet Table & Paradoxa
+:language: la
+
+.. rubric:: CAROLI LINNÆI — REGNUM ANIMALE (Classes I–III & PARADOXA)
+
+- **I. QUADRUPEDIA** (*Corpus hirsutum, Pedes quatuor, Feminae viviparae, lactiferae*): *Anthropomorpha* (**Homo — Nosce te ipsum**, *Simia*, *Bradypus*), *Ferae*, *Glires*, *Jumenta*, *Pecora*.
+- **II. AVES** (*Corpus plumosum, Alae duae, Pedes duo, Rostrum osseum*): *Accipitres, Picae, Macrorhynchae, Anseres, Scolopaces, Gallinae, Passeres*.
+- **III. AMPHIBIA** (*Corpus nudum vel squamosum*): *Serpentia* (*Testudo, Rana, Lacerta, Anguis*).
+- **PARADOXA**: *Hydra* (fraus Hamburgensis), *Rana-Piscis*, *Monoceros* (dentis Narwhali), *Pelecanus*, *Satyrus*, *Borometz*, *Phoenix*, *Bernicla*, *Draco*, *Automa Mortis*.

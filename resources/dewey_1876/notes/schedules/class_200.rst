@@ -1,0 +1,1 @@
+Folio `0023.png` (p. 15): Heavy librarian pencil edits on `213` (*Miracles*), `218` (*Future Life* cross-linked to `237`), `219` (*Symbolism*), `239` (*Evidences of Chr.*), `241` (*Catechisms*), and `294`.
