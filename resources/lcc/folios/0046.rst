@@ -1,0 +1,14 @@
+:folio: 0046
+:page: Z p. 1
+:language: en
+:unit: class_z_library_science/overview_books
+
+Class Z Overview, Books, Printing & Library Architecture
+========================================================
+
+LIBRARY OF CONGRESS CLASSIFICATION OUTLINE
+
+**CLASS Z — BIBLIOGRAPHY. LIBRARY SCIENCE. INFORMATION RESOURCES (GENERAL)**
+
+- **Subclass Z** — Books (General). Writing. Paleography. Book industries and trade. Libraries. Bibliography
+- **Subclass ZA** — Information resources (General)

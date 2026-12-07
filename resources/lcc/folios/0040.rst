@@ -1,0 +1,17 @@
+:folio: 0040
+:page: Q p. 8
+:language: en
+:unit: class_q_science/natural_history_biology
+
+Natural History, Botany, Zoology & Microbiology (QH–QR)
+=======================================================
+
+**Subclass QH — Natural history — Biology**
+
+- ``QH1-278.5`` — Natural history (General) *(including nature conservation, geographical distribution, Microscopy ``QH201-278.5``)*
+- ``QH301-705.5`` — **Biology (General)**
+
+  - ``QH359-425`` — Evolution
+  - ``QH426-470`` — Genetics
+  - ``QH471-489`` — Reproduction; ``QH501-531`` Life
+  - ``QH540-549.5`` — Ecology; ``QH573-671`` Cytology; ``QH705-705.5`` Economic biology

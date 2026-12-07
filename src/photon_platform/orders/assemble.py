@@ -6,6 +6,7 @@ Compiles compact primary classification codices directly from ``resources/<editi
 - ``dewey_1876`` — Melvil Dewey, *A Classification and Subject Index* (Amherst, 1876)
 - ``linnaeus_1735`` — Carl Linnaeus, *Systema Naturae* (Leiden, 1735)
 - ``mendeleev_1869`` — Dmitri Mendeleev, *Periodic Law & Tables* (1869–1871)
+- ``lcc`` — Library of Congress Classification Outlines (Classes B, N, Q, Z)
 """
 
 from __future__ import annotations
@@ -58,6 +59,10 @@ EDITIONS: dict[str, dict[str, str]] = {
     "mendeleev_1869": {
         "book_docsrc": "mendeleev_1869",
         "mode": "bilingual",
+    },
+    "lcc": {
+        "book_docsrc": "lcc",
+        "mode": "english_native",
     },
 }
 

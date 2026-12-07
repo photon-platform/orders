@@ -1,0 +1,15 @@
+:folio: 0009
+:page: B p. 9
+:language: en
+:unit: class_b_monasticism/world_religions
+
+Subclass BL (continued) — Hinduism, Jainism, Semitic & Asian Religions
+======================================================================
+
+**Subclass BL (continued)**
+
+- ``BL1109.2-1295`` — Hinduism (Vedic texts, Purāṇas, Upanishads, Monasteries & temples)
+- ``BL1300-1380`` — Jainism; ``BL1500-1590`` Zoroastrianism
+- ``BL1600-1695`` — Semitic religions (Assyro-Babylonian, Sumerian, Canaanite, Arabian)
+- ``BL1750-2350`` — Asian religions by country (Confucianism, Taoism, Shinto, Sikhism)
+- ``BL2400-2630`` — African, American & Pacific Ocean religions

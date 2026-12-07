@@ -1,0 +1,20 @@
+{
+  "folio": "0038",
+  "page": "Q p. 6",
+  "unit": "class_q_science/astronomy_physics_chemistry",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0038.g1.png",
+      "bbox": [
+        118,
+        123,
+        822,
+        524
+      ],
+      "caption": "Official LCC Subclass QD \u2014 Chemistry schedule linking Inorganic Chemistry (QD146-197), Physical/Theoretical Chemistry (Periodic Law), and Crystallography (QD901-999).",
+      "publish_png": true
+    }
+  ]
+}

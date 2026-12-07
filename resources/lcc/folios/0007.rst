@@ -1,0 +1,12 @@
+:folio: 0007
+:page: B p. 7
+:language: en
+:unit: class_b_monasticism/overview_philosophy
+
+Subclass BJ — Ethics
+====================
+
+**Subclass BJ — Ethics**
+
+- ``BJ1-1725`` — Ethics (``BJ71-1185`` History and general works; ``BJ1188-1295`` Religious ethics; ``BJ1518-1697`` Individual ethics, Character, Virtue; ``BJ1725`` Ethics of social groups & professional ethics)
+- ``BJ1801-2195`` — Social usages. Etiquette

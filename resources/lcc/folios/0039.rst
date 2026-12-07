@@ -1,0 +1,11 @@
+:folio: 0039
+:page: Q p. 7
+:language: en
+:unit: class_q_science/astronomy_physics_chemistry
+
+Subclass QE — Geology & Mineralogy
+==================================
+
+**Subclass QE — Geology**
+
+- ``QE1-996.5`` — Geology (``QE351-399.2`` Mineralogy; ``QE420-499`` Petrology; ``QE500-625`` Dynamic & structural geology; ``QE640-699`` Stratigraphy; ``QE701-996.5`` Paleontology, Paleozoology, Paleobotany)

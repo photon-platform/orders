@@ -1,0 +1,11 @@
+:folio: 0031
+:page: N p. 8
+:language: en
+:unit: class_n_architecture/prints_decorative_arts
+
+Subclass NK — Decorative Arts
+=============================
+
+**Subclass NK — Decorative arts**
+
+- ``NK1-(9990)`` — Decorative arts (``NK1135-1149.5`` Arts and crafts movement; ``NK1160-1590`` Decoration and ornament; ``NK1700-2195`` Interior decoration; ``NK2200-2750`` Furniture; ``NK3700-4695`` Ceramics; ``NK6400-8459`` Metalwork; ``NK9600-9955`` Woodwork)

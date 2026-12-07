@@ -1,0 +1,16 @@
+:folio: 0017
+:page: B p. 17
+:language: en
+:unit: class_b_monasticism/christianity_theology
+
+Subclass BT — Doctrinal Theology
+================================
+
+**Subclass BT — Doctrinal Theology**
+
+- ``BT10-1480`` — Doctrinal Theology
+
+  - ``BT19-33`` — Doctrine and dogma; ``BT98-180`` God & Divine attributes
+  - ``BT198-590`` — Christology; ``BT595-680`` Mary, Mother of Jesus Christ
+  - ``BT695-749`` — Creation; ``BT750-811`` Salvation; ``BT819-891`` Eschatology
+  - ``BT990-1010`` — Creeds, confessions, covenants; ``BT1313-1480`` History of specific doctrines and movements

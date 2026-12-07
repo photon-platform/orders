@@ -1,0 +1,493 @@
+{
+  "schema": "geometor.scriptorium.structure_map.v1",
+  "edition": "lcc",
+  "book_docsrc": "lcc",
+  "witness": "Library of Congress Classification Outlines (US Public Domain: Classes B, N, Q, Z \u2014 loc.gov/aba/cataloging/classification/lcco/)",
+  "total_folios": 50,
+  "collections": [
+    {
+      "path": "",
+      "type": "book",
+      "navigation": "header",
+      "order": 4,
+      "nav_title": "LCC Schedules",
+      "breadcrumb_title": "LCC Schedules",
+      "title": "Library of Congress Classification Outlines (B, N, Q, Z)",
+      "book_title": "Library of Congress Classification (LCC)",
+      "book_subtitle": "Official US Public-Domain Outlines for Classes B, N, Q & Z \u2014 Wired to Mount Angel Abbey Library",
+      "author": "Library of Congress (Herbert Putnam & Charles Martel)",
+      "year": "1901\u2013Present",
+      "year_label": "Washington, D.C. \u00b7 US Public Domain",
+      "languages": "English",
+      "tracks": "English: index | Summary: summary",
+      "kicker": "Library Classification \u00b7 Mount Angel Stacks",
+      "excerpt": "Complete 50-folio official US Public-Domain Library of Congress Classification Outlines for Classes B (Monasticism BX), N (Architecture NA), Q (Mathematics QA, Chemistry QD, Natural History QH\u2013QR), and Z (Library Architecture Z679 & Classification Z696), mapped spatially to Alvar Aalto's Mount Angel Abbey Library.",
+      "card_image": "class_n_architecture/overview_visual_arts/0024.g1.png",
+      "media_style": "dark-plate",
+      "featured": "true",
+      "title_page_lines": [
+        "**LIBRARY OF CONGRESS CLASSIFICATION OUTLINES**",
+        "CLASSES B (RELIGION & MONASTICISM) \u00b7 N (ARCHITECTURE) \u00b7 Q (SCIENCE) \u00b7 Z (LIBRARY SCIENCE)",
+        "|",
+        "Library of Congress \u00b7 US Public Domain (Wired to Mount Angel Abbey Library)"
+      ],
+      "intro": [
+        "Initiated under Librarian of Congress Herbert Putnam and Chief Classifier Charles Martel in 1897\u20131904, the Library of Congress Classification (LCC) organizes human knowledge into 21 alphanumeric schedules anchored to literary warrant and physical shelf architecture.",
+        "This 50-folio codex captures the official US Public-Domain LCC Outlines for the four flagship classes that govern **Alvar Aalto's Mount Angel Abbey Library** and the Five-Org Orders Constellation \u2014 **B/BX** (Philosophy, Theology & Benedictine Monasticism), **N/NA** (Fine Arts & Classical Architecture), **Q/QA/QD/QH\u2013QR** (Mathematics, Periodic Chemistry & Natural History), and **Z/ZA** (Library Architecture, Classification & Digital Information) \u2014 paired with the executable schedule parser and Mount Angel spatial stack model in ``photon_platform.orders.models.lcc_schedules``."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "class_b_monasticism",
+      "title": "Class B \u2014 Philosophy, Theology & Monasticism (B\u2013BX)",
+      "nav_title": "Class B (B\u2013BX)",
+      "order": 1,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "23 official LCC folios spanning philosophy (B\u2013BJ), world religions (BL\u2013BQ), Christianity & liturgy (BR\u2013BV), and Christian denominations with Benedictine monasticism (BX2400\u20134563).",
+      "intro": "Shelved along the semicircular Mezzanine Reference Gallery and Level 2 radial birch stacks of Mount Angel Abbey Library, Class B anchors the abbey's philosophical, scriptural, liturgical, and Benedictine monastic holdings.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "class_n_architecture",
+      "title": "Class N \u2014 Fine Arts & Architecture (N\u2013NX)",
+      "nav_title": "Class N (NA)",
+      "order": 2,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "9 official LCC folios uniting Visual Arts (N), Architecture (NA1\u20139428 \u2014 Vitruvius, Vignola, Religious Architecture), Sculpture, Drawing, Painting, Copperplate Print Media, and Decorative Arts.",
+      "intro": "Subclass NA (Architecture) provides the bibliographic shelf home for Vitruvius (``NA2515``), Vignola's *Regola* (``NA2810\u20132817``), and monastic religious architecture (``NA4590\u20135621``).",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "class_q_science",
+      "title": "Class Q \u2014 Science, Mathematics & Natural History (Q\u2013QR)",
+      "nav_title": "Class Q (QA\u2013QR)",
+      "order": 3,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "13 official LCC folios spanning Cybernetics & Information Theory (Q300\u2013390), Mathematics & Geometry (QA440\u2013699), Physics & Acoustics (QC), Periodic Chemistry & Crystallography (QD), and Natural History (QH\u2013QR).",
+      "intro": "Shelved on Mount Angel's quiet Level 1 lower stacks (-28'-6\"), Class Q links ``geometor`` (QA451 Euclid), Mendeleev's Periodic Law (QD467), and Linnaeus's three kingdoms (QE/QK/QL/QR).",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "class_z_library_science",
+      "title": "Class Z \u2014 Bibliography, Library Science & Information (Z\u2013ZA)",
+      "nav_title": "Class Z (Z\u2013ZA)",
+      "order": 4,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "5 official LCC folios governing paleography, incunabula, library architecture (Z679\u2013680), shelving (Z684\u2013685), classification & notation (Z696\u2013697), Cutter shelflisting (Z698), and electronic information resources (ZA).",
+      "intro": "Class Z closes the reflexive loop: library architecture (``Z679-680``) houses the very classification rules (``Z696-698``) that order the entire collection.",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "folios": {
+    "0001": {
+      "kind": "content",
+      "unit": "class_b_monasticism/overview_philosophy",
+      "page": "B p. 1",
+      "order": 1,
+      "language": "en",
+      "title": "Class B Overview & Philosophy Subclasses (B\u2013BJ)"
+    },
+    "0002": {
+      "kind": "content",
+      "unit": "class_b_monasticism/overview_philosophy",
+      "page": "B p. 2",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass B \u2014 Philosophy (General)"
+    },
+    "0003": {
+      "kind": "content",
+      "unit": "class_b_monasticism/overview_philosophy",
+      "page": "B p. 3",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass BC \u2014 Logic"
+    },
+    "0004": {
+      "kind": "content",
+      "unit": "class_b_monasticism/overview_philosophy",
+      "page": "B p. 4",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass BD \u2014 Speculative Philosophy"
+    },
+    "0005": {
+      "kind": "content",
+      "unit": "class_b_monasticism/overview_philosophy",
+      "page": "B p. 5",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass BF \u2014 Psychology"
+    },
+    "0006": {
+      "kind": "content",
+      "unit": "class_b_monasticism/overview_philosophy",
+      "page": "B p. 6",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass BH \u2014 Aesthetics"
+    },
+    "0007": {
+      "kind": "content",
+      "unit": "class_b_monasticism/overview_philosophy",
+      "page": "B p. 7",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass BJ \u2014 Ethics"
+    },
+    "0008": {
+      "kind": "content",
+      "unit": "class_b_monasticism/world_religions",
+      "page": "B p. 8",
+      "order": 2,
+      "language": "en",
+      "title": "World Religions & Comparative Traditions (BL\u2013BQ)"
+    },
+    "0009": {
+      "kind": "content",
+      "unit": "class_b_monasticism/world_religions",
+      "page": "B p. 9",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass BL (continued) \u2014 Hinduism, Jainism, Semitic & Asian Religions"
+    },
+    "0010": {
+      "kind": "content",
+      "unit": "class_b_monasticism/world_religions",
+      "page": "B p. 10",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass BL (concluded) \u2014 Arctic Regions & Rationalism"
+    },
+    "0011": {
+      "kind": "content",
+      "unit": "class_b_monasticism/world_religions",
+      "page": "B p. 11",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass BM \u2014 Judaism"
+    },
+    "0012": {
+      "kind": "content",
+      "unit": "class_b_monasticism/world_religions",
+      "page": "B p. 12",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass BP \u2014 Islam, Bahai Faith, Theosophy"
+    },
+    "0013": {
+      "kind": "content",
+      "unit": "class_b_monasticism/world_religions",
+      "page": "B p. 13",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass BQ \u2014 Buddhism (Part 1)"
+    },
+    "0014": {
+      "kind": "content",
+      "unit": "class_b_monasticism/world_religions",
+      "page": "B p. 14",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass BQ \u2014 Buddhism (Part 2: Sangha & Traditions)"
+    },
+    "0015": {
+      "kind": "content",
+      "unit": "class_b_monasticism/christianity_theology",
+      "page": "B p. 15",
+      "order": 3,
+      "language": "en",
+      "title": "Christianity, Scripture & Theology (BR\u2013BV)"
+    },
+    "0016": {
+      "kind": "content",
+      "unit": "class_b_monasticism/christianity_theology",
+      "page": "B p. 16",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass BS \u2014 The Bible"
+    },
+    "0017": {
+      "kind": "content",
+      "unit": "class_b_monasticism/christianity_theology",
+      "page": "B p. 17",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass BT \u2014 Doctrinal Theology"
+    },
+    "0018": {
+      "kind": "content",
+      "unit": "class_b_monasticism/christianity_theology",
+      "page": "B p. 18",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass BV \u2014 Practical Theology (Part 1)"
+    },
+    "0019": {
+      "kind": "content",
+      "unit": "class_b_monasticism/christianity_theology",
+      "page": "B p. 19",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass BV \u2014 Practical Theology (Part 2: Asceticism & Mysticism)"
+    },
+    "0020": {
+      "kind": "content",
+      "unit": "class_b_monasticism/subclass_bx_monasticism",
+      "page": "B p. 20",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass BX \u2014 Christian Denominations & Monastic Orders"
+    },
+    "0021": {
+      "kind": "content",
+      "unit": "class_b_monasticism/subclass_bx_monasticism",
+      "page": "B p. 21",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass BX (continued) \u2014 Monasticism & Religious Orders (BX2400\u20134563)"
+    },
+    "0022": {
+      "kind": "content",
+      "unit": "class_b_monasticism/subclass_bx_monasticism",
+      "page": "B p. 22",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass BX (continued) \u2014 Episcopal & Protestant Denominations (A\u2013G)"
+    },
+    "0023": {
+      "kind": "content",
+      "unit": "class_b_monasticism/subclass_bx_monasticism",
+      "page": "B p. 23",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass BX (concluded) \u2014 Lutheran through Independent Churches"
+    },
+    "0024": {
+      "kind": "content",
+      "unit": "class_n_architecture/overview_visual_arts",
+      "page": "N p. 1",
+      "order": 1,
+      "language": "en",
+      "title": "Class N Overview & Subclass N \u2014 Visual Arts"
+    },
+    "0025": {
+      "kind": "content",
+      "unit": "class_n_architecture/overview_visual_arts",
+      "page": "N p. 2",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass N \u2014 Visual Arts"
+    },
+    "0026": {
+      "kind": "content",
+      "unit": "class_n_architecture/subclass_na_architecture",
+      "page": "N p. 3",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass NA \u2014 Architecture (NA1\u20139428)"
+    },
+    "0027": {
+      "kind": "content",
+      "unit": "class_n_architecture/sculpture_drawing_painting",
+      "page": "N p. 4",
+      "order": 3,
+      "language": "en",
+      "title": "Sculpture, Drawing & Painting (NB\u2013ND)"
+    },
+    "0028": {
+      "kind": "content",
+      "unit": "class_n_architecture/sculpture_drawing_painting",
+      "page": "N p. 5",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass NC \u2014 Drawing, Design & Illustration"
+    },
+    "0029": {
+      "kind": "content",
+      "unit": "class_n_architecture/sculpture_drawing_painting",
+      "page": "N p. 6",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass ND \u2014 Painting"
+    },
+    "0030": {
+      "kind": "content",
+      "unit": "class_n_architecture/prints_decorative_arts",
+      "page": "N p. 7",
+      "order": 4,
+      "language": "en",
+      "title": "Print Media, Decorative Arts & General Arts (NE\u2013NX)"
+    },
+    "0031": {
+      "kind": "content",
+      "unit": "class_n_architecture/prints_decorative_arts",
+      "page": "N p. 8",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass NK \u2014 Decorative Arts"
+    },
+    "0032": {
+      "kind": "content",
+      "unit": "class_n_architecture/prints_decorative_arts",
+      "page": "N p. 9",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass NX \u2014 Arts in General"
+    },
+    "0033": {
+      "kind": "content",
+      "unit": "class_q_science/overview_general",
+      "page": "Q p. 1",
+      "order": 1,
+      "language": "en",
+      "title": "Class Q Overview & Subclass Q \u2014 Science (General)"
+    },
+    "0034": {
+      "kind": "content",
+      "unit": "class_q_science/overview_general",
+      "page": "Q p. 2",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass Q \u2014 Science (General), Cybernetics & Information Theory"
+    },
+    "0035": {
+      "kind": "content",
+      "unit": "class_q_science/subclass_qa_mathematics",
+      "page": "Q p. 3",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass QA \u2014 Mathematics (QA1\u2013939)"
+    },
+    "0036": {
+      "kind": "content",
+      "unit": "class_q_science/astronomy_physics_chemistry",
+      "page": "Q p. 4",
+      "order": 3,
+      "language": "en",
+      "title": "Astronomy, Physics, Chemistry & Geology (QB\u2013QE)"
+    },
+    "0037": {
+      "kind": "content",
+      "unit": "class_q_science/astronomy_physics_chemistry",
+      "page": "Q p. 5",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass QC \u2014 Physics (Atomic Physics, Acoustics & Optics)"
+    },
+    "0038": {
+      "kind": "content",
+      "unit": "class_q_science/astronomy_physics_chemistry",
+      "page": "Q p. 6",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass QD \u2014 Chemistry & Crystallography (QD1\u2013999)"
+    },
+    "0039": {
+      "kind": "content",
+      "unit": "class_q_science/astronomy_physics_chemistry",
+      "page": "Q p. 7",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass QE \u2014 Geology & Mineralogy"
+    },
+    "0040": {
+      "kind": "content",
+      "unit": "class_q_science/natural_history_biology",
+      "page": "Q p. 8",
+      "order": 4,
+      "language": "en",
+      "title": "Natural History, Botany, Zoology & Microbiology (QH\u2013QR)"
+    },
+    "0041": {
+      "kind": "content",
+      "unit": "class_q_science/natural_history_biology",
+      "page": "Q p. 9",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass QK \u2014 Botany"
+    },
+    "0042": {
+      "kind": "content",
+      "unit": "class_q_science/natural_history_biology",
+      "page": "Q p. 10",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass QL \u2014 Zoology"
+    },
+    "0043": {
+      "kind": "content",
+      "unit": "class_q_science/natural_history_biology",
+      "page": "Q p. 11",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass QM \u2014 Human Anatomy"
+    },
+    "0044": {
+      "kind": "content",
+      "unit": "class_q_science/natural_history_biology",
+      "page": "Q p. 12",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass QP \u2014 Physiology"
+    },
+    "0045": {
+      "kind": "content",
+      "unit": "class_q_science/natural_history_biology",
+      "page": "Q p. 13",
+      "order": 4,
+      "language": "en",
+      "title": "Subclass QR \u2014 Microbiology"
+    },
+    "0046": {
+      "kind": "content",
+      "unit": "class_z_library_science/overview_books",
+      "page": "Z p. 1",
+      "order": 1,
+      "language": "en",
+      "title": "Class Z Overview, Books, Printing & Library Architecture"
+    },
+    "0047": {
+      "kind": "content",
+      "unit": "class_z_library_science/overview_books",
+      "page": "Z p. 2",
+      "order": 1,
+      "language": "en",
+      "title": "Subclass Z (Part 1) \u2014 Books, Paleography, Printing & Library Buildings (Z4\u2013680.6)"
+    },
+    "0048": {
+      "kind": "content",
+      "unit": "class_z_library_science/cataloging_classification",
+      "page": "Z p. 3",
+      "order": 2,
+      "language": "en",
+      "title": "Subclass Z (Part 2) \u2014 Cataloging, Classification & Stack Management (Z681\u20131003.5)"
+    },
+    "0049": {
+      "kind": "content",
+      "unit": "class_z_library_science/bibliography_za_information",
+      "page": "Z p. 4",
+      "order": 3,
+      "language": "en",
+      "title": "Bibliography & Subclass ZA \u2014 Information Resources (Z1003.8\u2013ZA5190)"
+    },
+    "0050": {
+      "kind": "content",
+      "unit": "class_z_library_science/bibliography_za_information",
+      "page": "Z p. 5",
+      "order": 3,
+      "language": "en",
+      "title": "Subclass ZA \u2014 Information Resources (General)"
+    }
+  }
+}

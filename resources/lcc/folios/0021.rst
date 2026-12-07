@@ -1,0 +1,21 @@
+:folio: 0021
+:page: B p. 21
+:language: en
+:unit: class_b_monasticism/subclass_bx_monasticism
+
+Subclass BX (continued) — Monasticism & Religious Orders (BX2400–4563)
+======================================================================
+
+**Subclass BX (continued) — Monasticism, Abbeys & Protestantism**
+
+- ``BX2050-2175`` — Prayers and devotions; ``BX2177-2198`` Meditations & spiritual exercises
+- ``BX2200-2292`` — Sacraments; ``BX2325-2333`` Saints. Hagiology
+- ``BX2380-2386`` — Religious life. Religious state
+- ``BX2400-4563`` — **Monasticism. Religious orders**
+
+  - ``BX2890-4192`` — **Religious orders of men** *(including the Order of St. Benedict, ``BX3001-3050``, anchoring Mount Angel Abbey Library's monastic core)*
+  - ``BX4200-4563`` — **Religious orders of women**
+
+- ``BX4600-4644`` — **Churches, cathedrals, abbeys (as parish churches), etc.**
+- ``BX4650-4705`` — Biography and portraits (Saints and martyrs)
+- ``BX4800-9999`` — Protestantism (``BX5001-5207`` Anglican Communion & Church of England)

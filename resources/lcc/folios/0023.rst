@@ -1,0 +1,14 @@
+:folio: 0023
+:page: B p. 23
+:language: en
+:unit: class_b_monasticism/subclass_bx_monasticism
+
+Subclass BX (concluded) — Lutheran through Independent Churches
+===============================================================
+
+**Subclass BX (concluded)**
+
+- ``BX8001-8080`` — Lutheran churches; ``BX8101-8144`` Mennonites; ``BX8201-8495`` Methodism
+- ``BX8901-9225`` — Presbyterianism. Calvinistic Methodism
+- ``BX9401-9640`` — Reformed or Calvinistic Churches
+- ``BX9801-9999`` — Unitarianism, Universalism, Independent churches

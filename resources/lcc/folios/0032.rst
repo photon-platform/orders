@@ -1,0 +1,11 @@
+:folio: 0032
+:page: N p. 9
+:language: en
+:unit: class_n_architecture/prints_decorative_arts
+
+Subclass NX — Arts in General
+=============================
+
+**Subclass NX — Arts in general**
+
+- ``NX1-820`` — Arts in general (``NX280-410`` Study and teaching; ``NX440-632`` History of the arts; ``NX650-694`` Special subjects & religious arts; ``NX700-750`` Patronage; ``NX798-820`` Arts centers and facilities)

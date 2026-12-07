@@ -1,0 +1,15 @@
+:folio: 0042
+:page: Q p. 10
+:language: en
+:unit: class_q_science/natural_history_biology
+
+Subclass QL — Zoology
+=====================
+
+**Subclass QL — Zoology**
+
+- ``QL1-991`` — **Zoology** *(Linnaeus's Regnum Animale)*
+
+  - ``QL360-599.82`` — Invertebrates (Insects ``QL461-599.82``)
+  - ``QL605-739.8`` — Chordates. Vertebrates (Fishes, Reptiles & amphibians, Birds ``QL671-699``, Mammals ``QL700-739.8``)
+  - ``QL750-795`` — Animal behavior; ``QL799-991`` Morphology, Anatomy, Embryology

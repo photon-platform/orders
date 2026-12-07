@@ -1,0 +1,13 @@
+:folio: 0012
+:page: B p. 12
+:language: en
+:unit: class_b_monasticism/world_religions
+
+Subclass BP — Islam, Bahai Faith, Theosophy
+===========================================
+
+**Subclass BP — Islam. Bahai Faith. Theosophy, etc.**
+
+- ``BP1-253`` — Islam (``BP100-134`` Koran; ``BP135-136.9`` Hadith; ``BP166-166.94`` Kalām theology; ``BP188.45-189.65`` Sufism & Mysticism)
+- ``BP300-395`` — Bahai Faith
+- ``BP500-585`` — Theosophy; ``BP595-597`` Anthroposophy

@@ -1,0 +1,22 @@
+:folio: 0020
+:page: B p. 20
+:language: en
+:unit: class_b_monasticism/subclass_bx_monasticism
+
+Subclass BX — Christian Denominations & Monastic Orders
+=======================================================
+
+**Subclass BX — Christian Denominations**
+
+- ``BX1-9999`` — Christian Denominations
+
+  - ``BX1-9.5`` — Church unity. Ecumenical movement
+  - ``BX100-189`` — Eastern churches. Oriental churches
+  - ``BX200-756`` — Orthodox Eastern Church
+  - ``BX800-4795`` — **Catholic Church**
+
+    - ``BX800-839`` — Periodicals, Societies, councils, congresses
+    - ``BX850-875`` — Documents; ``BX940-1745`` History (including lives of popes)
+    - ``BX1746-1755`` — Theology. Doctrine. Dogmatics
+    - ``BX1800-1920`` — Government and organization
+    - ``BX1970-2175`` — Liturgy and ritual

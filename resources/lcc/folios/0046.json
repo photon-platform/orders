@@ -1,0 +1,20 @@
+{
+  "folio": "0046",
+  "page": "Z p. 1",
+  "unit": "class_z_library_science/overview_books",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0046.g1.png",
+      "bbox": [
+        112,
+        122,
+        1155,
+        538
+      ],
+      "caption": "Official Library of Congress Classification Outline cover banner for Class Z \u2014 Bibliography, Library Science, and Information Resources.",
+      "publish_png": true
+    }
+  ]
+}

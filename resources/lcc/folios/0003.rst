@@ -1,0 +1,15 @@
+:folio: 0003
+:page: B p. 3
+:language: en
+:unit: class_b_monasticism/overview_philosophy
+
+Subclass BC — Logic
+===================
+
+**Subclass BC — Logic**
+
+- ``BC1-199`` — Logic
+
+  - ``BC11-39`` — History (``BC25-39`` By period)
+  - ``BC60-99`` — General works
+  - ``BC171-199`` — Special topics

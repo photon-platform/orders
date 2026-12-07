@@ -1,0 +1,11 @@
+:folio: 0036
+:page: Q p. 4
+:language: en
+:unit: class_q_science/astronomy_physics_chemistry
+
+Astronomy, Physics, Chemistry & Geology (QB–QE)
+===============================================
+
+**Subclass QB — Astronomy**
+
+- ``QB1-991`` — Astronomy (``QB140-237`` Practical and spherical astronomy; ``QB275-343`` Geodesy; ``QB349-421`` Theoretical astronomy and celestial mechanics; ``QB460-466`` Astrophysics; ``QB500.5-785`` Solar system; ``QB799-903`` Stars; ``QB980-991`` Cosmogony. Cosmology)

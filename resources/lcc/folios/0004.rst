@@ -1,0 +1,18 @@
+:folio: 0004
+:page: B p. 4
+:language: en
+:unit: class_b_monasticism/overview_philosophy
+
+Subclass BD — Speculative Philosophy
+====================================
+
+**Subclass BD — Speculative philosophy**
+
+- ``BD10-701`` — Speculative philosophy
+
+  - ``BD10-41`` — General philosophical works
+  - ``BD95-131`` — Metaphysics
+  - ``BD143-237`` — Epistemology. Theory of knowledge
+  - ``BD240-260`` — Methodology
+  - ``BD300-450`` — Ontology (including being, the soul, life, death)
+  - ``BD493-701`` — Cosmology (including teleology, space and time, structure of matter, plurality of worlds)

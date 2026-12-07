@@ -22,6 +22,9 @@ Captured Primary Codices (Multi-Book Scriptorium)
 .. card:: mendeleev_1869/index
    :layout: hero
 
+.. card:: lcc/index
+   :layout: hero
+
 Structural Morphologies & Paired Models
 ---------------------------------------
 
@@ -46,6 +49,7 @@ Core Pillars & Cross-Org Links
    dewey_1876/index
    linnaeus_1735/index
    mendeleev_1869/index
+   lcc/index
    about/index
    canon/index
    studies/index

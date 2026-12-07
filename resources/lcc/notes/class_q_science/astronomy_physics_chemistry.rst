@@ -1,0 +1,1 @@
+Connects Kepler's *Harmonices Mundi* (``QB``), Helmholtz & musical acoustics (``QC221–246``), Mendeleev's Periodic Law & Janet Left-Step quantum symmetry (``QD467``), and crystallographic space groups (``QD901–999``).

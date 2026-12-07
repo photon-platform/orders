@@ -1,0 +1,15 @@
+:folio: 0034
+:page: Q p. 2
+:language: en
+:unit: class_q_science/overview_general
+
+Subclass Q — Science (General), Cybernetics & Information Theory
+================================================================
+
+**Subclass Q — Science (General)**
+
+- ``Q1-390`` — Science (General)
+
+  - ``Q1-295`` — General
+  - ``Q300-390`` — **Cybernetics**
+  - ``Q350-390`` — **Information theory**

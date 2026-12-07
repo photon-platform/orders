@@ -1,0 +1,11 @@
+:folio: 0043
+:page: Q p. 11
+:language: en
+:unit: class_q_science/natural_history_biology
+
+Subclass QM — Human Anatomy
+===========================
+
+**Subclass QM — Human anatomy**
+
+- ``QM1-695`` — Human anatomy (``QM531-549`` Regional anatomy; ``QM550-577.8`` Human and comparative histology; ``QM601-695`` Human embryology)

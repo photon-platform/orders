@@ -1,0 +1,14 @@
+:folio: 0045
+:page: Q p. 13
+:language: en
+:unit: class_q_science/natural_history_biology
+
+Subclass QR — Microbiology
+==========================
+
+**Subclass QR — Microbiology**
+
+- ``QR1-502`` — **Microbiology** *(Woese's Archaea and Bacteria domains)*
+
+  - ``QR75-99.5`` — Bacteria; ``QR99.6-99.8`` Cyanobacteria
+  - ``QR100-130`` — Microbial ecology; ``QR180-189.5`` Immunology; ``QR355-502`` Virology

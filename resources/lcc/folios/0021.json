@@ -1,0 +1,20 @@
+{
+  "folio": "0021",
+  "page": "B p. 21",
+  "unit": "class_b_monasticism/subclass_bx_monasticism",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0021.g1.png",
+      "bbox": [
+        119,
+        122,
+        1105,
+        1507
+      ],
+      "caption": "Official LCC Class BX outline showing BX2400-4563 Monasticism and Religious Orders, BX2890-4192 Religious Orders of Men, and BX4600-4644 Abbeys.",
+      "publish_png": true
+    }
+  ]
+}

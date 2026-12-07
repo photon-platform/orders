@@ -1,0 +1,12 @@
+:folio: 0022
+:page: B p. 22
+:language: en
+:unit: class_b_monasticism/subclass_bx_monasticism
+
+Subclass BX (continued) — Episcopal & Protestant Denominations (A–G)
+====================================================================
+
+**Subclass BX (continued)**
+
+- ``BX5210-6093`` — Episcopal churches (Scotland, Ireland, Wales, Canada, United States)
+- ``BX6101-9999`` — Other Protestant denominations (alphabetical: Adventists, Baptists ``BX6201-6495``, Congregationalism ``BX7101-7260``, Disciples of Christ, Friends/Quakers ``BX7601-7795``)

@@ -1,0 +1,17 @@
+:folio: 0047
+:page: Z p. 2
+:language: en
+:unit: class_z_library_science/overview_books
+
+Subclass Z (Part 1) — Books, Paleography, Printing & Library Buildings (Z4–680.6)
+=================================================================================
+
+**Subclass Z — Books, Printing & Library Architecture**
+
+- ``Z4-115.5`` — Books (General). Writing. Paleography (``Z4-8`` History of books; ``Z43-45`` Calligraphy; ``Z105-115.5`` Manuscripts. Paleography)
+- ``Z116-659`` — Book industries and trade (``Z116.A3`` Book design; ``Z124-228`` History of printing; ``Z240-241.5`` Incunabula & Block books; ``Z242.9-264.5`` Practical printing; ``Z266-276`` Bookbinding)
+- ``Z662-1000.5`` — **Libraries**
+
+  - ``Z665-718.8`` — **Library science. Information science**
+  - ``Z678-678.88`` — Library administration and organization; ``Z678.9-678.93`` Automation
+  - ``Z679-680`` — **Library buildings. Library architecture** *(Including planning, space utilization, security, safety, lighting — exemplified by Alvar Aalto's Mount Angel Abbey Library, 1970)*

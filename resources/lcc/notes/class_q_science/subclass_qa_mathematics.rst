@@ -1,0 +1,1 @@
+Home shelf for the entire ``geometor`` organization: Euclid's *Elements* (``QA451``), Apollonius's *Conics* (``QA485``), projective geometry, and computer science (``QA75.5–76.95``). Shelved on Mount Angel Level 1 (-28'-6").

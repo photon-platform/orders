@@ -1,0 +1,20 @@
+{
+  "folio": "0026",
+  "page": "N p. 3",
+  "unit": "class_n_architecture/subclass_na_architecture",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0026.g1.png",
+      "bbox": [
+        119,
+        123,
+        974,
+        836
+      ],
+      "caption": "Official LCC Subclass NA \u2014 Architecture schedule spanning NA1-9428 (General Works NA2500-2599, Drawing & Design NA2695-2793, Details NA2835-4050, Religious Architecture NA4590-5621).",
+      "publish_png": true
+    }
+  ]
+}

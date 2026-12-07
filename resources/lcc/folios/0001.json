@@ -1,0 +1,20 @@
+{
+  "folio": "0001",
+  "page": "B p. 1",
+  "unit": "class_b_monasticism/overview_philosophy",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0001.g1.png",
+      "bbox": [
+        107,
+        122,
+        1163,
+        1199
+      ],
+      "caption": "Official Library of Congress Classification Outline cover banner for Class B \u2014 Philosophy, Psychology, Religion.",
+      "publish_png": true
+    }
+  ]
+}

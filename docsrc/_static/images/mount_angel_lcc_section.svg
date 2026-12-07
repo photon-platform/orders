@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Mount Angel Abbey Library Stepped LCC Section">
+  <style>
+    .bg { fill: #0b0e14; }
+    .grid { stroke: #1e293b; stroke-width: 1; stroke-dasharray: 4 6; }
+    .slope { fill: none; stroke: #475569; stroke-width: 2; stroke-dasharray: 8 5; }
+    .roof { fill: none; stroke: #e2e8f0; stroke-width: 2.5; }
+    .ray { stroke: #fde68a; stroke-width: 1.4; stroke-dasharray: 5 4; opacity: 0.7; }
+    .slab { fill: #131a26; stroke-width: 2; rx: 6; }
+    .title { fill: #f8fafc; font: 700 17px ui-sans-serif, system-ui, sans-serif; }
+    .sub { fill: #94a3b8; font: 400 11.5px ui-sans-serif, system-ui, sans-serif; }
+    .lbl { fill: #f1f5f9; font: 700 12.5px ui-sans-serif, system-ui, sans-serif; }
+    .code { font: 700 11.5px ui-monospace, SFMono-Regular, monospace; }
+    .note { fill: #cbd5e1; font: 400 10.5px ui-sans-serif, system-ui, sans-serif; }
+    .elev { fill: #94a3b8; font: 600 10.5px ui-monospace, SFMono-Regular, monospace; }
+  </style>
+  <g id="layer-backdrop"><rect class="bg" x="0" y="0" width="960" height="440"/></g>
+  <g id="layer-structure">
+    <line class="grid" x1="40" y1="115" x2="920" y2="115"/>
+    <line class="grid" x1="40" y1="188" x2="920" y2="188"/>
+    <line class="grid" x1="40" y1="262" x2="920" y2="262"/>
+    <line class="grid" x1="40" y1="336" x2="920" y2="336"/>
+    <path class="roof" d="M 62 112 L 62 78 L 285 78 C 335 78 355 52 405 56 L 725 88 L 892 108 L 892 398"/>
+    <path class="slope" d="M 40 179 L 195 179 L 295 256 L 400 330 L 420 404 L 915 404"/>
+    <line class="ray" x1="365" y1="68" x2="310" y2="184"/>
+    <line class="ray" x1="392" y1="70" x2="435" y2="184"/>
+    <line class="ray" x1="765" y1="108" x2="660" y2="258"/>
+  </g>
+  <g id="layer-slabs">
+    <rect class="slab" x="70" y="115" width="245" height="64" stroke="#67e8f9"/>
+    <rect x="70" y="115" width="6" height="64" rx="2" fill="#67e8f9"/>
+    <rect class="slab" x="225" y="188" width="340" height="64" stroke="#f59e0b"/>
+    <rect x="225" y="188" width="6" height="64" rx="2" fill="#f59e0b"/>
+    <rect class="slab" x="325" y="262" width="385" height="64" stroke="#a78bfa"/>
+    <rect x="325" y="262" width="6" height="64" rx="2" fill="#a78bfa"/>
+    <rect class="slab" x="430" y="336" width="455" height="64" stroke="#34d399"/>
+    <rect x="430" y="336" width="6" height="64" rx="2" fill="#34d399"/>
+  </g>
+  <g id="layer-markers">
+    <circle cx="70" cy="133" r="4" fill="#67e8f9"/>
+    <text class="elev" x="60" y="137" text-anchor="end">0'-0"</text>
+    <circle cx="225" cy="206" r="4" fill="#f59e0b"/>
+    <text class="elev" x="215" y="210" text-anchor="end">-5'-4"</text>
+    <circle cx="325" cy="280" r="4" fill="#a78bfa"/>
+    <text class="elev" x="315" y="284" text-anchor="end">-14'-0"</text>
+    <circle cx="430" cy="354" r="4" fill="#34d399"/>
+    <text class="elev" x="420" y="358" text-anchor="end">-28'-6"</text>
+  </g>
+  <g id="layer-labels">
+    <text class="title" x="48" y="34">Mount Angel Abbey Library (Alvar Aalto, 1970) — Spatial LCC Stack Section</text>
+    <text class="sub" x="48" y="53">Four stepped hillside floors wired directly to official Library of Congress Classification Outlines (B/BX · N/NA · Q/QA–QR · Z/ZA)</text>
+    <text class="sub" x="430" y="74">North Clerestory Light Scoop →</text>
+    <text class="lbl" x="86" y="136">Main Entry &amp; Control</text>
+    <text class="code" x="86" y="154" fill="#67e8f9">Z662–Z718 · A</text>
+    <text class="note" x="86" y="170">Library Architecture (Z679) · Classification (Z696) · Rare Exhibits</text>
+    <text class="lbl" x="241" y="209">Mezzanine Reference Gallery</text>
+    <text class="code" x="241" y="227" fill="#f59e0b">BX2400–4563 · NA2500–2817</text>
+    <text class="note" x="241" y="243">Benedictine Monasticism (BX3001) · Vitruvius &amp; Vignola Orders (NA)</text>
+    <text class="lbl" x="341" y="283">Level 2 — Upper General Stacks</text>
+    <text class="code" x="341" y="301" fill="#a78bfa">B–F · M · N–NX · P</text>
+    <text class="note" x="341" y="317">Radial Birch Stacks: Theology, Sacred Music (M), Fine Arts &amp; Architecture</text>
+    <text class="lbl" x="446" y="357">Level 1 — Lower Stacks &amp; Vaults</text>
+    <text class="code" x="446" y="375" fill="#34d399">Q–QR · QA440–699 · QD · Z</text>
+    <text class="note" x="446" y="391">Euclid Geometry (QA451), Periodic Law (QD467), Linnaeus (QH–QL), Folios</text>
+  </g>
+</svg>

@@ -1,0 +1,673 @@
+{
+  "schema": "photon_platform.orders.lcc_schedules.v1",
+  "source": "Library of Congress Classification Outlines (US Public Domain: lcco_b.pdf, lcco_n.pdf, lcco_q.pdf, lcco_z.pdf)",
+  "classes_captured": [
+    "B",
+    "N",
+    "Q",
+    "Z"
+  ],
+  "total_folios": 50,
+  "entries": [
+    {
+      "subclass": "B",
+      "start": 1,
+      "end": 5802,
+      "range_label": "B1-5802",
+      "heading": "Philosophy (General)",
+      "parent": "B",
+      "folio": "0002",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "B",
+      "start": 108,
+      "end": 708,
+      "range_label": "B108-708",
+      "heading": "Ancient philosophy (Greek, Roman, Alexandrian)",
+      "parent": "B1-5802",
+      "folio": "0002",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "B",
+      "start": 720,
+      "end": 765,
+      "range_label": "B720-765",
+      "heading": "Medieval philosophy (Scholastic & Monastic)",
+      "parent": "B1-5802",
+      "folio": "0002",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "BC",
+      "start": 1,
+      "end": 199,
+      "range_label": "BC1-199",
+      "heading": "Logic",
+      "parent": "B",
+      "folio": "0003",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BD",
+      "start": 10,
+      "end": 701,
+      "range_label": "BD10-701",
+      "heading": "Speculative philosophy (Metaphysics, Epistemology, Ontology, Cosmology)",
+      "parent": "B",
+      "folio": "0004",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BF",
+      "start": 1,
+      "end": 2055,
+      "range_label": "BF1-2055",
+      "heading": "Psychology, Parapsychology, Occult sciences",
+      "parent": "B",
+      "folio": "0005",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BH",
+      "start": 1,
+      "end": 301,
+      "range_label": "BH1-301",
+      "heading": "Aesthetics",
+      "parent": "B",
+      "folio": "0006",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BJ",
+      "start": 1,
+      "end": 2195,
+      "range_label": "BJ1-2195",
+      "heading": "Ethics. Social usages",
+      "parent": "B",
+      "folio": "0007",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BL",
+      "start": 1,
+      "end": 2790,
+      "range_label": "BL1-2790",
+      "heading": "Religions. Mythology. Rationalism",
+      "parent": "B",
+      "folio": "0008",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BM",
+      "start": 1,
+      "end": 990,
+      "range_label": "BM1-990",
+      "heading": "Judaism",
+      "parent": "B",
+      "folio": "0011",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BP",
+      "start": 1,
+      "end": 610,
+      "range_label": "BP1-610",
+      "heading": "Islam. Bahaism. Theosophy, etc.",
+      "parent": "B",
+      "folio": "0012",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BQ",
+      "start": 1,
+      "end": 9800,
+      "range_label": "BQ1-9800",
+      "heading": "Buddhism",
+      "parent": "B",
+      "folio": "0013",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "BR",
+      "start": 1,
+      "end": 1725,
+      "range_label": "BR1-1725",
+      "heading": "Christianity (Early Christian literature, Fathers of the Church, History)",
+      "parent": "B",
+      "folio": "0015",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "BS",
+      "start": 1,
+      "end": 2970,
+      "range_label": "BS1-2970",
+      "heading": "The Bible",
+      "parent": "B",
+      "folio": "0016",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "BT",
+      "start": 10,
+      "end": 1480,
+      "range_label": "BT10-1480",
+      "heading": "Doctrinal Theology",
+      "parent": "B",
+      "folio": "0017",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "BV",
+      "start": 1,
+      "end": 5099,
+      "range_label": "BV1-5099",
+      "heading": "Practical Theology (Worship, Liturgy, Hymnology, Asceticism, Mysticism)",
+      "parent": "B",
+      "folio": "0018",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "BX",
+      "start": 1,
+      "end": 9999,
+      "range_label": "BX1-9999",
+      "heading": "Christian Denominations",
+      "parent": "B",
+      "folio": "0020",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "BX",
+      "start": 800,
+      "end": 4795,
+      "range_label": "BX800-4795",
+      "heading": "Catholic Church (Councils, History, Liturgy, Monasticism)",
+      "parent": "BX1-9999",
+      "folio": "0020",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "BX",
+      "start": 1970,
+      "end": 2175,
+      "range_label": "BX1970-2175",
+      "heading": "Liturgy and ritual. Prayers and devotions",
+      "parent": "BX800-4795",
+      "folio": "0020",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "BX",
+      "start": 2400,
+      "end": 4563,
+      "range_label": "BX2400-4563",
+      "heading": "Monasticism. Religious orders",
+      "parent": "BX800-4795",
+      "folio": "0021",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "BX",
+      "start": 2890,
+      "end": 4192,
+      "range_label": "BX2890-4192",
+      "heading": "Religious orders of men (incl. Benedictines BX3001-3050)",
+      "parent": "BX2400-4563",
+      "folio": "0021",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "BX",
+      "start": 4200,
+      "end": 4563,
+      "range_label": "BX4200-4563",
+      "heading": "Religious orders of women",
+      "parent": "BX2400-4563",
+      "folio": "0021",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "BX",
+      "start": 4600,
+      "end": 4644,
+      "range_label": "BX4600-4644",
+      "heading": "Churches, cathedrals, abbeys (as parish churches), etc.",
+      "parent": "BX800-4795",
+      "folio": "0021",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "N",
+      "start": 1,
+      "end": 9211,
+      "range_label": "N1-(9211)",
+      "heading": "Visual arts (Theory, Philosophy, Aesthetics, History)",
+      "parent": "N",
+      "folio": "0025",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "NA",
+      "start": 1,
+      "end": 9428,
+      "range_label": "NA1-9428",
+      "heading": "Architecture",
+      "parent": "N",
+      "folio": "0026",
+      "mount_angel_level": "Mezzanine Reference Gallery & Level 2"
+    },
+    {
+      "subclass": "NA",
+      "start": 190,
+      "end": 1555.5,
+      "range_label": "NA190-1555.5",
+      "heading": "History of architecture",
+      "parent": "NA1-9428",
+      "folio": "0026",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "NA",
+      "start": 2500,
+      "end": 2599,
+      "range_label": "NA2500-2599",
+      "heading": "General works (incl. Vitruvius NA2515 & Palladio/Vignola treatises)",
+      "parent": "NA1-9428",
+      "folio": "0026",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "NA",
+      "start": 2695,
+      "end": 2793,
+      "range_label": "NA2695-2793",
+      "heading": "Architectural drawing and design (Proportion & Orders NA2760/NA2810-2817)",
+      "parent": "NA1-9428",
+      "folio": "0026",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "NA",
+      "start": 2835,
+      "end": 4050,
+      "range_label": "NA2835-4050",
+      "heading": "Details and decoration (Columns, capitals, entablatures, moldings)",
+      "parent": "NA1-9428",
+      "folio": "0026",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "NA",
+      "start": 4100,
+      "end": 8480,
+      "range_label": "NA4100-8480",
+      "heading": "Special classes of buildings (by material, form, and use)",
+      "parent": "NA1-9428",
+      "folio": "0026",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "NA",
+      "start": 4590,
+      "end": 5621,
+      "range_label": "NA4590-5621",
+      "heading": "Religious architecture (Temples, churches, monasteries, abbeys)",
+      "parent": "NA4100-8480",
+      "folio": "0026",
+      "mount_angel_level": "Mezzanine Reference Gallery"
+    },
+    {
+      "subclass": "NA",
+      "start": 9000,
+      "end": 9428,
+      "range_label": "NA9000-9428",
+      "heading": "Aesthetics of cities. City planning and beautifying",
+      "parent": "NA1-9428",
+      "folio": "0026",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "NB",
+      "start": 1,
+      "end": 1952,
+      "range_label": "NB1-1952",
+      "heading": "Sculpture",
+      "parent": "N",
+      "folio": "0027",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "NC",
+      "start": 1,
+      "end": 1940,
+      "range_label": "NC1-1940",
+      "heading": "Drawing. Design. Illustration",
+      "parent": "N",
+      "folio": "0028",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "ND",
+      "start": 25,
+      "end": 3416,
+      "range_label": "ND25-3416",
+      "heading": "Painting (incl. Illuminating of manuscripts and books ND2889-3416)",
+      "parent": "N",
+      "folio": "0029",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "NE",
+      "start": 1,
+      "end": 3002,
+      "range_label": "NE1-3002",
+      "heading": "Print media (Wood & metal engraving, etching, lithography)",
+      "parent": "N",
+      "folio": "0030",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "NK",
+      "start": 1,
+      "end": 9990,
+      "range_label": "NK1-(9990)",
+      "heading": "Decorative arts",
+      "parent": "N",
+      "folio": "0031",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "NX",
+      "start": 1,
+      "end": 820,
+      "range_label": "NX1-820",
+      "heading": "Arts in general",
+      "parent": "N",
+      "folio": "0032",
+      "mount_angel_level": "Level 2 \u2014 Upper General Stacks"
+    },
+    {
+      "subclass": "Q",
+      "start": 1,
+      "end": 390,
+      "range_label": "Q1-390",
+      "heading": "Science (General) \u2014 incl. Cybernetics Q300-390 & Information theory Q350-390",
+      "parent": "Q",
+      "folio": "0034",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QA",
+      "start": 1,
+      "end": 939,
+      "range_label": "QA1-939",
+      "heading": "Mathematics",
+      "parent": "Q",
+      "folio": "0035",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QA",
+      "start": 75.5,
+      "end": 76.95,
+      "range_label": "QA75.5-76.95",
+      "heading": "Electronic computers. Computer science (Software QA76.75-76.765)",
+      "parent": "QA1-939",
+      "folio": "0035",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QA",
+      "start": 150,
+      "end": 272.5,
+      "range_label": "QA150-272.5",
+      "heading": "Algebra (Group theory, symmetry, number theory)",
+      "parent": "QA1-939",
+      "folio": "0035",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QA",
+      "start": 299.6,
+      "end": 433,
+      "range_label": "QA299.6-433",
+      "heading": "Analysis",
+      "parent": "QA1-939",
+      "folio": "0035",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QA",
+      "start": 440,
+      "end": 699,
+      "range_label": "QA440-699",
+      "heading": "Geometry. Trigonometry. Topology (Euclid QA451, Conics QA485)",
+      "parent": "QA1-939",
+      "folio": "0035",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QA",
+      "start": 801,
+      "end": 939,
+      "range_label": "QA801-939",
+      "heading": "Analytic mechanics",
+      "parent": "QA1-939",
+      "folio": "0035",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QB",
+      "start": 1,
+      "end": 991,
+      "range_label": "QB1-991",
+      "heading": "Astronomy (Theoretical astronomy, Planetary harmony, Cosmology)",
+      "parent": "Q",
+      "folio": "0036",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QC",
+      "start": 1,
+      "end": 999,
+      "range_label": "QC1-999",
+      "heading": "Physics (Atomic physics QC170-197, Acoustics/Sound QC221-246, Optics QC350-467)",
+      "parent": "Q",
+      "folio": "0037",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QD",
+      "start": 1,
+      "end": 999,
+      "range_label": "QD1-999",
+      "heading": "Chemistry (Inorganic QD146-197, Physical/Periodic Law QD450-801, Crystallography QD901-999)",
+      "parent": "Q",
+      "folio": "0038",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QE",
+      "start": 1,
+      "end": 996.5,
+      "range_label": "QE1-996.5",
+      "heading": "Geology (Mineralogy QE351-399.2, Paleontology QE701-760)",
+      "parent": "Q",
+      "folio": "0039",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QH",
+      "start": 1,
+      "end": 705.5,
+      "range_label": "QH1-705.5",
+      "heading": "Natural history (General). Biology (Evolution QH359-425, Ecology QH540-549.5)",
+      "parent": "Q",
+      "folio": "0040",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QK",
+      "start": 1,
+      "end": 989,
+      "range_label": "QK1-989",
+      "heading": "Botany (Spermatophyta QK474.8-495, Plant ecology QK900-989)",
+      "parent": "Q",
+      "folio": "0041",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QL",
+      "start": 1,
+      "end": 991,
+      "range_label": "QL1-991",
+      "heading": "Zoology (Invertebrates QL360-599.82, Chordates QL605-739.8)",
+      "parent": "Q",
+      "folio": "0042",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QM",
+      "start": 1,
+      "end": 695,
+      "range_label": "QM1-695",
+      "heading": "Human anatomy",
+      "parent": "Q",
+      "folio": "0043",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QP",
+      "start": 1,
+      "end": 981,
+      "range_label": "QP1-(981)",
+      "heading": "Physiology",
+      "parent": "Q",
+      "folio": "0044",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "QR",
+      "start": 1,
+      "end": 502,
+      "range_label": "QR1-502",
+      "heading": "Microbiology (Bacteria QR75-99.5, Virology QR355-502)",
+      "parent": "Q",
+      "folio": "0045",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "Z",
+      "start": 4,
+      "end": 115.5,
+      "range_label": "Z4-115.5",
+      "heading": "Books (General). Writing. Paleography. Manuscripts",
+      "parent": "Z",
+      "folio": "0047",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "Z",
+      "start": 116,
+      "end": 659,
+      "range_label": "Z116-659",
+      "heading": "Book industries and trade (Book design Z116.A3, Printing, Incunabula Z240-241.5)",
+      "parent": "Z",
+      "folio": "0047",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "Z",
+      "start": 662,
+      "end": 1000.5,
+      "range_label": "Z662-1000.5",
+      "heading": "Libraries. Library science. Information science",
+      "parent": "Z",
+      "folio": "0047",
+      "mount_angel_level": "Main Entry & Level 1"
+    },
+    {
+      "subclass": "Z",
+      "start": 679,
+      "end": 680,
+      "range_label": "Z679-680",
+      "heading": "Library buildings. Library architecture (Planning, space utilization, lighting)",
+      "parent": "Z662-1000.5",
+      "folio": "0047",
+      "mount_angel_level": "Main Entry & Level 1"
+    },
+    {
+      "subclass": "Z",
+      "start": 693,
+      "end": 695.83,
+      "range_label": "Z693-695.83",
+      "heading": "Cataloging",
+      "parent": "Z662-1000.5",
+      "folio": "0048",
+      "mount_angel_level": "Main Entry & Level 1"
+    },
+    {
+      "subclass": "Z",
+      "start": 696,
+      "end": 697,
+      "range_label": "Z696-697",
+      "heading": "Classification and notation (LCC, Dewey Decimal, UDC, Faceted schemes)",
+      "parent": "Z662-1000.5",
+      "folio": "0048",
+      "mount_angel_level": "Main Entry & Level 1"
+    },
+    {
+      "subclass": "Z",
+      "start": 698,
+      "end": 698,
+      "range_label": "Z698",
+      "heading": "Shelflisting. Author notation (Cutter numbers)",
+      "parent": "Z662-1000.5",
+      "folio": "0048",
+      "mount_angel_level": "Main Entry & Level 1"
+    },
+    {
+      "subclass": "Z",
+      "start": 699,
+      "end": 699.5,
+      "range_label": "Z699-699.5",
+      "heading": "Machine methods of information and retrieval. Mechanized bibliographic control",
+      "parent": "Z662-1000.5",
+      "folio": "0048",
+      "mount_angel_level": "Main Entry & Level 1"
+    },
+    {
+      "subclass": "Z",
+      "start": 703.5,
+      "end": 703.5,
+      "range_label": "Z703.5",
+      "heading": "Stack management. Disposition of books on shelves, etc.",
+      "parent": "Z662-1000.5",
+      "folio": "0048",
+      "mount_angel_level": "Main Entry & Level 1"
+    },
+    {
+      "subclass": "Z",
+      "start": 1001,
+      "end": 8999,
+      "range_label": "Z1001-8999",
+      "heading": "General, National, Subject & Personal bibliography",
+      "parent": "Z",
+      "folio": "0049",
+      "mount_angel_level": "Level 1 \u2014 Lower Stacks & Rare/Archival Vaults"
+    },
+    {
+      "subclass": "ZA",
+      "start": 3038,
+      "end": 5190,
+      "range_label": "ZA3038-5190",
+      "heading": "Information resources (General) \u2014 Electronic networks, databases, digital media",
+      "parent": "Z",
+      "folio": "0050",
+      "mount_angel_level": "Main Entry & Level 1"
+    }
+  ]
+}

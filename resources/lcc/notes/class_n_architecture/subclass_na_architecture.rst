@@ -1,0 +1,1 @@
+Primary architectural anchor across the Five-Org Orders Constellation: Vitruvius's *De Architectura* shelves at ``NA2515``, Vignola's *Regola delli cinque ordini* at ``NA2810–NA2817``, and monastic abbey architecture at ``NA4590–NA5621``.

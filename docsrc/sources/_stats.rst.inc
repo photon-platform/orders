@@ -36,11 +36,19 @@
      - —
      - 6
      - —
+   * - :doc:`Library of Congress Classification (LCC) </lcc/index>`
+     - Washington, D.C. · US Public Domain
+     - 50
+     - 15
+     - EN · Summary · Notes
+     - —
+     - 9
+     - —
    * - **Total**
      - —
-     - **106**
-     - **29**
+     - **156**
+     - **44**
      - —
      - **—**
-     - **21**
+     - **30**
      - **—**

@@ -1,0 +1,449 @@
+{
+  "edition": "lcc",
+  "title": "Library of Congress Classification Outlines (Classes B, N, Q, Z)",
+  "source_authority": "Library of Congress, Policy, Training, and Cooperative Programs Division (US Public Domain)",
+  "sources": [
+    {
+      "file": "lcco_b.pdf",
+      "class": "B",
+      "title": "Class B \u2014 Philosophy, Psychology, Religion",
+      "url": "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_b.pdf",
+      "sha256": "00b2f90f4bfaf1256b8f3048de917b00fec59b119b360ceda29a2d80d7e4f78a",
+      "pages": 23,
+      "folio_start": "0001",
+      "folio_end": "0023"
+    },
+    {
+      "file": "lcco_n.pdf",
+      "class": "N",
+      "title": "Class N \u2014 Fine Arts (including NA Architecture)",
+      "url": "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_n.pdf",
+      "sha256": "daf5cb94c84251a1ee166641e4ad97e3e3f9edc372035c0933c84a01b340c099",
+      "pages": 9,
+      "folio_start": "0024",
+      "folio_end": "0032"
+    },
+    {
+      "file": "lcco_q.pdf",
+      "class": "Q",
+      "title": "Class Q \u2014 Science (including QA Mathematics & QD Chemistry)",
+      "url": "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_q.pdf",
+      "sha256": "34db61d912e62aa3220052e6bfb5ee64d253ee1629fdd6b24aedbf4a5c4d5fcd",
+      "pages": 13,
+      "folio_start": "0033",
+      "folio_end": "0045"
+    },
+    {
+      "file": "lcco_z.pdf",
+      "class": "Z",
+      "title": "Class Z \u2014 Bibliography, Library Science, Information Resources",
+      "url": "https://www.loc.gov/aba/cataloging/classification/lcco/lcco_z.pdf",
+      "sha256": "236ffd5a66fd212bef09c6ba1a3269df0e709b3eb695556c6133f2619d4bdcc0",
+      "pages": 5,
+      "folio_start": "0046",
+      "folio_end": "0050"
+    }
+  ],
+  "folios": {
+    "0001": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 1,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0002": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 2,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0003": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 3,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0004": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 4,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0005": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 5,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0006": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 6,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0007": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 7,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0008": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 8,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0009": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 9,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0010": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 10,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0011": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 11,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0012": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 12,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0013": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 13,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0014": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 14,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0015": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 15,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0016": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 16,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0017": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 17,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0018": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 18,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0019": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 19,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0020": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 20,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0021": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 21,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0022": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 22,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0023": {
+      "source_pdf": "lcco_b.pdf",
+      "source_class": "B",
+      "source_page": 23,
+      "source_pages_total": 23,
+      "width": 1275,
+      "height": 1651
+    },
+    "0024": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 1,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0025": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 2,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0026": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 3,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0027": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 4,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0028": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 5,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0029": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 6,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0030": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 7,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0031": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 8,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0032": {
+      "source_pdf": "lcco_n.pdf",
+      "source_class": "N",
+      "source_page": 9,
+      "source_pages_total": 9,
+      "width": 1275,
+      "height": 1651
+    },
+    "0033": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 1,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0034": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 2,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0035": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 3,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0036": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 4,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0037": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 5,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0038": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 6,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0039": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 7,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0040": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 8,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0041": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 9,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0042": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 10,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0043": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 11,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0044": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 12,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0045": {
+      "source_pdf": "lcco_q.pdf",
+      "source_class": "Q",
+      "source_page": 13,
+      "source_pages_total": 13,
+      "width": 1275,
+      "height": 1651
+    },
+    "0046": {
+      "source_pdf": "lcco_z.pdf",
+      "source_class": "Z",
+      "source_page": 1,
+      "source_pages_total": 5,
+      "width": 1275,
+      "height": 1651
+    },
+    "0047": {
+      "source_pdf": "lcco_z.pdf",
+      "source_class": "Z",
+      "source_page": 2,
+      "source_pages_total": 5,
+      "width": 1275,
+      "height": 1651
+    },
+    "0048": {
+      "source_pdf": "lcco_z.pdf",
+      "source_class": "Z",
+      "source_page": 3,
+      "source_pages_total": 5,
+      "width": 1275,
+      "height": 1651
+    },
+    "0049": {
+      "source_pdf": "lcco_z.pdf",
+      "source_class": "Z",
+      "source_page": 4,
+      "source_pages_total": 5,
+      "width": 1275,
+      "height": 1651
+    },
+    "0050": {
+      "source_pdf": "lcco_z.pdf",
+      "source_class": "Z",
+      "source_page": 5,
+      "source_pages_total": 5,
+      "width": 1275,
+      "height": 1651
+    }
+  }
+}

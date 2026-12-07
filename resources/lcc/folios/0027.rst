@@ -1,0 +1,11 @@
+:folio: 0027
+:page: N p. 4
+:language: en
+:unit: class_n_architecture/sculpture_drawing_painting
+
+Sculpture, Drawing & Painting (NB–ND)
+=====================================
+
+**Subclass NB — Sculpture**
+
+- ``NB1-1952`` — Sculpture (``NB60-1115`` History; ``NB1160-1195`` Designs and technique; ``NB1203-1270`` Special materials; ``NB1293-1895`` Special forms: portrait, equestrian, monuments, religious shrines)

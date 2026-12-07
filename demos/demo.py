@@ -9,8 +9,10 @@ from photon_platform.orders import (
     MOUNT_ANGEL_SHELF_MAP,
     PMESTFacetFormula,
     load_shelf,
+    mount_angel_bay_for_call_number,
     parse_lcc_call_number,
     render_information_orders_svg,
+    render_mount_angel_lcc_svg,
 )
 
 
@@ -41,10 +43,18 @@ def main() -> None:
     print(f"\n=== Ranganathan PMEST Synthesis ===\n  {pmest.colon_notation}")
 
     repo_root = Path(__file__).resolve().parents[1]
-    svg_path = repo_root / "docsrc" / "_static" / "images" / "information_orders_morphologies.svg"
-    svg_path.parent.mkdir(parents=True, exist_ok=True)
+    img_dir = repo_root / "docsrc" / "_static" / "images"
+    img_dir.mkdir(parents=True, exist_ok=True)
+    svg_path = img_dir / "information_orders_morphologies.svg"
     svg_path.write_text(render_information_orders_svg(), encoding="utf-8")
-    print(f"\nGenerated SVG diagram: {svg_path}")
+    ma_svg = img_dir / "mount_angel_lcc_section.svg"
+    ma_svg.write_text(render_mount_angel_lcc_svg(), encoding="utf-8")
+    print(f"\nGenerated SVG diagrams: {svg_path}, {ma_svg}")
+    print("\n=== Mount Angel Call-Number Resolution ===")
+    for call_str in ("NA2810 .V5 1562", "BX3001 .B4", "QA451 .H4 1926", "Z696 .U4"):
+        bay = mount_angel_bay_for_call_number(call_str)
+        lvl = bay["mount_angel_level"]
+        print(f"  {bay['call_number']} -> {lvl} ({bay['elevation_ft']}) [{bay['folio_ref']}]")
 
 
 if __name__ == "__main__":

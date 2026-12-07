@@ -1,0 +1,11 @@
+:folio: 0030
+:page: N p. 7
+:language: en
+:unit: class_n_architecture/prints_decorative_arts
+
+Print Media, Decorative Arts & General Arts (NE–NX)
+===================================================
+
+**Subclass NE — Print media**
+
+- ``NE1-3002`` — Print media (``NE1-978`` Printmaking and engraving; ``NE1000-1352`` Wood engraving; ``NE1400-1879`` Metal engraving & copperplates; ``NE1940-2232.5`` Etching and aquatint; ``NE2250-2570`` Lithography; ``NE2800-2880`` Printing of engravings)

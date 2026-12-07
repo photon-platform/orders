@@ -1,0 +1,17 @@
+:folio: 0037
+:page: Q p. 5
+:language: en
+:unit: class_q_science/astronomy_physics_chemistry
+
+Subclass QC — Physics (Atomic Physics, Acoustics & Optics)
+==========================================================
+
+**Subclass QC — Physics**
+
+- ``QC1-999`` — Physics
+
+  - ``QC81-114`` — Weights and measures; ``QC120-168.85`` Descriptive and experimental mechanics
+  - ``QC170-197`` — **Atomic physics. Constitution and properties of matter** *(including molecular physics, relativity, quantum theory, and solid state physics)*
+  - ``QC221-246`` — **Acoustics. Sound**
+  - ``QC251-338.5`` — Heat & Thermodynamics; ``QC350-467`` **Optics. Light & Spectroscopy**
+  - ``QC501-798`` — Electricity, Magnetism, Nuclear and particle physics; ``QC851-999`` Meteorology

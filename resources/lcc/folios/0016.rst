@@ -1,0 +1,16 @@
+:folio: 0016
+:page: B p. 16
+:language: en
+:unit: class_b_monasticism/christianity_theology
+
+Subclass BS — The Bible
+=======================
+
+**Subclass BS — The Bible**
+
+- ``BS1-2970`` — The Bible
+
+  - ``BS1-115`` — Early versions; ``BS125-355`` Modern texts and versions
+  - ``BS410-680`` — Works about the Bible (Criticism, interpretation, ``BS650-667`` Bible and science)
+  - ``BS701-1830`` — Old Testament
+  - ``BS1901-2970`` — New Testament

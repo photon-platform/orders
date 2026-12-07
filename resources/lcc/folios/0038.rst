@@ -1,0 +1,18 @@
+:folio: 0038
+:page: Q p. 6
+:language: en
+:unit: class_q_science/astronomy_physics_chemistry
+
+Subclass QD — Chemistry & Crystallography (QD1–999)
+===================================================
+
+**Subclass QD — Chemistry**
+
+- ``QD1-999`` — **Chemistry**
+
+  - ``QD1-65`` — General (including alchemy)
+  - ``QD71-142`` — Analytical chemistry
+  - ``QD146-197`` — **Inorganic chemistry**
+  - ``QD241-441`` — Organic chemistry (``QD415-436`` Biochemistry)
+  - ``QD450-801`` — **Physical and theoretical chemistry** *(Mendeleev's Periodic Law & Janet Left-Step tables ``QD467``; Radiation & Photochemistry)*
+  - ``QD901-999`` — **Crystallography** *(32 crystallographic point groups & 230 space groups)*

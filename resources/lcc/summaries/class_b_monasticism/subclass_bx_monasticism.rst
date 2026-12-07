@@ -1,0 +1,1 @@
+Subclass BX Christian Denominations featuring BX2400–4563 Monasticism and Religious Orders, BX2890–4192 Religious Orders of Men (Benedictines BX3001–3050), and BX4600–4644 Churches, Cathedrals, and Abbeys.

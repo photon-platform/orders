@@ -1,0 +1,21 @@
+:folio: 0025
+:page: N p. 2
+:language: en
+:unit: class_n_architecture/overview_visual_arts
+
+Subclass N — Visual Arts
+========================
+
+**Subclass N — Visual arts**
+
+- ``N1-(9211)`` — Visual arts
+
+  - ``N1-58`` — General
+  - ``N61-72`` — Theory. Philosophy. Aesthetics of the visual arts
+  - ``N81-390`` — Study and teaching. Research
+  - ``N400-3990`` — Art museums, galleries, etc.
+  - ``N4390-5098`` — Exhibitions; ``N5198-5299`` Private collections
+  - ``N5300-7418`` — History; ``N7420-7525.8`` General works
+  - ``N7560-8266`` — Special subjects of art
+  - ``N8350-8356`` — Art as a profession. Artists; ``N8510-8553`` Art studios, materials
+  - ``N8554-8585`` — Examination and conservation; ``N8700-9165`` Art and the state. Public art

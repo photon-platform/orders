@@ -1,0 +1,15 @@
+:folio: 0011
+:page: B p. 11
+:language: en
+:unit: class_b_monasticism/world_religions
+
+Subclass BM — Judaism
+=====================
+
+**Subclass BM — Judaism**
+
+- ``BM1-990`` — Judaism
+
+  - ``BM480-488.8`` — Pre-Talmudic Jewish literature (non-Biblical)
+  - ``BM495-532`` — Sources of Jewish religion. Rabbinical literature (Mishnah, Talmud, Midrash, Halacha, Cabala)
+  - ``BM600-747`` — Dogmatic & Practical Judaism (Liturgy, Festivals, Ethics)

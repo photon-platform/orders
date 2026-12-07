@@ -26,16 +26,21 @@ from photon_platform.orders import (
     janet_coordinates,
     janet_period_lengths,
     load_dewey_1876,
+    load_lcc_schedules,
     load_shelf,
     lookup_dewey_1876,
+    lookup_lcc_range,
     madelung_subshells,
+    mount_angel_bay_for_call_number,
     parse_lcc_call_number,
     plan_harvest,
     render_information_orders_svg,
     render_iupac_periodic_svg,
     render_janet_periodic_svg,
+    render_mount_angel_lcc_svg,
     render_nature_taxonomy_svg,
     search_dewey_1876,
+    search_lcc_schedules,
     telluric_helix_point,
 )
 from photon_platform.orders.app import run
@@ -157,9 +162,38 @@ def test_dewey_pmest_skos_and_cli() -> None:
     assert run(["periodic", "--z", "6", "--json"]) == 0
 
 
+def test_lcc_schedules_and_mount_angel_bay_model() -> None:
+    """Verify 50-folio LCC schedules JSON, call-number range lookup, Mount Angel bays, and SVG."""
+    entries = load_lcc_schedules()
+    assert len(entries) >= 60
+    vit_ranges = lookup_lcc_range("NA2515 .V5 1567")
+    assert vit_ranges[0].range_label == "NA2500-2599"
+    assert vit_ranges[-1].range_label == "NA1-9428"
+
+    ben_bay = mount_angel_bay_for_call_number("BX3001 .B4")
+    assert ben_bay["mount_angel_level"] == "Mezzanine Reference Gallery"
+    assert ben_bay["primary_schedule"]["range_label"] == "BX2890-4192"
+    assert ben_bay["folio_ref"] == "lcc:0021"
+
+    euc_bay = mount_angel_bay_for_call_number("QA451 .H4 1926")
+    assert "Level 1" in euc_bay["mount_angel_level"]
+    assert euc_bay["primary_schedule"]["range_label"] == "QA440-699"
+
+    lib_bay = mount_angel_bay_for_call_number("Z696 .U4")
+    assert "Main Entry" in lib_bay["mount_angel_level"]
+    assert lib_bay["primary_schedule"]["range_label"] == "Z696-697"
+
+    hits = search_lcc_schedules("Monasticism")
+    assert any(h.range_label == "BX2400-4563" for h in hits)
+
+    svg = render_mount_angel_lcc_svg()
+    assert "<script" not in svg.lower()
+    assert ET.fromstring(svg).tag.endswith("svg")
+
+
 def test_multi_book_assembler_idempotent() -> None:
-    """Verify all three consolidated editions pass structural audit with zero drift."""
-    assert set(EDITIONS.keys()) == {"dewey_1876", "linnaeus_1735", "mendeleev_1869"}
+    """Verify all four consolidated editions pass structural audit with zero drift."""
+    assert set(EDITIONS.keys()) == {"dewey_1876", "lcc", "linnaeus_1735", "mendeleev_1869"}
     for ed in sorted(EDITIONS):
         res = assemble_edition(ed, repo_root=REPO_ROOT, write=False)
         assert res["ok"] is True, f"{ed} audit failed: {res['audit']}"

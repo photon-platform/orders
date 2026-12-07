@@ -1,0 +1,1 @@
+Self-referential architectural bridge: Alvar Aalto's Mount Angel Abbey Library is both an exemplar of ``Z679-680`` (Library buildings & lighting) and a living spatial instantiation of the LCC schedules themselves.

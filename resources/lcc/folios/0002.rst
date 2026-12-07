@@ -1,0 +1,23 @@
+:folio: 0002
+:page: B p. 2
+:language: en
+:unit: class_b_monasticism/overview_philosophy
+
+Subclass B — Philosophy (General)
+=================================
+
+**Subclass B — Philosophy (General)**
+
+- ``B1-5802`` — Philosophy (General)
+
+  - ``B69-99`` — General works
+  - ``B108-5802`` — By period (including individual philosophers and schools of philosophy)
+
+    - ``B108-708`` — Ancient
+    - ``B720-765`` — Medieval
+    - ``B770-785`` — Renaissance
+    - ``B790-5802`` — Modern
+
+      - ``B808-849`` — Special topics and schools of philosophy
+      - ``B850-5739`` — By region or country
+      - ``B5800-5802`` — By religion

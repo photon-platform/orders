@@ -1,0 +1,14 @@
+:folio: 0006
+:page: B p. 6
+:language: en
+:unit: class_b_monasticism/overview_philosophy
+
+Subclass BH — Aesthetics
+========================
+
+**Subclass BH — Aesthetics**
+
+- ``BH1-301`` — Aesthetics
+
+  - ``BH81-208`` — History
+  - ``BH301`` — Special topics

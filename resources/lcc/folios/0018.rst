@@ -1,0 +1,15 @@
+:folio: 0018
+:page: B p. 18
+:language: en
+:unit: class_b_monasticism/christianity_theology
+
+Subclass BV — Practical Theology (Part 1)
+=========================================
+
+**Subclass BV — Practical Theology**
+
+- ``BV1-5099`` — Practical Theology
+
+  - ``BV5-530`` — Worship (Public and private): ``BV30-135`` The Church year, ``BV150-168`` Christian symbols and symbolism, ``BV169-199`` Liturgy and ritual, ``BV301-530`` Hymnology
+  - ``BV590-1652`` — Ecclesiastical theology (``BV659-683`` Ministry & Clergy; ``BV800-873`` Sacraments)
+  - ``BV2000-3705`` — Missions; ``BV4000-4470`` Pastoral theology

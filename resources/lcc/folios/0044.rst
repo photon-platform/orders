@@ -1,0 +1,11 @@
+:folio: 0044
+:page: Q p. 12
+:language: en
+:unit: class_q_science/natural_history_biology
+
+Subclass QP — Physiology
+========================
+
+**Subclass QP — Physiology**
+
+- ``QP1-(981)`` — Physiology (``QP351-495`` Neurophysiology and neuropsychology; ``QP501-801`` Animal biochemistry; ``QP901-(981)`` Experimental pharmacology)

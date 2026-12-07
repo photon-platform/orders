@@ -1,0 +1,20 @@
+{
+  "folio": "0024",
+  "page": "N p. 1",
+  "unit": "class_n_architecture/overview_visual_arts",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0024.g1.png",
+      "bbox": [
+        108,
+        122,
+        1163,
+        802
+      ],
+      "caption": "Official Library of Congress Classification Outline cover banner for Class N \u2014 Fine Arts (including Subclass NA Architecture).",
+      "publish_png": true
+    }
+  ]
+}

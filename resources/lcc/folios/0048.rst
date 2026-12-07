@@ -1,0 +1,21 @@
+:folio: 0048
+:page: Z p. 3
+:language: en
+:unit: class_z_library_science/cataloging_classification
+
+Subclass Z (Part 2) — Cataloging, Classification & Stack Management (Z681–1003.5)
+=================================================================================
+
+**Subclass Z (continued) — Cataloging, Classification, Shelflisting & Stack Management**
+
+- ``Z681-686`` — Reproduction, Trustees, Personnel, Finance, **``Z684-685`` Supplies. Shelving. Bookstacks**
+- ``Z687-718.85`` — The collections. The books (``Z688`` Special collections; ``Z689-689.8`` Acquisition)
+- ``Z693-695.83`` — **Cataloging** (``Z695.9-695.94`` Indexing & Abstracting; ``Z695.95`` Alphabetizing & Filing)
+- ``Z696-697`` — **Classification and notation** *(The home schedule for LCC itself, Dewey Decimal, UDC, and Ranganathan's Colon Classification)*
+- ``Z698`` — **Shelflisting. Author notation** *(Cutter decimal shelf-order rules)*
+- ``Z699-699.5`` — **Machine methods of information and retrieval. Mechanized bibliographic control**
+- ``Z700-701.5`` — Bookbinding, preservation, conservation and restoration
+- ``Z703.5`` — **Stack management. Disposition of books on shelves, etc.**
+- ``Z711-718.85`` — Public services, Reference, Circulation, Library extension
+- ``Z719-1000.5`` — Libraries (General), Library history & catalogs, Book collecting
+- ``Z1001-1121`` — General bibliography (``Z1001`` Theory, philosophy, documentation)

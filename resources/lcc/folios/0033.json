@@ -1,0 +1,20 @@
+{
+  "folio": "0033",
+  "page": "Q p. 1",
+  "unit": "class_q_science/overview_general",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0033.g1.png",
+      "bbox": [
+        108,
+        122,
+        1163,
+        1030
+      ],
+      "caption": "Official Library of Congress Classification Outline cover banner for Class Q \u2014 Science (QA Mathematics, QD Chemistry, QH-QL Natural History).",
+      "publish_png": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+:folio: 0024
+:page: N p. 1
+:language: en
+:unit: class_n_architecture/overview_visual_arts
+
+Class N Overview & Subclass N — Visual Arts
+===========================================
+
+LIBRARY OF CONGRESS CLASSIFICATION OUTLINE
+
+**CLASS N — FINE ARTS**
+
+- **Subclass N** — Visual arts
+- **Subclass NA** — Architecture
+- **Subclass NB** — Sculpture
+- **Subclass NC** — Drawing. Design. Illustration
+- **Subclass ND** — Painting
+- **Subclass NE** — Print media
+- **Subclass NK** — Decorative arts
+- **Subclass NX** — Arts in general

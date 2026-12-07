@@ -1,0 +1,27 @@
+:folio: 0001
+:page: B p. 1
+:language: en
+:unit: class_b_monasticism/overview_philosophy
+
+Class B Overview & Philosophy Subclasses (B–BJ)
+===============================================
+
+LIBRARY OF CONGRESS CLASSIFICATION OUTLINE
+
+**CLASS B — PHILOSOPHY. PSYCHOLOGY. RELIGION**
+
+- **Subclass B** — Philosophy (General)
+- **Subclass BC** — Logic
+- **Subclass BD** — Speculative philosophy
+- **Subclass BF** — Psychology
+- **Subclass BH** — Aesthetics
+- **Subclass BJ** — Ethics
+- **Subclass BL** — Religions. Mythology. Rationalism
+- **Subclass BM** — Judaism
+- **Subclass BP** — Islam. Bahaism. Theosophy, etc.
+- **Subclass BQ** — Buddhism
+- **Subclass BR** — Christianity
+- **Subclass BS** — The Bible
+- **Subclass BT** — Doctrinal Theology
+- **Subclass BV** — Practical Theology
+- **Subclass BX** — Christian Denominations

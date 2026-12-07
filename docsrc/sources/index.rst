@@ -26,3 +26,8 @@ Captured Primary Witnesses
    - *Опытъ системы элементовъ* (St. Petersburg broadside, 17 Feb / 1 Mar 1869) and *Die periodische Gesetzmässigkeit der chemischen Elemente — Tabelle II* (*Annalen der Chemie*, 1871).
    - **Witnesses:** Public-domain archival plates (3 high-contrast scans inverted as dark plates).
    - **Paired Model:** :mod:`photon_platform.orders.models.periodic` (all 118 elements, exact Madelung ``(n + l, n)`` subshell filling, Charles Janet 1928 Left-Step ``2k^2`` symmetry, IUPAC table, and 3D *Vis Tellurique* helix).
+
+4. **Library of Congress Classification Outlines (B, N, Q, Z) —** :doc:`/lcc/index`
+   - *Library of Congress Classification Outlines: Class B (Philosophy, Psychology, Religion), Class N (Fine Arts / Architecture), Class Q (Science / Mathematics / Chemistry / Natural History), and Class Z (Bibliography & Library Science)*.
+   - **Witnesses:** Official US Public-Domain Library of Congress PDFs (``lcco_b.pdf``, ``lcco_n.pdf``, ``lcco_q.pdf``, ``lcco_z.pdf`` — 50 crisp folios, 9 dark-plate schedule banners).
+   - **Paired Model:** ``resources/lcc/schedules_na_qa_bx_z.json`` and :mod:`photon_platform.orders.models.lcc_schedules` (range lookup, call-number resolution, and spatial mapping to Alvar Aalto's Mount Angel Abbey Library).

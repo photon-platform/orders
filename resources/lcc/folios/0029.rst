@@ -1,0 +1,11 @@
+:folio: 0029
+:page: N p. 6
+:language: en
+:unit: class_n_architecture/sculpture_drawing_painting
+
+Subclass ND — Painting
+======================
+
+**Subclass ND — Painting**
+
+- ``ND25-3416`` — Painting (``ND49-813`` History; ``ND1288-1460`` Special subjects; ``ND1470-1625`` Technique and materials; ``ND2550-2733`` Mural painting; ``ND2889-3416`` Illuminating of manuscripts and books)

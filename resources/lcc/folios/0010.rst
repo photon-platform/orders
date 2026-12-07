@@ -1,0 +1,12 @@
+:folio: 0010
+:page: B p. 10
+:language: en
+:unit: class_b_monasticism/world_religions
+
+Subclass BL (concluded) — Arctic Regions & Rationalism
+======================================================
+
+**Subclass BL (concluded)**
+
+- ``BL2670`` — Arctic regions
+- ``BL2700-2790`` — Rationalism

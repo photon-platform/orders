@@ -1,0 +1,20 @@
+{
+  "folio": "0048",
+  "page": "Z p. 3",
+  "unit": "class_z_library_science/cataloging_classification",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0048.g1.png",
+      "bbox": [
+        118,
+        122,
+        1076,
+        1507
+      ],
+      "caption": "Official LCC Subclass Z outline (Z681-1003.5) defining Shelving/Bookstacks (Z684-685), Classification and Notation (Z696-697), Shelflisting (Z698), and Stack Management (Z703.5).",
+      "publish_png": true
+    }
+  ]
+}

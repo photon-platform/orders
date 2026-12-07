@@ -1,0 +1,14 @@
+:folio: 0049
+:page: Z p. 4
+:language: en
+:unit: class_z_library_science/bibliography_za_information
+
+Bibliography & Subclass ZA — Information Resources (Z1003.8–ZA5190)
+===================================================================
+
+**Subclass Z (concluded) — General, National, Subject & Personal Bibliography**
+
+- ``Z1003.8-1004`` — Biography of bibliographers; ``Z1011-1017`` General bibliographies; ``Z1019-1033`` Special classes of books (rare books, reprints)
+- ``Z1201-4980`` — National bibliography (America ``Z1201-1946``, Europe ``Z2000-2959``, Asia ``Z3001-3496``, Africa ``Z3501-3975``, Australia/Oceania ``Z4001-4980``)
+- ``Z5051-7999`` — Subject bibliography (Subjects arranged in alphabetical sequence)
+- ``Z8001-8999`` — Personal bibliography (Names of individuals arranged in alphabetical sequence)

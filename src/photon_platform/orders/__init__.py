@@ -14,6 +14,7 @@ from .catalog import (
 )
 from .harvester import MirrorRecord, harvest_work, load_provenance, plan_harvest
 from .models import (
+    DEFAULT_LCC_SCHEDULES_PATH,
     ELEMENTS_118,
     LINNAEUS_1735_KINGDOMS,
     MENDELEEV_PREDICTIONS,
@@ -23,6 +24,7 @@ from .models import (
     ElementSpec,
     JanetCell,
     KingdomSpec,
+    LCCScheduleRange,
     MendeleevPrediction,
     TaxonNode,
     compare_1876_to_modern,
@@ -31,12 +33,17 @@ from .models import (
     janet_coordinates,
     janet_period_lengths,
     load_dewey_1876,
+    load_lcc_schedules,
     lookup_dewey_1876,
+    lookup_lcc_range,
     madelung_subshells,
+    mount_angel_bay_for_call_number,
     render_iupac_periodic_svg,
     render_janet_periodic_svg,
+    render_mount_angel_lcc_svg,
     render_nature_taxonomy_svg,
     search_dewey_1876,
+    search_lcc_schedules,
     telluric_helix_point,
 )
 from .parametric import (
@@ -55,9 +62,10 @@ from .parametric import (
     render_information_orders_svg,
 )
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 __all__ = [
+    "DEFAULT_LCC_SCHEDULES_PATH",
     "DEFAULT_SHELF_PATH",
     "DEWEY_1876_CLASSES",
     "EDITIONS",
@@ -79,6 +87,7 @@ __all__ = [
     "KingdomSpec",
     "LCCCallNumber",
     "LCCClassSpec",
+    "LCCScheduleRange",
     "MendeleevPrediction",
     "MirrorRecord",
     "MountAngelShelfZone",
@@ -97,16 +106,21 @@ __all__ = [
     "janet_coordinates",
     "janet_period_lengths",
     "load_dewey_1876",
+    "load_lcc_schedules",
     "load_provenance",
     "load_shelf",
     "lookup_dewey_1876",
+    "lookup_lcc_range",
     "madelung_subshells",
+    "mount_angel_bay_for_call_number",
     "parse_lcc_call_number",
     "plan_harvest",
     "render_information_orders_svg",
     "render_iupac_periodic_svg",
     "render_janet_periodic_svg",
+    "render_mount_angel_lcc_svg",
     "render_nature_taxonomy_svg",
     "search_dewey_1876",
+    "search_lcc_schedules",
     "telluric_helix_point",
 ]

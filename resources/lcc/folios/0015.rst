@@ -1,0 +1,16 @@
+:folio: 0015
+:page: B p. 15
+:language: en
+:unit: class_b_monasticism/christianity_theology
+
+Christianity, Scripture & Theology (BR–BV)
+==========================================
+
+**Subclass BR — Christianity**
+
+- ``BR1-1725`` — Christianity
+
+  - ``BR60-67`` — Early Christian literature. Fathers of the Church, etc.
+  - ``BR130-133.5`` — Christian antiquities. Archaeology. Museums
+  - ``BR140-1510`` — History (``BR160-275`` Early and medieval; ``BR280`` Renaissance & Reformation; ``BR290-481`` Modern period)
+  - ``BR1690-1725`` — Biography

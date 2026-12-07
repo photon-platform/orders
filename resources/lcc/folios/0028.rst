@@ -1,0 +1,11 @@
+:folio: 0028
+:page: N p. 5
+:language: en
+:unit: class_n_architecture/sculpture_drawing_painting
+
+Subclass NC — Drawing, Design & Illustration
+============================================
+
+**Subclass NC — Drawing. Design. Illustration**
+
+- ``NC1-1940`` — Drawing. Design. Illustration (``NC50-266`` History of drawing; ``NC703-725`` General works; ``NC730-758`` Technique & perspective; ``NC950-(996)`` Illustration; ``NC997-1003`` Commercial art; ``NC1800-1850`` Posters)

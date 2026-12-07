@@ -1,0 +1,1 @@
+Maps directly onto Carl Linnaeus's *Systema Naturae* (1735) across QE351 (Mineralogy), QK (Botany — mirrored in ``phi-WORKS/propagate``), QL (Zoology), and QR (Microbiology — Woese's Archaea and Bacteria).

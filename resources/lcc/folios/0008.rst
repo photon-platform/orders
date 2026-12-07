@@ -1,0 +1,16 @@
+:folio: 0008
+:page: B p. 8
+:language: en
+:unit: class_b_monasticism/world_religions
+
+World Religions & Comparative Traditions (BL–BQ)
+================================================
+
+**Subclass BL — Religions. Mythology. Rationalism**
+
+- ``BL1-2790`` — Religions. Mythology. Rationalism
+
+  - ``BL1-50`` — Religion (General); ``BL51-65`` Philosophy of religion
+  - ``BL70-71`` — Sacred books (General); ``BL175-190`` Natural theology; ``BL239-265`` Religion and science
+  - ``BL300-325`` — The myth. Comparative mythology; ``BL350-385`` Classification of religions
+  - ``BL660-1060`` — History and principles of religions by culture (Indo-European, Classical ``BL700-820``, Germanic & Norse ``BL830-875``, Asian & Oriental ``BL1000-2370``)

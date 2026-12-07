@@ -1,0 +1,17 @@
+:folio: 0019
+:page: B p. 19
+:language: en
+:unit: class_b_monasticism/christianity_theology
+
+Subclass BV — Practical Theology (Part 2: Asceticism & Mysticism)
+=================================================================
+
+**Subclass BV (concluded)**
+
+- ``BV4200-4317`` — Preaching. Homiletics
+- ``BV4485-5099`` — Practical religion. The Christian life
+
+  - ``BV4625-4780`` — Moral theology (``BV4630-4647`` Virtues)
+  - ``BV4800-4897`` — Works of meditation and devotion
+  - ``BV5015-5068`` — Asceticism
+  - ``BV5070-5095`` — Mysticism

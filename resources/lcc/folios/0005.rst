@@ -1,0 +1,13 @@
+:folio: 0005
+:page: B p. 5
+:language: en
+:unit: class_b_monasticism/overview_philosophy
+
+Subclass BF — Psychology
+========================
+
+**Subclass BF — Psychology**
+
+- ``BF1-990`` — Psychology (``BF38-64`` Philosophy; ``BF173-175.5`` Psychoanalysis; ``BF180-198.7`` Experimental psychology; ``BF203`` Gestalt psychology; ``BF309-499`` Consciousness & Cognition; ``BF712-724.85`` Developmental psychology)
+- ``BF1001-1389`` — Parapsychology
+- ``BF1404-2055`` — Occult sciences

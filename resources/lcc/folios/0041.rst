@@ -1,0 +1,14 @@
+:folio: 0041
+:page: Q p. 9
+:language: en
+:unit: class_q_science/natural_history_biology
+
+Subclass QK — Botany
+====================
+
+**Subclass QK — Botany**
+
+- ``QK1-989`` — **Botany** *(Linnaeus's Regnum Vegetabile & ``phi-WORKS/propagate`` flora)*
+
+  - ``QK474.8-495`` — Spermatophyta. Phanerogams (Gymnosperms ``QK494-494.5``, Angiosperms ``QK495``)
+  - ``QK504-(638)`` — Cryptogams; ``QK640-(707)`` Plant anatomy; ``QK710-899`` Plant physiology; ``QK900-989`` Plant ecology

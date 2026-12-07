@@ -1,0 +1,1 @@
+Core Mount Angel Abbey focal schedule: BX2400–4563 (Monasticism) and BX2890–4192 (Religious Orders of Men, housing the Rule of St. Benedict at BX3001–3050). Wired directly to ``MOUNT_ANGEL_SHELF_MAP`` in ``photon_platform.orders.models.lcc_schedules``.

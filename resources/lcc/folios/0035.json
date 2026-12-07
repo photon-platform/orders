@@ -1,0 +1,20 @@
+{
+  "folio": "0035",
+  "page": "Q p. 3",
+  "unit": "class_q_science/subclass_qa_mathematics",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0035.g1.png",
+      "bbox": [
+        118,
+        123,
+        922,
+        576
+      ],
+      "caption": "Official LCC Subclass QA \u2014 Mathematics schedule (Computer Science QA75.5-76.95, Algebra QA150-272.5, Geometry/Trigonometry/Topology QA440-699).",
+      "publish_png": true
+    }
+  ]
+}

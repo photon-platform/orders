@@ -1,0 +1,1 @@
+The reflexive heart of ``photon-platform/orders``: ``Z696-697`` classifies classification schemes themselves (LCC, Dewey 1876, UDC, Ranganathan PMEST), while ``Z698`` governs Cutter decimal shelflisting modeled in ``parse_lcc_call_number``.

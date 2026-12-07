@@ -1,0 +1,13 @@
+:folio: 0014
+:page: B p. 14
+:language: en
+:unit: class_b_monasticism/world_religions
+
+Subclass BQ — Buddhism (Part 2: Sangha & Traditions)
+====================================================
+
+**Subclass BQ (concluded)**
+
+- ``BQ6001-6160`` — Monasticism and monastic life. Sangha (Order)
+- ``BQ6300-6388`` — Monasteries. Temples. Shrines. Sites
+- ``BQ7001-9800`` — Modifications, schools, etc. (Theravāda, Mahayana, Tibetan, Pure Land, Zen Buddhism)

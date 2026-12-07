@@ -1,0 +1,16 @@
+:folio: 0013
+:page: B p. 13
+:language: en
+:unit: class_b_monasticism/world_religions
+
+Subclass BQ — Buddhism (Part 1)
+===============================
+
+**Subclass BQ — Buddhism**
+
+- ``BQ1-9800`` — Buddhism
+
+  - ``BQ840-939`` — Biography (Gautama Buddha ``BQ860-939``)
+  - ``BQ1100-3340`` — Tripitaka (Canonical literature)
+  - ``BQ4000-4690`` — General works & Doctrinal Buddhism
+  - ``BQ4911-5720`` — Practice of Buddhism (Ceremonial rules, Hymns, Temples, Religious life, Meditation)
