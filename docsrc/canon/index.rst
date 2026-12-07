@@ -1,16 +1,20 @@
 :navigation: header
 :order: 10
 :nav_title: Canon
+:breadcrumb_title: Canon
+:kicker: 6 Pillars · 30 Canonical Works
+:excerpt: 30 foundational works organized hierarchically across 6 structural pillars, linking archival witnesses, drawing plates, and executable models.
+:description: 30 foundational works organized hierarchically across 6 structural pillars, linking archival witnesses, drawing plates, and executable models.
+:featured_image: /_static/images/plates/pillar_library-systems.svg
+:card_image: /_static/images/plates/pillar_library-systems.svg
 
-===========================
-Canon of Information Orders
-===========================
+Information Orders Canon
+========================
 
-.. rubric:: 30 Classic Library Systems, Natural Taxonomies, Periodic & Information Orders
+.. rubric:: 30 Foundational Works Organized into 6 Hierarchical Pillars
 
-Thirty foundational works spanning 2,300 years of library classification, universal knowledge trees, biological taxonomies, the periodic table of elements, hypertext topologies, and formal semantic prescriptions — organized into six structural pillars.
+30 foundational works organized hierarchically across 6 structural pillars, linking archival witnesses, drawing plates, and executable models. Select any pillar below to browse its curated collection of individual works:
 
 .. collection::
-   :type: canon
    :sort: order
    :layout: cards

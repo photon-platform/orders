@@ -29,22 +29,24 @@ Captured Primary Codices (Multi-Book Scriptorium)
 .. card:: lcc/index
    :layout: hero
 
-Structural Morphologies & Paired Models
----------------------------------------
+Canon Collections & Executable Studies
+--------------------------------------
 
-.. figure:: _static/images/information_orders_morphologies.svg
-   :alt: Three Structural Morphologies of Information and Library Orders
-   :align: center
+.. card:: canon/index
+   :layout: hero
+   :highlights: Library & Bibliographic… <canon/library-systems/index>, Universal Knowledge Trees & Visual… <canon/knowledge-trees/index>, Systems, Holarchies & Hypertext… <canon/systems-hierarchies/index>, Formal Grammars, Rules & Semantic… <canon/formal-prescriptions/index>, Classification of Nature &… <canon/natural-taxonomies/index>, The Periodic Table & Quantum… <canon/periodic-chemical-orders/index>
 
-   Comparing the three enduring structural morphologies modeled in :mod:`photon_platform.orders.parametric`: **Enumerative Shelf Trees** (LCC at Mount Angel Abbey Library, Dewey 1876), **Faceted Synthesis** (Ranganathan PMEST, UDC, architectural SfB/OmniClass), and **Orthogonal Hypergraphs & Holarchies** (Engelbart, Nelson, Koestler).
+.. card:: studies/index
+   :layout: hero
+   :highlights: Mount Angel LCC <studies/mount-angel-lcc/index>, Six-Order Concordance <studies/six-order-concordance/index>, Dewey 1876 Model <studies/dewey-1876-model/index>, Classification of Nature <studies/classification-of-nature/index>, Periodic Table Models <studies/periodic-table-models/index>
 
-Core Pillars & Cross-Org Links
-------------------------------
+Five-Org Orders Constellation
+-----------------------------
 
-- **Canon of Information, Natural & Periodic Orders** (:doc:`canon/index`) — 30 foundational works across six pillars (*Library Systems*, *Knowledge Trees*, *Classification of Nature*, *Periodic & Quantum Orders*, *Systems & Hypertext*, *Formal Prescriptions*).
-- **Executable Studies & Parametric Models** (:doc:`studies/index`) — Complete 21-class **LCC** + **Mount Angel Abbey Library** spatial stack map, **1,000-class Dewey 1876** model, **Linnaeus 1735 vs. Woese Three-Domain** taxonomy tree, and **118-element Mendeleev / IUPAC / Charles Janet Left-Step** quantum periodic tables + 3D *Vis Tellurique* helix.
-- **Archival Sources & Live Assembly Metrics** (:doc:`sources/index`) — Provenance and live folio/plate/unit counters for every captured codex.
-- **Cross-Org Orders Network** — Bridges directly to `phiarchitect/orders <https://phiarchitect.github.io/orders>`_, `phiarchitect/vignola <https://phiarchitect.github.io/vignola>`_, `geometor/orders <https://geometor.github.io/orders>`_, `harmonic-resonance/orders <https://harmonic-resonance.github.io/orders>`_, and `phi-WORKS/orders <https://phi-works.github.io/orders>`_.
+- `phiarchitect/orders <https://phiarchitect.github.io/orders>`_ — Classical architectural canons (`vitruvius <https://phiarchitect.github.io/vitruvius/>`_, `vignola <https://phiarchitect.github.io/vignola/>`_, `palladio <https://phiarchitect.github.io/palladio/>`_) and building crosswalks
+- `geometor/orders <https://geometor.github.io/orders>`_ — Exact symbolic mathematical, proportional, and polyhedral orders
+- `harmonic-resonance/orders <https://harmonic-resonance.github.io/orders>`_ — Tuning lattices, modes, counterpoint, grooves, and Hornbostel–Sachs organology
+- `phi-WORKS/orders <https://phi-works.github.io/orders>`_ — Craft joinery, dimensional tolerances, kinematics, and habitat permanence
 
 .. toctree::
    :hidden:
