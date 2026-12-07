@@ -23,95 +23,806 @@
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
       "image_alt": "About"
     },
-    "canon/formal-prescriptions": {
-      "id": "canon/formal-prescriptions",
-      "docname": "canon/formal-prescriptions",
-      "type": "canon",
-      "title": "Formal Prescriptions & Semantic Standards",
-      "url": "https://photon-platform.github.io/orders/canon/formal-prescriptions.html",
+    "canon/formal-prescriptions/index": {
+      "id": "canon/formal-prescriptions/index",
+      "docname": "canon/formal-prescriptions/index",
+      "type": "article",
+      "title": "Formal Grammars, Rules & Semantic Standards",
+      "url": "https://photon-platform.github.io/orders/canon/formal-prescriptions/",
       "kicker": "PHOTON • orders",
-      "hero_kicker": "Pillar IV · 2 Works",
-      "description": "Formal generative rule systems (Stiny & Gips Shape Grammars) and open semantic vocabulary standards (W3C SKOS / RDF / ISO 25964).",
+      "hero_kicker": "Pillar 4 · 2 Works",
+      "description": "Generative rule prescriptions, shape grammars, and open knowledge-organization standards (SKOS, RDF, ISO 25964) — 2 canonical entries (Gips, ISO).",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image_alt": "Formal Prescriptions & Semantic Standards"
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/pillar_formal-prescriptions.svg",
+      "image_alt": "Formal Grammars, Rules & Semantic Standards"
+    },
+    "canon/formal-prescriptions/stiny-gips-shape-grammars-1972": {
+      "id": "canon/formal-prescriptions/stiny-gips-shape-grammars-1972",
+      "docname": "canon/formal-prescriptions/stiny-gips-shape-grammars-1972",
+      "type": "article",
+      "title": "Shape Grammars and the Generative Specification of Painting and Sculpture",
+      "url": "https://photon-platform.github.io/orders/canon/formal-prescriptions/stiny-gips-shape-grammars-1972.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "George Stiny & James Gips · 1972 · Formal Grammar",
+      "description": "Formalizes architectural drawing canons as generative production systems.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_stiny-gips-shape-grammars-1972.svg",
+      "image_alt": "Shape Grammars and the Generative Specification of Painting and Sculpture",
+      "facets": {
+        "author": "George Stiny & James Gips",
+        "year": "1972",
+        "year_sort": 1972,
+        "year_display": "1972",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/formal-prescriptions/w3c-skos-rdf-iso25964": {
+      "id": "canon/formal-prescriptions/w3c-skos-rdf-iso25964",
+      "docname": "canon/formal-prescriptions/w3c-skos-rdf-iso25964",
+      "type": "article",
+      "title": "W3C SKOS (Simple Knowledge Organization System), RDF & ISO 25964",
+      "url": "https://photon-platform.github.io/orders/canon/formal-prescriptions/w3c-skos-rdf-iso25964.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "W3C Semantic Web Deployment Working Group / ISO · 2009–present · Formal Grammar",
+      "description": "Open web standard for machine-readable vocabularies and cross-classification mappings.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_w3c-skos-rdf-iso25964.svg",
+      "image_alt": "W3C SKOS (Simple Knowledge Organization System), RDF & ISO 25964",
+      "facets": {
+        "author": "W3C Semantic Web Deployment Working Group / ISO",
+        "year": "2009–present",
+        "year_sort": 2009,
+        "year_display": "2009–present",
+        "languages": [
+          "English"
+        ]
+      }
     },
     "canon/index": {
       "id": "canon/index",
       "docname": "canon/index",
       "type": "article",
-      "title": "Canon of Information Orders",
+      "title": "Information Orders Canon",
       "url": "https://photon-platform.github.io/orders/canon/",
       "kicker": "PHOTON • orders",
-      "description": "Thirty foundational works spanning 2,300 years of library classification, universal knowledge trees, biological taxonomies, the periodic table of elements, hypertext topologies, and formal semantic prescriptions — organized into six…",
-      "description_source": "fallback",
-      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image_alt": "Canon of Information Orders"
-    },
-    "canon/knowledge-trees": {
-      "id": "canon/knowledge-trees",
-      "docname": "canon/knowledge-trees",
-      "type": "canon",
-      "title": "Universal Knowledge Trees & Visual Taxonomies",
-      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees.html",
-      "kicker": "PHOTON • orders",
-      "hero_kicker": "Pillar II · 7 Works",
-      "description": "Visual knowledge trees and synoptic charts from Porphyry’s Arbor Porphyriana and Llull’s combinatorial wheels to Ramus, Bacon, Wilkins, Diderot’s 1751 Encyclopédie fold-out, and Linnaeus.",
+      "hero_kicker": "6 Pillars · 30 Canonical Works",
+      "description": "30 foundational works organized hierarchically across 6 structural pillars, linking archival witnesses, drawing plates, and executable models.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/pillar_library-systems.svg",
+      "image_alt": "Information Orders Canon"
+    },
+    "canon/knowledge-trees/bacon-advancement-of-learning": {
+      "id": "canon/knowledge-trees/bacon-advancement-of-learning",
+      "docname": "canon/knowledge-trees/bacon-advancement-of-learning",
+      "type": "article",
+      "title": "The Advancement of Learning & Novum Organum",
+      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees/bacon-advancement-of-learning.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Francis Bacon · 1605 / 1620 · Knowledge Tree",
+      "description": "Anchored the modern scientific encyclopedia tradition.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_bacon-advancement-of-learning.svg",
+      "image_alt": "The Advancement of Learning & Novum Organum",
+      "facets": {
+        "author": "Francis Bacon",
+        "year": "1605 / 1620",
+        "year_sort": 1605,
+        "year_display": "1605 / 1620",
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      }
+    },
+    "canon/knowledge-trees/diderot-systeme-figure-1751": {
+      "id": "canon/knowledge-trees/diderot-systeme-figure-1751",
+      "docname": "canon/knowledge-trees/diderot-systeme-figure-1751",
+      "type": "article",
+      "title": "Figurative System of Human Knowledge (Encyclopédie Fold-Out Tree)",
+      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees/diderot-systeme-figure-1751.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Denis Diderot & Jean le Rond d’Alembert · 1751 · Knowledge Tree",
+      "description": "Paired Baconian tree taxonomy with non-hierarchical hypertextual cross-references (renvois).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_diderot-systeme-figure-1751.svg",
+      "image_alt": "Figurative System of Human Knowledge (Encyclopédie Fold-Out Tree)",
+      "facets": {
+        "author": "Denis Diderot & Jean le Rond d’Alembert",
+        "year": "1751",
+        "year_sort": 1751,
+        "year_display": "1751",
+        "languages": [
+          "French",
+          "English"
+        ]
+      }
+    },
+    "canon/knowledge-trees/index": {
+      "id": "canon/knowledge-trees/index",
+      "docname": "canon/knowledge-trees/index",
+      "type": "article",
+      "title": "Universal Knowledge Trees & Visual Taxonomies",
+      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar 2 · 6 Works",
+      "description": "Philosophical trees, combinatorial wheels, synoptic brackets, and biological hierarchies — 6 canonical entries (Tyre, Llull, Ramée), Bacon, Wilkins, and 1 more).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/pillar_knowledge-trees.svg",
       "image_alt": "Universal Knowledge Trees & Visual Taxonomies"
     },
-    "canon/library-systems": {
-      "id": "canon/library-systems",
-      "docname": "canon/library-systems",
-      "type": "canon",
-      "title": "Library & Bibliographic Classification Systems",
-      "url": "https://photon-platform.github.io/orders/canon/library-systems.html",
+    "canon/knowledge-trees/llull-ars-magna": {
+      "id": "canon/knowledge-trees/llull-ars-magna",
+      "docname": "canon/knowledge-trees/llull-ars-magna",
+      "type": "article",
+      "title": "The Great Art & Brief Art (Combinatorial Knowledge Wheels)",
+      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees/llull-ars-magna.html",
       "kicker": "PHOTON • orders",
-      "hero_kicker": "Pillar I · 9 Works",
-      "description": "From Callimachus’s Pinakes and Gessner’s Bibliotheca Universalis to Cutter, Dewey 1876, Library of Congress Classification, UDC, and Ranganathan’s faceted Colon Classification.",
+      "hero_kicker": "Ramon Llull · c. 1305–1308 · Knowledge Tree",
+      "description": "Precursor to faceted combinatorics, Leibniz’s Characteristica, and computing.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_llull-ars-magna.svg",
+      "image_alt": "The Great Art & Brief Art (Combinatorial Knowledge Wheels)",
+      "facets": {
+        "author": "Ramon Llull",
+        "year": "c. 1305–1308",
+        "year_sort": 1305,
+        "year_display": "c. 1305–1308",
+        "languages": [
+          "Latin",
+          "English"
+        ]
+      }
+    },
+    "canon/knowledge-trees/porphyry-isagoge-tree": {
+      "id": "canon/knowledge-trees/porphyry-isagoge-tree",
+      "docname": "canon/knowledge-trees/porphyry-isagoge-tree",
+      "type": "article",
+      "title": "Isagoge (Introduction to Aristotle’s Categories — Tree of Porphyry)",
+      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees/porphyry-isagoge-tree.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Porphyry of Tyre · c. 270 CE · Knowledge Tree",
+      "description": "Visualized Aristotle’s Categories as a nested dichotomous tree diagram.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_porphyry-isagoge-tree.svg",
+      "image_alt": "Isagoge (Introduction to Aristotle’s Categories — Tree of Porphyry)",
+      "facets": {
+        "author": "Porphyry of Tyre",
+        "year": "c. 270 CE",
+        "year_sort": 270,
+        "year_display": "c. 270 CE",
+        "languages": [
+          "Greek",
+          "Latin",
+          "English"
+        ]
+      }
+    },
+    "canon/knowledge-trees/ramus-dialectique-synoptic": {
+      "id": "canon/knowledge-trees/ramus-dialectique-synoptic",
+      "docname": "canon/knowledge-trees/ramus-dialectique-synoptic",
+      "type": "article",
+      "title": "Dialectics & Dichotomous Synoptic Charts",
+      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees/ramus-dialectique-synoptic.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Petrus Ramus (Pierre de la Ramée) · 1555–1569 · Knowledge Tree",
+      "description": "Transformed print layout into a spatial hierarchy of nested brackets.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_ramus-dialectique-synoptic.svg",
+      "image_alt": "Dialectics & Dichotomous Synoptic Charts",
+      "facets": {
+        "author": "Petrus Ramus (Pierre de la Ramée)",
+        "year": "1555–1569",
+        "year_sort": 1555,
+        "year_display": "1555–1569",
+        "languages": [
+          "French",
+          "Latin"
+        ]
+      }
+    },
+    "canon/knowledge-trees/wilkins-real-character-1668": {
+      "id": "canon/knowledge-trees/wilkins-real-character-1668",
+      "docname": "canon/knowledge-trees/wilkins-real-character-1668",
+      "type": "article",
+      "title": "An Essay towards a Real Character, and a Philosophical Language",
+      "url": "https://photon-platform.github.io/orders/canon/knowledge-trees/wilkins-real-character-1668.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "John Wilkins · 1668 · Faceted Ontology",
+      "description": "Extraordinary 17th-century Royal Society attempt at a self-describing universal ontology.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_wilkins-real-character-1668.svg",
+      "image_alt": "An Essay towards a Real Character, and a Philosophical Language",
+      "facets": {
+        "author": "John Wilkins",
+        "year": "1668",
+        "year_sort": 1668,
+        "year_display": "1668",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/library-systems/bliss-organization-of-knowledge": {
+      "id": "canon/library-systems/bliss-organization-of-knowledge",
+      "docname": "canon/library-systems/bliss-organization-of-knowledge",
+      "type": "article",
+      "title": "The Organization of Knowledge and the System of the Sciences & Bibliographic Classification",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/bliss-organization-of-knowledge.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Henry Evelyn Bliss · 1929 / 1935 · Faceted Ontology",
+      "description": "BC2 became one of the purest modern faceted classification implementations.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_bliss-organization-of-knowledge.svg",
+      "image_alt": "The Organization of Knowledge and the System of the Sciences & Bibliographic Classification",
+      "facets": {
+        "author": "Henry Evelyn Bliss",
+        "year": "1929 / 1935",
+        "year_sort": 1929,
+        "year_display": "1929 / 1935",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/library-systems/callimachus-pinakes": {
+      "id": "canon/library-systems/callimachus-pinakes",
+      "docname": "canon/library-systems/callimachus-pinakes",
+      "type": "article",
+      "title": "Pinakes (Tables of Persons Eminent in Every Branch of Learning)",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/callimachus-pinakes.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Callimachus of Cyrene · c. 245 BCE · Library Classification",
+      "description": "First known systematic library catalog in Western history (Library of Alexandria).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_callimachus-pinakes.svg",
+      "image_alt": "Pinakes (Tables of Persons Eminent in Every Branch of Learning)",
+      "facets": {
+        "author": "Callimachus of Cyrene",
+        "year": "c. 245 BCE",
+        "year_sort": -245,
+        "year_display": "c. 245 BCE",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      }
+    },
+    "canon/library-systems/cutter-rules-expansive": {
+      "id": "canon/library-systems/cutter-rules-expansive",
+      "docname": "canon/library-systems/cutter-rules-expansive",
+      "type": "article",
+      "title": "Rules for a Printed Dictionary Catalogue & Expansive Classification",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/cutter-rules-expansive.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Charles Ammi Cutter · 1876 / 1891–1893 · Library Classification",
+      "description": "Directly shaped the Library of Congress A–Z notation and Cutter author numbers.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_cutter-rules-expansive.svg",
+      "image_alt": "Rules for a Printed Dictionary Catalogue & Expansive Classification",
+      "facets": {
+        "author": "Charles Ammi Cutter",
+        "year": "1876 / 1891–1893",
+        "year_sort": 1876,
+        "year_display": "1876 / 1891–1893",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/library-systems/dewey-1876-classification": {
+      "id": "canon/library-systems/dewey-1876-classification",
+      "docname": "canon/library-systems/dewey-1876-classification",
+      "type": "article",
+      "title": "A Classification and Subject Index for Cataloguing and Arranging the Books and Pamphlets of a Library",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/dewey-1876-classification.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Melvil Dewey · 1876 · Live Codex",
+      "description": "Replaced fixed physical shelf coordinates with relative decimal subject addressing.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_dewey-1876-classification.svg",
+      "image_alt": "A Classification and Subject Index for Cataloguing and Arranging the Books and Pamphlets of a Library",
+      "facets": {
+        "author": "Melvil Dewey",
+        "year": "1876",
+        "year_sort": 1876,
+        "year_display": "1876",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/library-systems/gessner-bibliotheca-pandectae": {
+      "id": "canon/library-systems/gessner-bibliotheca-pandectae",
+      "docname": "canon/library-systems/gessner-bibliotheca-pandectae",
+      "type": "article",
+      "title": "Universal Library & Pandects (21-Class Knowledge Order)",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/gessner-bibliotheca-pandectae.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Conrad Gessner · 1545–1548 · Library Classification",
+      "description": "Father of modern bibliography; paired alphabetical author catalog with thematic Pandectae.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_gessner-bibliotheca-pandectae.svg",
+      "image_alt": "Universal Library & Pandects (21-Class Knowledge Order)",
+      "facets": {
+        "author": "Conrad Gessner",
+        "year": "1545–1548",
+        "year_sort": 1545,
+        "year_display": "1545–1548",
+        "languages": [
+          "Latin"
+        ]
+      }
+    },
+    "canon/library-systems/index": {
+      "id": "canon/library-systems/index",
+      "docname": "canon/library-systems/index",
+      "type": "article",
+      "title": "Library & Bibliographic Classification Systems",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar 1 · 9 Works",
+      "description": "Enumerative and faceted library architectures from Callimachus and Gessner to LCC, Dewey, Otlet/UDC, and Ranganathan — 9 canonical entries (Hanson), Dewey, Fontaine, Ranganathan, Cyrene, and 4 more).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/pillar_library-systems.svg",
       "image_alt": "Library & Bibliographic Classification Systems"
     },
-    "canon/natural-taxonomies": {
-      "id": "canon/natural-taxonomies",
-      "docname": "canon/natural-taxonomies",
-      "type": "canon",
-      "title": "Classification of Nature & Biological Taxonomies",
-      "url": "https://photon-platform.github.io/orders/canon/natural-taxonomies.html",
+    "canon/library-systems/lcc-library-of-congress-classification": {
+      "id": "canon/library-systems/lcc-library-of-congress-classification",
+      "docname": "canon/library-systems/lcc-library-of-congress-classification",
+      "type": "article",
+      "title": "Library of Congress Classification (LCC) Schedules & Outline",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/lcc-library-of-congress-classification.html",
       "kicker": "PHOTON • orders",
-      "hero_kicker": "Pillar V · 3 Works",
-      "description": "Ranked classification of Nature from Carl Linnaeus’s 1735 Systema Naturae and Ernst Haeckel’s Tree of Life & Art Forms to Willi Hennig’s cladistics and Carl Woese’s Three Domains.",
+      "hero_kicker": "Library of Congress (Herbert Putnam, Charles Martel, J. C. M. Hanson) · 1901–present · Live Codex",
+      "description": "US federal public-domain classification schedules governing Mount Angel Abbey Library and major research libraries.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_lcc-library-of-congress-classification.svg",
+      "image_alt": "Library of Congress Classification (LCC) Schedules & Outline",
+      "facets": {
+        "author": "Library of Congress (Herbert Putnam, Charles Martel, J. C. M. Hanson)",
+        "year": "1901–present",
+        "year_sort": 1901,
+        "year_display": "1901–present",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/library-systems/naude-advis-bibliotheque": {
+      "id": "canon/library-systems/naude-advis-bibliotheque",
+      "docname": "canon/library-systems/naude-advis-bibliotheque",
+      "type": "article",
+      "title": "Advice on Establishing a Library",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/naude-advis-bibliotheque.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Gabriel Naudé · 1627 · Library Classification",
+      "description": "Foundational treatise uniting library science with physical library architecture.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_naude-advis-bibliotheque.svg",
+      "image_alt": "Advice on Establishing a Library",
+      "facets": {
+        "author": "Gabriel Naudé",
+        "year": "1627",
+        "year_sort": 1627,
+        "year_display": "1627",
+        "languages": [
+          "French",
+          "English"
+        ]
+      }
+    },
+    "canon/library-systems/otlet-traite-documentation-udc": {
+      "id": "canon/library-systems/otlet-traite-documentation-udc",
+      "docname": "canon/library-systems/otlet-traite-documentation-udc",
+      "type": "article",
+      "title": "Universal Decimal Classification & Treatise on Documentation",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/otlet-traite-documentation-udc.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Paul Otlet & Henri La Fontaine · 1905 / 1934 · Faceted Ontology",
+      "description": "Direct pre-digital ancestor of hypertext, semantic linking, and the PHOTON Platform.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_otlet-traite-documentation-udc.svg",
+      "image_alt": "Universal Decimal Classification & Treatise on Documentation",
+      "facets": {
+        "author": "Paul Otlet & Henri La Fontaine",
+        "year": "1905 / 1934",
+        "year_sort": 1905,
+        "year_display": "1905 / 1934",
+        "languages": [
+          "French"
+        ]
+      }
+    },
+    "canon/library-systems/ranganathan-colon-pmest": {
+      "id": "canon/library-systems/ranganathan-colon-pmest",
+      "docname": "canon/library-systems/ranganathan-colon-pmest",
+      "type": "article",
+      "title": "The Five Laws of Library Science, Colon Classification & Prolegomena to Library Classification",
+      "url": "https://photon-platform.github.io/orders/canon/library-systems/ranganathan-colon-pmest.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "S. R. Ranganathan · 1931 / 1933 / 1937 · Faceted Ontology",
+      "description": "Breakthrough analytico-synthetic theory: compose order dynamically from orthogonal facets rather than rigid trees.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_ranganathan-colon-pmest.svg",
+      "image_alt": "The Five Laws of Library Science, Colon Classification & Prolegomena to Library Classification",
+      "facets": {
+        "author": "S. R. Ranganathan",
+        "year": "1931 / 1933 / 1937",
+        "year_sort": 1931,
+        "year_display": "1931 / 1933 / 1937",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/natural-taxonomies/haeckel-generelle-morphologie-kunstformen": {
+      "id": "canon/natural-taxonomies/haeckel-generelle-morphologie-kunstformen",
+      "docname": "canon/natural-taxonomies/haeckel-generelle-morphologie-kunstformen",
+      "type": "article",
+      "title": "Tree of Life & Art Forms in Nature",
+      "url": "https://photon-platform.github.io/orders/canon/natural-taxonomies/haeckel-generelle-morphologie-kunstformen.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Ernst Haeckel · 1866 / 1904 · Knowledge Tree",
+      "description": "Introduced the third kingdom Protista and iconic geometric plates of natural symmetry.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_haeckel-generelle-morphologie-kunstformen.svg",
+      "image_alt": "Tree of Life & Art Forms in Nature",
+      "facets": {
+        "author": "Ernst Haeckel",
+        "year": "1866 / 1904",
+        "year_sort": 1866,
+        "year_display": "1866 / 1904",
+        "languages": [
+          "German"
+        ]
+      }
+    },
+    "canon/natural-taxonomies/index": {
+      "id": "canon/natural-taxonomies/index",
+      "docname": "canon/natural-taxonomies/index",
+      "type": "article",
+      "title": "Classification of Nature & Biological Taxonomies",
+      "url": "https://photon-platform.github.io/orders/canon/natural-taxonomies/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar 5 · 3 Works",
+      "description": "Ranked Linnaean kingdoms, evolutionary trees, cladistics, and Woese’s Three Domains of Life — 3 canonical entries (Linnaeus, Haeckel, Hennig)).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/pillar_natural-taxonomies.svg",
       "image_alt": "Classification of Nature & Biological Taxonomies"
     },
-    "canon/periodic-chemical-orders": {
-      "id": "canon/periodic-chemical-orders",
-      "docname": "canon/periodic-chemical-orders",
-      "type": "canon",
-      "title": "The Periodic Table & Quantum Orders of Matter",
-      "url": "https://photon-platform.github.io/orders/canon/periodic-chemical-orders.html",
+    "canon/natural-taxonomies/linnaeus-systema-naturae": {
+      "id": "canon/natural-taxonomies/linnaeus-systema-naturae",
+      "docname": "canon/natural-taxonomies/linnaeus-systema-naturae",
+      "type": "article",
+      "title": "System of Nature (Binomial Taxonomic Hierarchy)",
+      "url": "https://photon-platform.github.io/orders/canon/natural-taxonomies/linnaeus-systema-naturae.html",
       "kicker": "PHOTON • orders",
-      "hero_kicker": "Pillar VI · 4 Works",
-      "description": "Chemical periodicity and quantum shell orders from Lavoisier (1789), Chancourtois’s 3D Telluric Helix (1862), and Newlands’s Law of Octaves (1865) to Mendeleev (1869/1871) and Charles Janet’s 1928 Left-Step table.",
+      "hero_kicker": "Carl Linnaeus · 1735 / 1758 · Live Codex",
+      "description": "Definitive archetype of ranked nested classification and standardized nomenclature.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_linnaeus-systema-naturae.svg",
+      "image_alt": "System of Nature (Binomial Taxonomic Hierarchy)",
+      "facets": {
+        "author": "Carl Linnaeus",
+        "year": "1735 / 1758",
+        "year_sort": 1735,
+        "year_display": "1735 / 1758",
+        "languages": [
+          "Latin"
+        ]
+      }
+    },
+    "canon/natural-taxonomies/woese-three-domains-cladistics": {
+      "id": "canon/natural-taxonomies/woese-three-domains-cladistics",
+      "docname": "canon/natural-taxonomies/woese-three-domains-cladistics",
+      "type": "article",
+      "title": "Towards a Natural System of Organisms: Proposal for the Domains Archaea, Bacteria, and Eucarya",
+      "url": "https://photon-platform.github.io/orders/canon/natural-taxonomies/woese-three-domains-cladistics.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Carl R. Woese, Otto Kandler & Mark L. Wheelis (with Willi Hennig) · 1950 / 1977 / 1990 · Knowledge Tree",
+      "description": "Replaced macroscopic three-kingdom intuition with universal molecular phylogeny.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_woese-three-domains-cladistics.svg",
+      "image_alt": "Towards a Natural System of Organisms: Proposal for the Domains Archaea, Bacteria, and Eucarya",
+      "facets": {
+        "author": "Carl R. Woese, Otto Kandler & Mark L. Wheelis (with Willi Hennig)",
+        "year": "1950 / 1977 / 1990",
+        "year_sort": 1950,
+        "year_display": "1950 / 1977 / 1990",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/periodic-chemical-orders/chancourtois-vis-tellurique-1862": {
+      "id": "canon/periodic-chemical-orders/chancourtois-vis-tellurique-1862",
+      "docname": "canon/periodic-chemical-orders/chancourtois-vis-tellurique-1862",
+      "type": "article",
+      "title": "Telluric Screw (3D Cylindrical Helical Order of Elements) & Newlands Law of Octaves",
+      "url": "https://photon-platform.github.io/orders/canon/periodic-chemical-orders/chancourtois-vis-tellurique-1862.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Alexandre-Émile Béguyer de Chancourtois & John A. R. Newlands · 1862 / 1865 · Systems Hierarchy",
+      "description": "Directly links geometric helix symmetry and musical octave intervals to chemical periodicity.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_chancourtois-vis-tellurique-1862.svg",
+      "image_alt": "Telluric Screw (3D Cylindrical Helical Order of Elements) & Newlands Law of Octaves",
+      "facets": {
+        "author": "Alexandre-Émile Béguyer de Chancourtois & John A. R. Newlands",
+        "year": "1862 / 1865",
+        "year_sort": 1862,
+        "year_display": "1862 / 1865",
+        "languages": [
+          "French",
+          "English"
+        ]
+      }
+    },
+    "canon/periodic-chemical-orders/index": {
+      "id": "canon/periodic-chemical-orders/index",
+      "docname": "canon/periodic-chemical-orders/index",
+      "type": "article",
+      "title": "The Periodic Table & Quantum Orders of Matter",
+      "url": "https://photon-platform.github.io/orders/canon/periodic-chemical-orders/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar 6 · 4 Works",
+      "description": "From Lavoisier and Chancourtois’s 3D Telluric Helix to Mendeleev’s Periodic Law and Charles Janet’s Left-Step quantum lattice — 4 canonical entries (Lavoisier, Newlands, Mendeleev, 1936)).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/pillar_periodic-chemical-orders.svg",
       "image_alt": "The Periodic Table & Quantum Orders of Matter"
     },
-    "canon/systems-hypertext": {
-      "id": "canon/systems-hypertext",
-      "docname": "canon/systems-hypertext",
-      "type": "canon",
-      "title": "Systems Hierarchies & Hypertext Orders",
-      "url": "https://photon-platform.github.io/orders/canon/systems-hypertext.html",
+    "canon/periodic-chemical-orders/janet-left-step-periodic-1928": {
+      "id": "canon/periodic-chemical-orders/janet-left-step-periodic-1928",
+      "docname": "canon/periodic-chemical-orders/janet-left-step-periodic-1928",
+      "type": "article",
+      "title": "Left-Step Quantum Periodic Table & Madelung (n + l, n) Shell Order",
+      "url": "https://photon-platform.github.io/orders/canon/periodic-chemical-orders/janet-left-step-periodic-1928.html",
       "kicker": "PHOTON • orders",
-      "hero_kicker": "Pillar III · 6 Works",
-      "description": "Associative trails, nearly decomposable hierarchies, holarchies, Engelbart’s OHS & Purple Numbers, Ted Nelson’s Xanadu & zzstructure, Codd’s relational algebra, and Wurman’s LATCH.",
+      "hero_kicker": "Charles Janet (with Henry Moseley 1913 & Erwin Madelung 1936) · 1913 / 1928 / 1936 · Formal Grammar",
+      "description": "Unifies atomic physics, tetrahedral numbers, and chemical periodicity in one symmetrical lattice.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image_alt": "Systems Hierarchies & Hypertext Orders"
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_janet-left-step-periodic-1928.svg",
+      "image_alt": "Left-Step Quantum Periodic Table & Madelung (n + l, n) Shell Order",
+      "facets": {
+        "author": "Charles Janet (with Henry Moseley 1913 & Erwin Madelung 1936)",
+        "year": "1913 / 1928 / 1936",
+        "year_sort": 1913,
+        "year_display": "1913 / 1928 / 1936",
+        "languages": [
+          "French",
+          "English"
+        ]
+      }
+    },
+    "canon/periodic-chemical-orders/lavoisier-traite-elementaire-1789": {
+      "id": "canon/periodic-chemical-orders/lavoisier-traite-elementaire-1789",
+      "docname": "canon/periodic-chemical-orders/lavoisier-traite-elementaire-1789",
+      "type": "article",
+      "title": "Elementary Treatise of Chemistry (Table of 33 Simple Substances)",
+      "url": "https://photon-platform.github.io/orders/canon/periodic-chemical-orders/lavoisier-traite-elementaire-1789.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Antoine-Laurent de Lavoisier · 1789 · Formal Grammar",
+      "description": "Established operational element definition and systematic chemical nomenclature.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_lavoisier-traite-elementaire-1789.svg",
+      "image_alt": "Elementary Treatise of Chemistry (Table of 33 Simple Substances)",
+      "facets": {
+        "author": "Antoine-Laurent de Lavoisier",
+        "year": "1789",
+        "year_sort": 1789,
+        "year_display": "1789",
+        "languages": [
+          "French",
+          "English"
+        ]
+      }
+    },
+    "canon/periodic-chemical-orders/mendeleev-periodic-law": {
+      "id": "canon/periodic-chemical-orders/mendeleev-periodic-law",
+      "docname": "canon/periodic-chemical-orders/mendeleev-periodic-law",
+      "type": "article",
+      "title": "The Periodic Law & Original Periodic Tables (1869 & 1871)",
+      "url": "https://photon-platform.github.io/orders/canon/periodic-chemical-orders/mendeleev-periodic-law.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Dmitri Ivanovich Mendeleev · 1869 / 1871 · Live Codex",
+      "description": "Turned element classification into a quantitative predictive law forecasting Sc, Ga, and Ge.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_mendeleev-periodic-law.svg",
+      "image_alt": "The Periodic Law & Original Periodic Tables (1869 & 1871)",
+      "facets": {
+        "author": "Dmitri Ivanovich Mendeleev",
+        "year": "1869 / 1871",
+        "year_sort": 1869,
+        "year_display": "1869 / 1871",
+        "languages": [
+          "Russian",
+          "German",
+          "English"
+        ]
+      }
+    },
+    "canon/systems-hierarchies/bush-as-we-may-think-1945": {
+      "id": "canon/systems-hierarchies/bush-as-we-may-think-1945",
+      "docname": "canon/systems-hierarchies/bush-as-we-may-think-1945",
+      "type": "article",
+      "title": "As We May Think (Associative Indexing & Memex)",
+      "url": "https://photon-platform.github.io/orders/canon/systems-hierarchies/bush-as-we-may-think-1945.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Vannevar Bush · 1945 · Systems Hierarchy",
+      "description": "Sparked the shift from static hierarchical filing to augmented associative trails.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_bush-as-we-may-think-1945.svg",
+      "image_alt": "As We May Think (Associative Indexing & Memex)",
+      "facets": {
+        "author": "Vannevar Bush",
+        "year": "1945",
+        "year_sort": 1945,
+        "year_display": "1945",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/systems-hierarchies/codd-relational-model-1970": {
+      "id": "canon/systems-hierarchies/codd-relational-model-1970",
+      "docname": "canon/systems-hierarchies/codd-relational-model-1970",
+      "type": "article",
+      "title": "A Relational Model of Data for Large Shared Data Banks",
+      "url": "https://photon-platform.github.io/orders/canon/systems-hierarchies/codd-relational-model-1970.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Edgar F. Codd · 1970 · Formal Grammar",
+      "description": "Mathematical foundation of modern structured data organization.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_codd-relational-model-1970.svg",
+      "image_alt": "A Relational Model of Data for Large Shared Data Banks",
+      "facets": {
+        "author": "Edgar F. Codd",
+        "year": "1970",
+        "year_sort": 1970,
+        "year_display": "1970",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/systems-hierarchies/engelbart-nelson-hypertext-orders": {
+      "id": "canon/systems-hierarchies/engelbart-nelson-hypertext-orders",
+      "docname": "canon/systems-hierarchies/engelbart-nelson-hypertext-orders",
+      "type": "article",
+      "title": "Purple Numbers (OHS) & Xanalogical zzstructure — Sibling PHOTON Archives",
+      "url": "https://photon-platform.github.io/orders/canon/systems-hierarchies/engelbart-nelson-hypertext-orders.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Douglas C. Engelbart & Theodor Holm Nelson · 1962–2001 · Live Codex",
+      "description": "Live InterSphinx anchors already built inside photon-platform.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_engelbart-nelson-hypertext-orders.svg",
+      "image_alt": "Purple Numbers (OHS) & Xanalogical zzstructure — Sibling PHOTON Archives",
+      "facets": {
+        "author": "Douglas C. Engelbart & Theodor Holm Nelson",
+        "year": "1962–2001",
+        "year_sort": 1962,
+        "year_display": "1962–2001",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/systems-hierarchies/index": {
+      "id": "canon/systems-hierarchies/index",
+      "docname": "canon/systems-hierarchies/index",
+      "type": "article",
+      "title": "Systems, Holarchies & Hypertext Orders",
+      "url": "https://photon-platform.github.io/orders/canon/systems-hierarchies/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Pillar 3 · 6 Works",
+      "description": "Nearly decomposable hierarchies, holons, Purple Numbers, relational algebra, and orthogonal hypergraphs — 6 canonical entries (Bush, Simon, Koestler, Nelson, Codd, and 1 more).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/pillar_systems-hierarchies.svg",
+      "image_alt": "Systems, Holarchies & Hypertext Orders"
+    },
+    "canon/systems-hierarchies/koestler-holarchy-1967": {
+      "id": "canon/systems-hierarchies/koestler-holarchy-1967",
+      "docname": "canon/systems-hierarchies/koestler-holarchy-1967",
+      "type": "article",
+      "title": "The Ghost in the Machine (Holons & Open Hierarchical Systems)",
+      "url": "https://photon-platform.github.io/orders/canon/systems-hierarchies/koestler-holarchy-1967.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Arthur Koestler · 1967 · Systems Hierarchy",
+      "description": "Resolves the false tension between rigid top-down hierarchy and autonomous components.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_koestler-holarchy-1967.svg",
+      "image_alt": "The Ghost in the Machine (Holons & Open Hierarchical Systems)",
+      "facets": {
+        "author": "Arthur Koestler",
+        "year": "1967",
+        "year_sort": 1967,
+        "year_display": "1967",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/systems-hierarchies/simon-architecture-of-complexity-1962": {
+      "id": "canon/systems-hierarchies/simon-architecture-of-complexity-1962",
+      "docname": "canon/systems-hierarchies/simon-architecture-of-complexity-1962",
+      "type": "article",
+      "title": "The Architecture of Complexity (Nearly Decomposable Hierarchies)",
+      "url": "https://photon-platform.github.io/orders/canon/systems-hierarchies/simon-architecture-of-complexity-1962.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Herbert A. Simon · 1962 · Systems Hierarchy",
+      "description": "Foundational theoretical bridge connecting architectural modularity, biology, and information systems.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_simon-architecture-of-complexity-1962.svg",
+      "image_alt": "The Architecture of Complexity (Nearly Decomposable Hierarchies)",
+      "facets": {
+        "author": "Herbert A. Simon",
+        "year": "1962",
+        "year_sort": 1962,
+        "year_display": "1962",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/systems-hierarchies/wurman-information-architects-latch": {
+      "id": "canon/systems-hierarchies/wurman-information-architects-latch",
+      "docname": "canon/systems-hierarchies/wurman-information-architects-latch",
+      "type": "article",
+      "title": "Information Architects (The Five Hat Racks / LATCH)",
+      "url": "https://photon-platform.github.io/orders/canon/systems-hierarchies/wurman-information-architects-latch.html",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Richard Saul Wurman · 1996 · Faceted Ontology",
+      "description": "Architect-turned-information-designer proving architecture and information share one organizing grammar.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/work_wurman-information-architects-latch.svg",
+      "image_alt": "Information Architects (The Five Hat Racks / LATCH)",
+      "facets": {
+        "author": "Richard Saul Wurman",
+        "year": "1996",
+        "year_sort": 1996,
+        "year_display": "1996",
+        "languages": [
+          "English"
+        ]
+      }
     },
     "changelog": {
       "id": "changelog",
@@ -144,8 +855,11 @@
       "title": "Demo",
       "url": "https://photon-platform.github.io/orders/demos/demo.html",
       "kicker": "PHOTON • orders",
-      "description_source": "empty",
+      "hero_kicker": "Executable Python Demo",
+      "description": "Runs the photon-platform/orders shelf summary, parametric model engine, and SVG plate exporter end to end.",
+      "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/mount_angel_lcc_section.svg",
       "image_alt": "Demo"
     },
     "demos/index": {
@@ -158,6 +872,7 @@
       "description": "Executable demonstration scripts in demos/:",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/mount_angel_lcc_section.svg",
       "image_alt": "Demos"
     },
     "dewey_1876/appendix/index": {
@@ -1244,8 +1959,8 @@
       "description": "photon-platform/orders gathers the classic treatises, schedules, visual diagrams, and formal standards that organize human knowledge — from Callimachus, Porphyry, Ramon Llull, Conrad Gessner, Gabriel Naudé, John Wilkins, and the 1751…",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_static/images/information_orders_morphologies.svg",
-      "image_alt": "Three Structural Morphologies of Information and Library Orders"
+      "image": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image_alt": "Information Orders Medallion"
     },
     "lcc/class_b_monasticism/christianity_theology/index": {
       "id": "lcc/class_b_monasticism/christianity_theology/index",
@@ -1308,7 +2023,7 @@
       "description": "23 official LCC folios spanning philosophy (B–BJ), world religions (BL–BQ), Christianity & liturgy (BR–BV), and Christian denominations with Benedictine monasticism (BX2400–4563).",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "Official Library of Congress Classification Outline cover banner for Class B — Philosophy, Psychology, Religion.",
       "facets": {
         "languages": [
@@ -1326,7 +2041,7 @@
       "description": "Class B cover index and philosophical subclasses B (General Philosophy), BC (Logic), BD (Speculative Philosophy & Cosmology), BF (Psychology), BH (Aesthetics), and BJ (Ethics).",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "Class B Overview & Philosophy Subclasses (B–BJ)",
       "media_style": "dark-plate",
       "facets": {
@@ -1345,7 +2060,7 @@
       "description": "Mount Angel Abbey Library shelters Class B philosophy and reference collections along Aalto’s cantilevered Mezzanine Reference Gallery (-5’-4”) and Level 2 upper stacks (-14’-0”).",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "Official Library of Congress Classification Outline cover banner for Class B — Philosophy, Psychology, Religion.",
       "facets": {
         "languages": [
@@ -1363,7 +2078,7 @@
       "description": "Class B cover index and philosophical subclasses B (General Philosophy), BC (Logic), BD (Speculative Philosophy & Cosmology), BF (Psychology), BH (Aesthetics), and BJ (Ethics).",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
       "image_alt": "Official Library of Congress Classification Outline cover banner for Class B — Philosophy, Psychology, Religion.",
       "facets": {
         "languages": [
@@ -3116,9 +3831,10 @@
       "title": "Initialize orders (code)",
       "url": "https://photon-platform.github.io/orders/log/26.337-000000/",
       "kicker": "PHOTON • orders",
-      "description": "Initialized photon_platform.orders (code archetype) via clerk init: Classic information orders, library classification systems (LCC, DDC, UDC, PMEST), knowledge trees, and parametric taxonomy models..",
-      "description_source": "fallback",
+      "description": "Initialized the orders repository, structured shelf catalog, parametric models, and Sphinx documentation pipeline.",
+      "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/medallion.svg",
       "image_alt": "Initialize orders (code)",
       "facets": {
         "author": "phiarchitect",
@@ -3142,6 +3858,7 @@
       "description": "Chronological development and research log for photon_platform.orders.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/medallion.svg",
       "image_alt": "Log"
     },
     "mendeleev_1869/index": {
@@ -3156,7 +3873,7 @@
       "description": "Dmitri Mendeleev’s original 1869 Russian periodic broadside and 1871 German eight-group Annalen table predicting ekaboron (Sc), eka-aluminium (Ga), and ekasilicon (Ge), paired with an exact 118-element Madelung/Janet quantum model.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
       "image_alt": "The Periodic Law of Chemical Elements (1869–1871)",
       "media_style": "dark-plate",
       "featured": 1,
@@ -3198,7 +3915,7 @@
       "description": "The 1869 Russian prototype broadsheet (vertical periods) and the 1871 German Annalen eight-group synthesis with hydride/oxide valence headers.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
       "facets": {
         "languages": [
@@ -3233,7 +3950,7 @@
       "description": "Mendeleev’s first printed 1869 Russian broadside (Опытъ системы элементовъ) introducing periodic recurrence by atomic weight and marking explicit numerical vacancies ? = 45, ? = 68, ? = 70, and ? = 180.",
       "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements",
       "media_style": "dark-plate",
       "facets": {
@@ -3253,7 +3970,7 @@
       "description": "Archival plate 0001.png (pre-1918 Russian orthography with hard sign ъ and yat ѣ). Note the vertical-period orientation later transposed into horizontal series in 1871.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
       "facets": {
         "languages": [
@@ -3272,7 +3989,7 @@
       "description": "Составилъ Д. Менделѣевъ (17 Февраля 1869 г., Санкт-Петербургъ).",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
       "facets": {
         "languages": [
@@ -3291,7 +4008,7 @@
       "description": "Mendeleev’s first printed 1869 Russian broadside (Опытъ системы элементовъ) introducing periodic recurrence by atomic weight and marking explicit numerical vacancies ? = 45, ? = 68, ? = 70, and ? = 180.",
       "description_source": "fallback",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
-      "image": "https://photon-platform.github.io/orders/_images/0001.g11.png",
+      "image": "https://photon-platform.github.io/orders/_images/0001.g1.png",
       "image_alt": "1869 Broadsheet — An Attempt at a System of Elements (Mendeleev, Table 1869)",
       "facets": {
         "languages": [
@@ -3622,18 +4339,89 @@
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
       "image_alt": "Archival Sources & Multi-Book Metrics"
     },
+    "studies/classification-of-nature/index": {
+      "id": "studies/classification-of-nature/index",
+      "docname": "studies/classification-of-nature/index",
+      "type": "article",
+      "title": "Classification of Nature — Linnaeus (1735) vs. Woese Three Domains",
+      "url": "https://photon-platform.github.io/orders/studies/classification-of-nature/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Regnum · Classis · Ordo · Genus · Species ↔ Phylogeny",
+      "description": "Compares Carl Linnaeus’s 1735 five-rank Systema Naturae (Mineral, Vegetable 24 classes, Animal 6 classes) directly against Carl Woese’s molecular Three-Domain phylogeny.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/nature_taxonomy.svg",
+      "image_alt": "Classification of Nature — Linnaeus (1735) vs. Woese Three Domains"
+    },
+    "studies/dewey-1876-model/index": {
+      "id": "studies/dewey-1876-model/index",
+      "docname": "studies/dewey-1876-model/index",
+      "type": "article",
+      "title": "Dewey (1876) — Vision-Verified 1,000-Class Data Model",
+      "url": "https://photon-platform.github.io/orders/studies/dewey-1876-model/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Amherst 1876 · 927 Assigned Slots · 73 Reserved Slots",
+      "description": "Machine-readable transcription of all 1,000 three-digit slots (000–999) from Melvil Dewey’s 1876 Amherst first edition, supporting exact historical diffing against modern DDC and LCC.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/plates/study_dewey-1876-model.svg",
+      "image_alt": "Dewey (1876) — Vision-Verified 1,000-Class Data Model"
+    },
     "studies/index": {
       "id": "studies/index",
       "docname": "studies/index",
       "type": "article",
-      "title": "Library Systems, Mount Angel LCC & PMEST Concordance",
+      "title": "Library Systems, Natural Taxonomies & Periodic Studies",
       "url": "https://photon-platform.github.io/orders/studies/",
       "kicker": "PHOTON • orders",
-      "description": "Alvar Aalto’s Mount Angel Abbey Library (1970, digitally reconstructed in phiarchitect/mountangel) organizes its collections under the Library of Congress Classification (LCC) system. photon_platform.orders.MOUNT_ANGEL_SHELF_MAP maps LCC…",
-      "description_source": "fallback",
+      "hero_kicker": "5 Executable Studies",
+      "description": "Five executable classification studies uniting Mount Angel Abbey Library’s LCC stack geometry, a 1,000-slot Dewey 1876 model, Linnaeus vs. Woese phylogeny, and Mendeleev/Janet periodic tables.",
+      "description_source": "meta",
       "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
       "image": "https://photon-platform.github.io/orders/_static/images/mount_angel_lcc_section.svg",
-      "image_alt": "Mount Angel Abbey Library Stepped Architectural Section Mapped to LCC Schedules"
+      "image_alt": "Library Systems, Natural Taxonomies & Periodic Studies"
+    },
+    "studies/mount-angel-lcc/index": {
+      "id": "studies/mount-angel-lcc/index",
+      "docname": "studies/mount-angel-lcc/index",
+      "type": "article",
+      "title": "Mount Angel Abbey Library — LCC Spatial Stack Map",
+      "url": "https://photon-platform.github.io/orders/studies/mount-angel-lcc/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "Alvar Aalto (1970) · 21 LCC Schedules A–Z",
+      "description": "Maps Library of Congress Classification subject schedules directly onto Alvar Aalto’s four stepped daylight levels at Mount Angel Abbey Library (0’-0” down to -28’-6”).",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/mount_angel_lcc_section.svg",
+      "image_alt": "Mount Angel Abbey Library — LCC Spatial Stack Map"
+    },
+    "studies/periodic-table-models/index": {
+      "id": "studies/periodic-table-models/index",
+      "docname": "studies/periodic-table-models/index",
+      "type": "article",
+      "title": "Periodic Table — Mendeleev (1869/1871), IUPAC & Charles Janet Left-Step",
+      "url": "https://photon-platform.github.io/orders/studies/periodic-table-models/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "118 Elements · Madelung (n + l, n) · 2k² Period Symmetry",
+      "description": "Derives all 118 elements from Madelung (n + l, n) orbital filling, verifying Mendeleev’s eka-element predictions and rendering both the 18-column IUPAC and Charles Janet’s Left-Step tables.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/periodic_janet.svg",
+      "image_alt": "Periodic Table — Mendeleev (1869/1871), IUPAC & Charles Janet Left-Step"
+    },
+    "studies/six-order-concordance/index": {
+      "id": "studies/six-order-concordance/index",
+      "docname": "studies/six-order-concordance/index",
+      "type": "article",
+      "title": "Six-Order Cross-Classification Concordance & W3C SKOS",
+      "url": "https://photon-platform.github.io/orders/studies/six-order-concordance/",
+      "kicker": "PHOTON • orders",
+      "hero_kicker": "LCC · Dewey 1876 · UDC · Ranganathan PMEST · Diderot",
+      "description": "Aligns core domains across six classic knowledge orders (enumerative trees, faceted PMEST lattices, and orthogonal hypergraphs) with native W3C SKOS JSON-LD export.",
+      "description_source": "meta",
+      "emblem": "https://photon-platform.github.io/orders/_static/medallion.svg",
+      "image": "https://photon-platform.github.io/orders/_static/images/information_orders_morphologies.svg",
+      "image_alt": "Six-Order Cross-Classification Concordance & W3C SKOS"
     },
     "todos/index": {
       "id": "todos/index",
