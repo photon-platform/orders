@@ -1,5 +1,5 @@
 :navigation: header
-:order: 15
+:order: 5
 :nav_title: Studies
 :breadcrumb_title: Studies
 :kicker: 5 Executable Studies

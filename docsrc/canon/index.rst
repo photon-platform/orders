@@ -1,5 +1,5 @@
 :navigation: header
-:order: 10
+:order: 0
 :nav_title: Canon
 :breadcrumb_title: Canon
 :kicker: 6 Pillars · 30 Canonical Works
