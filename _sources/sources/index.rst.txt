@@ -1,13 +1,11 @@
 :navigation: header
-:order: 20
+:order: 11
 :nav_title: Sources
 :title: Archival Sources & Multi-Book Metrics
 
 =====================================
 Archival Sources & Multi-Book Metrics
 =====================================
-
-.. include:: _stats.rst.inc
 
 Captured Primary Witnesses
 --------------------------
